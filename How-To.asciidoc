@@ -1,0 +1,7 @@
+* *Disable auto indentation*: use the +disabled_hooks+ option, setting it to +.*-indent+ will disable all indent hooks (which by convention uses +<lang>-indent+ as their hook group).
+
+* *use Ag or Ack as the grep program*: use the +grepcmd+ option, for *Ag*, set it to +ag --column+ for example
+
+* *display line numbers for all files*: +hook WinCreate .* %{addhl number_lines}+
+
+* *paste some text for outside without triggering indentation*: use +\+ before entering insert mode to prevent hooks from being executed in this insert session (+\i+ for example, then use your terminal pasting capability like +shift-insert+ or mouse middle click).
