@@ -11,3 +11,5 @@
 * *Use kakoune as an IDE*: As a convention, many commands respect the +toolsclient+, +docsclient+ and +jumpclient+ options. These string options store the name of the client to use. +toolsclient+ will be used for +:make+ and +:grep+ commands, when an entry is selected in them, they will try to open the file in the +jumpclient+ client, and the +:man+ command will display the man page in the +docsclient+.
 
 * *Use ctags*: Kakoune provides the ctags.kak script, but this wont work with out of the box ctags from sourceforge.net. It relies on the readtags command that is available in exuberant-ctags, but not installed by default. The easiest way would be to use ctags from http://github.com/fishman/ctags which will install the readtags command.
+
+* *Use clang completion/diagnostics*: make sure clang.kak is in your autoload folder, set the +clang_options+ to the command line options your code needs, and add hooks to your kakrc: +hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }+
