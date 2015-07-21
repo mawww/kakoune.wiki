@@ -7,10 +7,12 @@ Use the `disabled_hooks` option, setting it to `.*-indent` will disable all inde
 Use the `grepcmd` option, for *Ag*, set it to `ag --column` for example
 
 ### Display line numbers for all files
-Declare this hook into your `kakrc` file: `hook WinCreate .* %{addhl number_lines}`
+Declare this hook into your `kakrc` file:  
+`hook WinCreate .* %{addhl number_lines}`
 
 ### Automatically break lines at 80 char
-This hook will do the trick `hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"`
+The following hook will do the trick, when added to your `kakrc`:  
+`hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"`
 
 ### Paste some text from the clipboard without triggering indentation
 Use `\` before entering insert mode to prevent hooks from being executed in this insert session (`\i` for example, then use your terminal pasting capability like `shift-insert` or mouse middle click).
@@ -22,7 +24,8 @@ As a convention, many commands respect the `toolsclient`, `docsclient` and `jump
 Kakoune provides the `ctags.kak` script, but this wont work with out of the box ctags from sourceforge.net. It relies on the readtags command that is available in exuberant-ctags, but not installed by default. The easiest way would be to use ctags from http://github.com/fishman/ctags which will install the readtags command.
 
 ### Use clang completion/diagnostics
-Make sure `clang.kak` is in your autoload folder, set the `clang_options` to the command line options your code needs, and add the following hook to your kakrc: `hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }`
+Make sure `clang.kak` is in your autoload folder, set the `clang_options` to the command line options your code needs, and add the following hook to your kakrc:  
+`hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }`
 
 ## Scripts
 
