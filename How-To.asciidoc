@@ -1,30 +1,30 @@
-# General tips
+## General tips
 
-## Disable auto indentation
+### Disable auto indentation
 Use the `disabled_hooks` option, setting it to `.*-indent` will disable all indent hooks (which by convention uses `<lang>-indent` as their hook group).
 
-## Use Ag or Ack as the grep program
+### Use Ag or Ack as the grep program
 Use the `grepcmd` option, for *Ag*, set it to `ag --column` for example
 
-## Display line numbers for all files
+### Display line numbers for all files
 Declare this hook into your `kakrc` file: `hook WinCreate .* %{addhl number_lines}`
 
-## Automatically break lines at 80 char
+### Automatically break lines at 80 char
 This hook will do the trick `hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"`
 
-## Paste some text from the clipboard without triggering indentation
+### Paste some text from the clipboard without triggering indentation
 Use `\` before entering insert mode to prevent hooks from being executed in this insert session (`\i` for example, then use your terminal pasting capability like `shift-insert` or mouse middle click).
 
-## Use kakoune as an IDE
+### Use kakoune as an IDE
 As a convention, many commands respect the `toolsclient`, `docsclient` and `jumpclient` options. These string options store the name of the client to use. `toolsclient` will be used for `:make` and `:grep` commands, when an entry is selected in them, they will try to open the file in the `jumpclient` client, and the `:man` command will display the man page in the `docsclient`.
 
-## Use ctags
+### Use ctags
 Kakoune provides the `ctags.kak` script, but this wont work with out of the box ctags from sourceforge.net. It relies on the readtags command that is available in exuberant-ctags, but not installed by default. The easiest way would be to use ctags from http://github.com/fishman/ctags which will install the readtags command.
 
-## Use clang completion/diagnostics
+### Use clang completion/diagnostics
 Make sure `clang.kak` is in your autoload folder, set the `clang_options` to the command line options your code needs, and add the following hook to your kakrc: `hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }`
 
-# Scripts
+## Scripts
 
-## Highlight FIXME/TODO/XXX keywords in comments
+### Highlight FIXME/TODO/XXX keywords in comments
 Source the following script in your `kakrc`: [gdt.kak](https://gist.github.com/lenormf/9b5c08a6720a25a260f3). It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
