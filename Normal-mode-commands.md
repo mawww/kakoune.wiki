@@ -22,12 +22,6 @@ A list of key and commands for normal mode. Meant to supplement the
     <td class="ctrl"></td>
   </tr>
   <tr>
-    <th>&</th>
-    <td class="none">align selection cursors</td>
-    <td class="alt">copy indentation</td>
-    <td class="ctrl"></td>
-  </tr>
-  <tr>
     <th>&#8203;Down</th>
     <td class="none">move down</td>
     <td class="alt"></td>
@@ -88,9 +82,27 @@ A list of key and commands for normal mode. Meant to supplement the
     <td class="ctrl"></td>
   </tr>
   <tr>
-    <th>'</th>
+    <th>&amp;</th>
+    <td class="none">align selection cursors</td>
+    <td class="alt">copy indentation</td>
+    <td class="ctrl"></td>
+  </tr>
+  <tr>
+    <th>&apos;</th>
     <td class="none">rotate main selection</td>
     <td class="alt">rotate selections content</td>
+    <td class="ctrl"></td>
+  </tr>
+  <tr>
+    <th>&gt;</th>
+    <td class="none">indent</td>
+    <td class="alt">indent, including empty lines</td>
+    <td class="ctrl"></td>
+  </tr>
+  <tr>
+    <th>&lt;</th>
+    <td class="none">deindent</td>
+    <td class="alt">deindent, not including incomplete indent</td>
     <td class="ctrl"></td>
   </tr>
   <tr>
@@ -130,18 +142,6 @@ A list of key and commands for normal mode. Meant to supplement the
     <td class="ctrl"></td>
   </tr>
   <tr>
-    <th><</th>
-    <td class="none">deindent</td>
-    <td class="alt">deindent, not including incomplete indent</td>
-    <td class="ctrl"></td>
-  </tr>
-  <tr>
-    <th>></th>
-    <td class="none">indent</td>
-    <td class="alt">indent, including empty lines</td>
-    <td class="ctrl"></td>
-  </tr>
-  <tr>
     <th>?</th>
     <td class="none">extend with next given regex match</td>
     <td class="alt">extend with previous given regex match</td>
@@ -154,21 +154,15 @@ A list of key and commands for normal mode. Meant to supplement the
     <td class="ctrl"></td>
   </tr>
   <tr>
-    <th>a</th>
-    <td class="none">insert after selected text</td>
-    <td class="alt">select whole object</td>
-    <td class="ctrl"></td>
-  </tr>
-  <tr>
     <th>A</th>
     <td class="none">insert at line end</td>
     <td class="alt"></td>
     <td class="ctrl"></td>
   </tr>
   <tr>
-    <th>B</th>
-    <td class="none">extend to prevous word start</td>
-    <td class="alt">extend to prevous WORD start</td>
+    <th>a</th>
+    <td class="none">insert after selected text</td>
+    <td class="alt">select whole object</td>
     <td class="ctrl"></td>
   </tr>
   <tr>
@@ -176,6 +170,12 @@ A list of key and commands for normal mode. Meant to supplement the
     <td class="none">select to prevous word start</td>
     <td class="alt">select to prevous WORD start</td>
     <td class="ctrl">scroll one page up</td>
+  </tr>
+  <tr>
+    <th>B</th>
+    <td class="none">extend to prevous word start</td>
+    <td class="alt">extend to prevous WORD start</td>
+    <td class="ctrl"></td>
   </tr>
   <tr>
     <th>C</th>
