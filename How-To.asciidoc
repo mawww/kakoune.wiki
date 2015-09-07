@@ -27,6 +27,11 @@ Kakoune provides the `ctags.kak` script, but this wont work with out of the box 
 Make sure `clang.kak` is in your autoload folder, set the `clang_options` to the command line options your code needs, and add the following hook to your kakrc:  
 `hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }`
 
+### Display the amount of words in the current buffer
+Use the following keybinding to have the amount of words in the current buffer displayed in the statusbar:
+`map global user 'w' %{:echo %sh{wc -w <lt> "${kak_bufname}"}<ret>}`
+To use it, hit the user key (comma) followed by 'w'`.
+
 ## Scripts
 
 ### Highlight FIXME/TODO/XXX keywords in comments
