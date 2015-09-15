@@ -28,9 +28,9 @@ Make sure `clang.kak` is in your autoload folder, set the `clang_options` to the
 `hook global WinSetOption filetype=cpp %{ clang-enable-autocomplete; clang-enable-diagnostics }`
 
 ### Display the amount of words in the current buffer
-Use the following keybinding to have the amount of words in the current buffer displayed in the statusbar:
-`map global user 'w' %{:echo %sh{wc -w <lt> "${kak_bufname}"}<ret>}`
-To use it, hit the user key (comma) followed by 'w'`.
+Use the following keybinding to have the amount of words in the current buffer displayed in the statusbar:  
+`map global user 'w' %{:echo %sh{wc -w <lt><lt><lt> "${kak_selection}"}<ret>}`
+To use it, select some text, and hit the user key (comma) followed by 'w'`.
 
 ## Scripts
 
