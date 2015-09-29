@@ -35,4 +35,4 @@ To use it, select some text, and hit the user key (comma) followed by 'w'`.
 ## Scripts
 
 ### Highlight FIXME/TODO/XXX keywords in comments
-Source the following script in your `kakrc`: [gdt.kak](https://gist.github.com/lenormf/9b5c08a6720a25a260f3). It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
+Source the following script in your `kakrc`: https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
