@@ -8,7 +8,7 @@ Use the `grepcmd` option, for *Ag*, set it to `ag --column` for example
 
 ### Display line numbers for all files
 Declare this hook into your `kakrc` file:  
-`hook WinCreate .* %{addhl number_lines}`
+`hook global WinCreate .* %{addhl number_lines}`
 
 ### Automatically break lines at 80 char
 The following hook will do the trick, when added to your `kakrc`:  
