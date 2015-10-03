@@ -6,8 +6,8 @@
 ## Installation _TLDR_
 1. Clone repository
 2. <code>cd</code> into <code>src</code> subdirectory
-3. run <code>make</code> to compile on kakoune your machine
-3. run <code>make userconfig</code> to make the binary available in your PATH 
+3. <code>make</code> to compile on kakoune your machine
+3. <code>make userconfig</code> to make the binary available in your PATH 
 
 ## Installation
 You can get started with kakoune by cloning the repository, going into the `src/` subdirectory, doing `make` followed by `make userconfig`. Once that is done, you can run directly `kak` from the `src/` directory.
