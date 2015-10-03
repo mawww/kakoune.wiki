@@ -5,7 +5,7 @@
 
 ## Installation _TLDR_
 1. Clone repository
-2. in <code>src</code> subdirectory
+2. <code>cd</code> into <code>src</code> subdirectory
 3. run <code>make</code> to compile on kakoune your machine
 3. run <code>make userconfig</code> to make the binary available in your PATH 
 
