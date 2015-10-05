@@ -1,0 +1,2 @@
+# Adding a Syntax Highlighter
+Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the <code>README.asciidoc</code> file, along with reading an existing highlighter that should give you a good idea of how highlighting works.
