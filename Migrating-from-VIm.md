@@ -66,6 +66,8 @@ alphabetic chars had to change.
 to emulate :g or :v, use % to select the whole buffer, alt-s to get
 one selection by line, and then alt-k or alt-K in order to keep only the
 selections matching (or not matching) the entered regex.
+## Your <code>kakrc</code>
+https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc
 ## Composing commands
 Just like vi commands, Kakoune movements and selection commands can be composed. But knowing how many words there are between the cursor and the target is not a trivial task and takes quite some practice. In vi, it is not possible to incrementally change the effect of an operation in normal mode. But Kakoune is, so to speak, in visual mode by default. This makes composing operations, guess what, quite visual.
 Regarding selections, as Kakoune displays them, you should not have to count, you can just do 5 hit on W to add 5 words in the selection (just stop when you see the selection is good), or 5 hits on w to select the 5th word from current cursor (similarly, just stop when the word selected it the one you want).
