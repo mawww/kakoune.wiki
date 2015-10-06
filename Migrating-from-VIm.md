@@ -71,8 +71,8 @@ selections matching (or not matching) the entered regex.
 
 ## Your <code>kakrc</code>
 Just like vim, you can keep an rc-file with your settings. When compiling from source, you have to `source 'path/to/mykakrc'` inside the `kakrc` in the `src` subdirectory.
-[here](https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc)
-[here](https://github.com/mawww/kakoune/search?utf8=%E2%9C%93&q=kakrc)
+[Gists](https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc)
+[Repos](https://github.com/mawww/kakoune/search?utf8=%E2%9C%93&q=kakrc)
 
 ## Composing commands
 Just like vi commands, Kakoune movements and selection commands can be composed. But knowing how many words there are between the cursor and the target is not a trivial task and takes quite some practice. In vi, it is not possible to incrementally change the effect of an operation in normal mode. But Kakoune is, so to speak, in visual mode by default. This makes composing operations, guess what, quite visual.
