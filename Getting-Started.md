@@ -1,5 +1,5 @@
 # Installation
-Kakoune works greate with [Tilda](https://github.com/lanoxx/tilda) and the default OSX Terminal in combination with 
+Kakoune works greate with [Tilda](https://github.com/lanoxx/tilda) and the default OSX Terminal in combination with [tmux](https://tmux.github.io/).
 ## Requirements (Unix)
 - libboost
 - libncursesw5-dev (wide character support
