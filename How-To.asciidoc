@@ -32,6 +32,10 @@ Use the following keybinding to have the amount of words in the current buffer d
 `map global user 'w' %{:echo %sh{wc -w <lt><lt><lt> "${kak_selection}"}<ret>}`
 To use it, select some text, and hit the user key (comma) followed by 'w'`.
 
+### Case insensitive search
+It is possible to make case insensitive regex by prefixing expression with `(?i)`. More information on supported regex https://github.com/mawww/kakoune#regex-syntax[Regex syntax].
+
+
 ## Scripts
 
 ### Highlight FIXME/TODO/XXX keywords in comments
