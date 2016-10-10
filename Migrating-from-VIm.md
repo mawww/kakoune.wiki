@@ -90,3 +90,8 @@ count, you can just do 5 hit on W to add 5 words in the selection (just
 stop when you see the selection is good), or 5 hits on w to select the
 5th word from current cursor (similarly, just stop when the word
 selected it the one you want).
+
+## Autocmd
+
+Vim's `autocmd`s equivalent in Kakoune terms are [hooks](https://github.com/mawww/kakoune#89-hooks).
+They let you register commands to be executed when certain events arise.
