@@ -95,3 +95,5 @@ selected it the one you want).
 
 Vim's `autocmd`s equivalent in Kakoune terms are [hooks](https://github.com/mawww/kakoune#89-hooks).
 They let you register commands to be executed when certain events arise.
+
+To temporarily disable hooks for a given command, press `\` key in normal mode. A [no-hooks] flag will appear in the status line.
