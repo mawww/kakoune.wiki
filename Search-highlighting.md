@@ -1,0 +1,33 @@
+Search highlighting
+-------------------
+
+First add a `search` face.
+
+``` kak
+face search +bi
+```
+
+Then enable search highlighting.
+
+``` kak
+addhl dynregex '%reg{/}' 0:search
+```
+
+Smart search highlighting
+-------------------------
+
+Enable search highlighting in context of search.
+
+``` kak
+hook global NormalKey [/?*nN]|<a-[/?*nN]> %{ try %{
+  addhl dynregex '%reg{/}' 0:search
+}
+
+hook global NormalKey <esc> %{ try %{
+  rmhl dynregex_%reg{<slash>}
+}
+```
+
+Now you can press `Escape` to disable search highlighting.
+
+Search highlighting is re-enabled when you are searching.
