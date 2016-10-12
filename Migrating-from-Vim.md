@@ -57,12 +57,12 @@ Kakoune using shifted moves to append to selection, so moves that were
 bound to non alphabetic chars had to change.
 
 * `%` become `m` (for matching), however `m` will replace selection with
-  the next block, if you want to get a selection from current point to
-  next block end, you should use `<space>M` (`<space>` clears the
-  selection to one character)
+  the next block, if you want to get a selection from current cursor to
+  next block end, you should use `;M` (`;` clears the selection to one
+  character)
 
-* `0` and `$` became `alt-h` and `alt-l`. Another binding is `gh` and
-  `gl`.
+* `0` and `$` became `alt-h` and `alt-l` (selects from cursor to begin/end
+  of line) or `gh` and `gl` (move cursor and anchor to begin/end of line).
 
 `:[gv]/re/cmd`
 to emulate `:g` or `:v`, use `%` to select the whole buffer, `alt-s` to
@@ -72,9 +72,8 @@ only the selections matching (or not matching) the entered regex.
 
 
 ## Your <code>kakrc</code>
-Just like vim, you can keep an rc-file with your settings. When
-compiling from source, you have to `source 'path/to/mykakrc'` inside the
-`kakrc` in the `src` subdirectory.
+Just like vim, you can keep an rc-file with your settings. It should
+be located in `$XDG_CONFIG_HOME/kak/kakrc` (usually `~/.config/kak/kakrc`)
 [Gists](https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc)
 [Repos](https://github.com/mawww/kakoune/search?utf8=%E2%9C%93&q=kakrc)
 
