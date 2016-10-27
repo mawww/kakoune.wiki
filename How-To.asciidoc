@@ -40,3 +40,20 @@ It is possible to make case insensitive regex by prefixing expression with `(?i)
 
 ### Highlight FIXME/TODO/XXX keywords in comments
 Source the following script in your `kakrc`: https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
+
+## Building Kakoune
+
+### Building with clang
+Bash shell
+[source,shell]
+----
+cd src
+export CXX=clang++-3.5 ; make
+----
+
+Fish shell
+[source,shell]
+----
+cd src
+env CXX=clang++-3.5 make
+----
