@@ -21,11 +21,11 @@ Enable search highlighting in context of search.
 ``` kak
 hook global NormalKey [/?*nN]|<a-[/?*nN]> %{ try %{
   addhl dynregex '%reg{/}' 0:search
-}
+}}
 
 hook global NormalKey <esc> %{ try %{
   rmhl dynregex_%reg{<slash>}
-}
+}}
 ```
 
 Now you can press `Escape` to disable search highlighting.
