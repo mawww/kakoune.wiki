@@ -28,7 +28,7 @@ _For iTerm2, you can set the option key as meta by going to iTerm > Preferences 
 <tr><th>&amp;</th><td>align selection cursors</td><td>copy indentation</td><td/></tr>
 <tr><th>&#8217;</th><td>rotate main selection</td><td>rotate selections content</td><td/></tr>
 <tr><th>*</th><td>set search pattern to main selection content</td><td>set search pattern to main selection content, do not detect words</td><td/></tr>
-<tr><th>,</th><td>user mappings</td><td/><td/></tr><tr><th>.</th><td>repeat last insert command</td><td/>repeat last object of t/f selection command<td/></tr>
+<tr><th>,</th><td>user mappings</td><td/><td/></tr><tr><th>.</th><td>repeat last insert command</td><td>repeat last object of t/f selection command</td><td/></tr>
 <tr><th>/</th><td>select next given regex match</td><td>select previous given regex match</td><td/></tr>
 <tr><th>\</th><td>disable hooks</td><td></td><td/></tr>
 <tr><th>:</th><td>enter command prompt</td><td>ensure selection cursor is after anchor</td><td/></tr>
