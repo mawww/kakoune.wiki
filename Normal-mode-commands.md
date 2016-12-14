@@ -5,7 +5,7 @@ _By default, the Alt-key doesn’t work in Mac OSX-Terminal. Today I found a sim
 Terminal > Preferences > Settings > Keyboard
 Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 
-_For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key.
+_For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th></tr></thead><tbody>
