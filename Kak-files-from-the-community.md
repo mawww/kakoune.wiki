@@ -1,0 +1,11 @@
+# Kak files from the community.
+
+Blindly copy-pasting hundreds of lines from someone-else kakrc file is not something beneficial in the long run (bloat, extraneous features…).
+
+Nevertheless, having some kind of inspiration on how to combine commands or how to tame the syntax can't really hurt.
+
+So here's a list of kak files written by community members to help you as a starting point:
+
+- [mawww kakrc](https://github.com/mawww/config/blob/master/kakrc)
+- [lenormf kakoune-extra](https://github.com/lenormf/kakoune-extra)
+- [alexherbo2 kakrc](https://github.com/alexherbo2/dotfiles/tree/master/kak)
