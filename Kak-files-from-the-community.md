@@ -1,5 +1,3 @@
-# Kak files from the community.
-
 Blindly copy-pasting hundreds of lines from someone-else kakrc file is not something beneficial in the long run (bloat, extraneous features…).
 
 Nevertheless, having some kind of inspiration on how to combine commands or how to tame the syntax can't really hurt.
