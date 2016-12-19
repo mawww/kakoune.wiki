@@ -43,8 +43,17 @@ To use it, select some text, and hit the user key (comma) followed by 'w'`.
 It is possible to make case insensitive regex by prefixing expression with `(?i)`. More information on supported regex https://github.com/mawww/kakoune#regex-syntax[Regex syntax].
 
 ### Insert Spaces When Tab is Pressed
+Put this two lines in your kakrc
+```
+map global insert <tab> '<a-;><gt>'
+```
+to automatically indent with spaces. The number of spaces specified in the `indentwidth` option will be used.
+It can be paired to an analogous commands that deindents when `shift`+`tab` is pressed
+```
+map global insert <backtab> '<a-;><lt>'
+```
 
-This is crucial if you're writing Python.  `map global insert <tab> <space><space><space><space>`
+
 
 ## Scripts
 
