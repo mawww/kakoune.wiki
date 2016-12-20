@@ -1,4 +1,4 @@
-You can put the following line in you kakrc:
+You can put the following line in your kakrc:
 ```
 hook global BufOpen .* %{editorconfig-load}
 ```
