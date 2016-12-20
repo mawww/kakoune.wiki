@@ -1,9 +1,9 @@
 # Adding a Syntax Highlighter
-Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the <code>README.asciidoc</code> file, along with reading an existing highlighter that should give you a good idea of how highlighting works.
+Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/manpages/highlighters.asciidoc) file, along with reading an existing highlighter that should give you a good idea of how highlighting works.
 
 ## Faces
 
-Default faces definitions can be found in [face_registry.cc](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc):
+Faces can be taken from the `colorscheme` files, which is what is usually done, or directly from the the list of [default faces](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc#L101):
 
 **Name, Foreground, Background**
 
