@@ -19,7 +19,7 @@ Declare this instead if you use tabs for indentation, where [tabstop] is the val
 
 ### Automatically break lines at 80 char
 The following hook will do the trick, when added to your `kakrc`:  
-`hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"`
+`hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"}`
 
 ### Paste some text from the clipboard without triggering indentation
 Use `\` before entering insert mode to prevent hooks from being executed in this insert session (`\i` for example, then use your terminal pasting capability like `shift-insert` or mouse middle click).
