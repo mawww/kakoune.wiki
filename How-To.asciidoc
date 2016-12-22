@@ -59,6 +59,9 @@ map global insert <backtab> '<a-;><lt>'
 hook window InsertChar \t %{ exec -draft -itersel h@ }
 ```
 
+When +\t+ is inserted, it will go back one char (+h+), and  expand tabs (+@+). 
+This in an exposable context (+-draft+) for each selection (+-itersel+).
+
 ## Scripts
 
 ### Highlight FIXME/TODO/XXX keywords in comments
