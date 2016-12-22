@@ -56,11 +56,17 @@ map global insert <backtab> '<a-;><lt>'
 
 ### Alternative method to insert spaces with tab
 ```
-hook window InsertChar \t %{ exec -draft -itersel h@ }
+hook buffer InsertChar \t %{ exec -draft -itersel h@ }
 ```
 
 When +\t+ is inserted, it will go back one char (+h+), and  expand tabs (+@+). 
 This in an exposable context (+-draft+) for each selection (+-itersel+).
+
+To put it in your kakrc, wrap it in a `WinCreate` hook:
+
+```
+hook global WinCreate .* %{ hook buffer InsertChar \t %{ exec -draft -itersel h@ } }
+```
 
 ## Scripts
 
