@@ -26,12 +26,11 @@ socket_file=$(kak -l | grep $server_name)
 
 if [[ $socket_file == "" ]]; then        
     # Create new kakoune deamon for current dir
-    # and run kakoune (with any arguments passed to the script)
     kak -d -s $server_name
-    kak -c $server_name $@
-else
-    kak -c $server_name $@
 fi
+
+# and run kakoune (with any arguments passed to the script)
+kak -c $server_name $@
 ```
 
 Once invoked it looks if there is a existing session for the current directory, if there is none then it will run kakoune in daemon mode with the basename of the current working directory as session name. Then it will connect to this session using `kak -c`. 
