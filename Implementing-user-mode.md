@@ -8,6 +8,7 @@ def -hidden repl-mode %{ on-key %{ %sh{
   esac
 }}}
 ```
+
 Then expose the mode on a key.
 
 ``` kak
