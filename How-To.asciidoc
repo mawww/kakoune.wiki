@@ -89,3 +89,13 @@ Fish shell
 cd src
 env CXX=clang++ make
 ----
+
+### Building on GuixSD
+Fish shell
+[source,shell]
+---
+cd kakoune/src
+guix environment --ad-hoc gcc@6.3.0 make@4.2.1 boost@1.61.0 ncurses@6.0 libstdc++@4.9.4 binutils@2.27
+make
+env LD_LIBRARY_PATH=$LIBRARY_PATH ./kak
+---
