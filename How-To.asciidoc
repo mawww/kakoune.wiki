@@ -54,21 +54,17 @@ It can be paired to an analogous commands that deindents when `shift`+`tab` is p
 map global insert <backtab> '<a-;><lt>'
 ```
 
-### Replace tab with spaces when tab is pressed
+### Expand tabs to spaces when tab is pressed
 This effectively makes tab jump to the next tabstop, and replace the newly inserted tab with the right amount of spaces.
 
 ```
-hook buffer InsertChar \t %{ exec -draft -itersel h@ }
+hook global WinCreate .* %{ 
+  hook window InsertChar \t %{ exec -draft -itersel h@ } 
+}
 ```
 
-When +\t+ is inserted, it will go back one char (+h+), and  expand tabs (+@+). 
-This in an exposable context (+-draft+) for each selection (+-itersel+).
-
-To put it in your kakrc, wrap it in a `WinCreate` hook:
-
-```
-hook global WinCreate .* %{ hook buffer InsertChar \t %{ exec -draft -itersel h@ } }
-```
+When +\t+ is inserted, it will go back one char (`h`), and  expand tabs (`@`). 
+This in an exposable context (`-draft`) for each selection (`-itersel`).
 
 ## Scripts
 
