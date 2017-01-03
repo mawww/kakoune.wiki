@@ -10,7 +10,7 @@ face search +bi
 Then enable search highlighting.
 
 ``` kak
-addhl dynregex '%reg{/}' 0:search
+add-highlighter dynregex '%reg{/}' 0:search
 ```
 
 Smart search highlighting
@@ -20,11 +20,11 @@ Enable search highlighting in context of search.
 
 ``` kak
 hook global NormalKey [/?*nN]|<a-[/?*nN]> %{ try %{
-  addhl dynregex '%reg{/}' 0:search
+  add-highlighter dynregex '%reg{/}' 0:search
 }}
 
 hook global NormalKey <esc> %{ try %{
-  rmhl dynregex_%reg{<slash>}
+  remove-highlighter dynregex_%reg{<slash>}
 }}
 ```
 
