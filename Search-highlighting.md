@@ -31,3 +31,7 @@ hook global NormalKey <esc> %{ try %{
 Now you can press `Escape` to disable search highlighting.
 
 Search highlighting is re-enabled when you are searching.
+
+### Source
+
+[search.kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/autoload/rc/search.kak)
