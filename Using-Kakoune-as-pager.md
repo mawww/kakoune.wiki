@@ -1,7 +1,7 @@
 Pager
 -----
 
-`.config/kak/bin/pager`
+[.config/kak/bin/pager](https://github.com/alexherbo2/dotfiles/blob/master/kak/bin/pager)
 
 ``` sh
 #!/bin/sh
@@ -20,7 +20,7 @@ PAGER=$XDG_CONFIG_HOME/kak/bin/pager
 Manual pager
 ------------
 
-`.config/kak/bin/man-pager`
+[.config/kak/bin/man-pager](https://github.com/alexherbo2/dotfiles/blob/master/kak/bin/man-pager)
 
 ``` sh
 #!/bin/sh
