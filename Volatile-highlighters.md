@@ -6,11 +6,11 @@ The highlighting gives useful visual feedback for what your operation actually c
 face volatile +bi
 
 hook global NormalKey [ydcpP] %{ try %{
-  add-highlighter dynregex '%reg{"}' 0:volatile
+  add-highlighter dynregex \Q%reg{"}\E 0:volatile
 }}
 
 hook global NormalKey [^ydcpP] %{ try %{
-  remove-highlighter dynregex_%reg{"}
+  remove-highlighter dynregex_\Q%reg{"}\E
 }}
 ```
 
