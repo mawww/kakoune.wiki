@@ -69,15 +69,15 @@ to emulate `:g` or `:v`, use `%` to select the whole buffer, `alt-s` to
 get one selection by line, and then `alt-k` or `alt-K` in order to keep
 only the selections matching (or not matching) the entered regex.
 
-
-
 ## Your <code>kakrc</code>
+
 Just like vim, you can keep an rc-file with your settings. It should
 be located in `$XDG_CONFIG_HOME/kak/kakrc` (usually `~/.config/kak/kakrc`)
 [Gists](https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc)
 [Repos](https://github.com/mawww/kakoune/search?utf8=%E2%9C%93&q=kakrc)
 
 ## Composing commands
+
 Just like vi commands, Kakoune movements and selection commands can be
 composed. But knowing how many words there are between the cursor and
 the target is not a trivial task and takes quite some practice. In vi,
@@ -96,3 +96,7 @@ Vim's `autocmd`s equivalent in Kakoune terms are [hooks](https://github.com/maww
 They let you register commands to be executed when certain events arise.
 
 To temporarily disable hooks for a given command, press `\` key in normal mode. A [no-hooks] flag will appear in the status line.
+
+## Marks
+
+The `z` key is used to deal with marks (it's used for folding commands in vim). In kakoune marks are tightly related to `registers`, i.e. when you want to set the `a` mark the current selections coordinates are stored in the `a` register.
