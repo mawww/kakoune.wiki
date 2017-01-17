@@ -8,3 +8,4 @@ So here's a list of kak files written by community members to help you as a star
 - [lenormf kakoune-extra](https://github.com/lenormf/kakoune-extra)
 - [alexherbo2 kakrc](https://github.com/alexherbo2/dotfiles/tree/master/kak)
 - [rlofc kakrc](https://github.com/rlofc/dotfiles/tree/master/kak)
+- [casimir kakoune-extra](https://github.com/casimir/kakoune-extra)
