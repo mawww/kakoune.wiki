@@ -31,3 +31,7 @@ def -docstring 'invoke fzf to select a buffer' \
     fi
 }}
 ```
+
+## Fast file finder: [fasd](https://github.com/clvv/fasd) integration
+
+Add <code>function k () kak \`fasd -f $1\`</code> to your .zshrc to open frecent files with <code>k filename</code>
