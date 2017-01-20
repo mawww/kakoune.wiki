@@ -8,6 +8,8 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
+The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as you need.
+
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
 <tr><th>a</th><td>insert after selected text</td><td>select whole object</td><td/><td>last buffer</td></tr>
 <tr><th>A</th><td>insert at line end</td><td/><td/><td></td></tr>
@@ -16,6 +18,7 @@ _For iTerm2, you can set the option key as meta by going to iTerm > Preferences 
 <tr><th>c</th><td>change selected text</td><td/><td/><td>window center</td></tr>
 <tr><th>C</th><td>copy selection on next lines</td><td>copy selection on previous lines</td><td/><td></td></tr>
 <tr><th>d</th><td>erase selected text</td><td/><td/><td></td></tr>
+<tr><th>D</th><td></td><td/><td/><td></td></tr>
 <tr><th>e</th><td>select to next word end</td><td>select to next WORD end</td><td/><td>buffer end</td></tr>
 <tr><th>E</th><td>extend to next word end</td><td>extend to next WORD end</td><td/><td></td></tr>
 <tr><th>f</th><td>select to next character included</td><td>select to previous character included</td><td>scroll one page down</td><td>file</td></tr>
@@ -57,6 +60,7 @@ _For iTerm2, you can set the option key as meta by going to iTerm > Preferences 
 <tr><th>x</th><td>select line</td><td>extend selections to whole lines</td><td/><td></td></tr>
 <tr><th>X</th><td>extend line</td><td>crop selections to whole lines</td><td/><td></td></tr>
 <tr><th>y</th><td>yank selected text</td><td/><td/><td></td></tr>
+<tr><th>Y</th><td></td><td/><td/><td></td></tr>
 <tr><th>z</th><td>restore selections</td><td/><td/><td></td></tr>
 <tr><th>Z</th><td>save selections</td><td/><td/><td></td></tr>
 <tr><th>!</th><td>insert command output</td><td>append command output</td><td/><td></td></tr>
