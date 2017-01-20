@@ -100,3 +100,7 @@ To temporarily disable hooks for a given command, press `\` key in normal mode. 
 ## Marks
 
 The `z` key is used to deal with marks (it's used for folding commands in vim). In kakoune marks are tightly related to `registers`, i.e. when you want to set the `a` mark the current selections coordinates are stored in the `a` register.
+
+## Code folding
+
+There's currently no implementation of this feature. Follow this issue to discover how it goes: https://github.com/mawww/kakoune/issues/453
