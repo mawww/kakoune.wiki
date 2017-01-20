@@ -18,5 +18,3 @@ If you would like to install kakoune on you system, you can use `make install`, 
 ## For vim users
 If you are familiar with Vim, please read the [VIMTOKAK](https://github.com/mawww/kakoune/blob/master/VIMTOKAK) file for a fast introduction.
 
-## Fast file finder: [fasd](https://github.com/clvv/fasd) integration
-Add <code>function k () kak \`fasd -f $1\`</code> to your .zshrc to open frecent files with <code>k filename</code>
