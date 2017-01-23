@@ -27,7 +27,7 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>G</th><td>extend to location</td><td/><td/><td></td></tr>
 <tr><th>h</th><td>move left</td><td>select to line begin</td><td/><td>line begin</td></tr>
 <tr><th>H</th><td>extend left</td><td>extend to line begin</td><td/><td></td></tr>
-<tr><th>i</th><td>insert before selected text</td><td>select inner object</td><td>jump forward in jump list</td><td></td></tr>
+<tr><th>i</th><td>insert before selected text</td><td>select inner object</td><td>jump forward in jump list</td><td>line begin (non blank)</td></tr>
 <tr><th>I</th><td>insert at line begin</td><td/><td/><td></td></tr>
 <tr><th>j</th><td>move down</td><td>join lines</td><td/><td>buffer bottom</td></tr>
 <tr><th>J</th><td>extend down</td><td>join lines and select spaces</td><td/><td></td></tr>
