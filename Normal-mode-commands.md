@@ -11,6 +11,7 @@ _For iTerm2, you can set the option key as meta by going to iTerm > Preferences 
 The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as you need.
 
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
+
 <tr><th>a</th><td>insert after selected text</td><td>select whole object</td><td/><td>last buffer</td></tr>
 <tr><th>A</th><td>insert at line end</td><td/><td/><td></td></tr>
 <tr><th>b</th><td>select to previous word start</td><td>select to previous WORD start</td><td>scroll one page up</td><td>window bottom</td></tr>
@@ -63,36 +64,57 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>Y</th><td></td><td/><td/><td></td></tr>
 <tr><th>z</th><td>restore selections</td><td/><td/><td></td></tr>
 <tr><th>Z</th><td>save selections</td><td/><td/><td></td></tr>
+
+<tr><th colspan="5">external shell commands</th></tr>
 <tr><th>!</th><td>insert command output</td><td>append command output</td><td/><td></td></tr>
 <tr><th>$</th><td>pipe each selection through shell command and keep the ones whose command succeed</td><td/><td/><td></td></tr>
-<tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
+<tr><th>|</th><td>pipe each selection through filter and replace with output</td><td>pipe each selection through command and ignore output</td><td/><td></td></tr>
+
+<tr><th colspan="5">align / indent</th></tr>
 <tr><th>&amp;</th><td>align selection cursors</td><td>copy indentation</td><td/><td></td></tr>
-<tr><th>&#8217;</th><td>rotate main selection</td><td>rotate selections content</td><td/><td></td></tr>
-<tr><th>*</th><td>set search pattern to main selection content</td><td>set search pattern to main selection content, do not detect words</td><td/><td></td></tr>
-<tr><th>,</th><td>user mappings</td><td/><td/><td></td></tr>
-<tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
-<tr><th>/</th><td>select next given regex match</td><td>select previous given regex match</td><td/><td></td></tr>
-<tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
-<tr><th>:</th><td>enter command prompt</td><td>ensure selection cursor is after anchor</td><td/><td></td></tr>
-<tr><th>;</th><td>reduce selections to their cursor</td><td>swap selections cursor and anchor</td><td/><td></td></tr>
+<tr><th>@</th><td>convert tabs to spaces in selections</td><td>convert spaces to tabs in selections</td><td/><td></td></tr>
 <tr><th>&lt;</th><td>deindent</td><td>deindent, not including incomplete indent</td><td/><td></td></tr>
 <tr><th>&gt;</th><td>indent</td><td>indent, including empty lines</td><td/><td></td></tr>
+
+<tr><th colspan="5">selections</th></tr>
+<tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
+<tr><th>&#8217;</th><td>rotate main selection</td><td>rotate selections content</td><td/><td></td></tr>
+<tr><th>;</th><td>reduce selections to their cursor</td><td>swap selections cursor and anchor</td><td/><td></td></tr>
+
+<tr><th colspan="5">search</th></tr>
+<tr><th>*</th><td>set search pattern to main selection content</td><td>set search pattern to main selection content, do not detect words</td><td/><td></td></tr>
+<tr><th>/</th><td>select next given regex match</td><td>select previous given regex match</td><td/><td></td></tr>
 <tr><th>?</th><td>extend with next given regex match</td><td>extend with previous given regex match</td><td/><td></td></tr>
-<tr><th>@</th><td>convert tabs to spaces in selections</td><td>convert spaces to tabs in selections</td><td/><td></td></tr>
+
+<tr><th colspan="5">text-objects</th></tr>
 <tr><th>[</th><td>select to object start</td><td>select to inner object start</td><td/><td></td></tr>
 <tr><th>]</th><td>select to object end</td><td>select to inner object end</td><td/><td></td></tr>
-<tr><th>`</th><td>convert to lower case in selections</td><td>swap case in selections</td><td/><td></td></tr>
 <tr><th>{</th><td>extend to object start</td><td>extend to inner object start</td><td/><td></td></tr>
-<tr><th>|</th><td>pipe each selection through filter and replace with output</td><td>pipe each selection through command and ignore output</td><td/><td></td></tr>
 <tr><th>}</th><td>extend to object end</td><td>extend to inner object end</td><td/><td></td></tr>
+
+<tr><th colspan="5">text case</th></tr>
+<tr><th>`</th><td>convert to lower case in selections</td><td>swap case in selections</td><td/><td></td></tr>
 <tr><th>~</th><td>convert to upper case in selections</td><td/><td/><td></td></tr>
+
+<tr><th colspan="5"></th></tr>
+<tr><th>,</th><td>user mappings</td><td/><td/><td></td></tr>
+<tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
+<tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
+<tr><th>:</th><td>enter command prompt</td><td>ensure selection cursor is after anchor</td><td/><td></td></tr>
+
+<tr><th colspan="5"></th></tr>
+<tr><th>Up</th><td>move up</td><td/><td/><td></td></tr>
 <tr><th>Down</th><td>move down</td><td/><td/><td></td></tr>
-<tr><th>End</th><td>select to line end</td><td/><td/><td></td></tr>
-<tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
-<tr><th>Home</th><td>select to line begin</td><td/><td/><td></td></tr>
 <tr><th>Left</th><td>move left</td><td/><td/><td></td></tr>
+<tr><th>Right</th><td>move right</td><td/><td/><td></td></tr>
+
+<tr><th>Home</th><td>select to line begin</td><td/><td/><td></td></tr>
+<tr><th>End</th><td>select to line end</td><td/><td/><td></td></tr>
+
 <tr><th>PageDown</th><td>scroll one page down</td><td/><td/><td></td></tr>
 <tr><th>PageUp</th><td>scroll one page up</td><td/><td/><td></td></tr>
-<tr><th>Right</th><td>move right</td><td/><td/><td></td></tr>
+
 <tr><th>Space</th><td>remove all selection except main</td><td>remove main selection</td><td/><td></td></tr>
-<tr><th>Up</th><td>move up</td><td/><td/><td></td></tr></tbody></table>
+<tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
+
+</tbody></table>
