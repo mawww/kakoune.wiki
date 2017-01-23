@@ -29,5 +29,6 @@ Welcome to the kakoune wiki!
 - [Windows tips](https://github.com/mawww/kakoune/wiki/Windows-tips)
 - [EditorConfig](https://github.com/mawww/kakoune/wiki/EditorConfig)
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
+- [Ranger](https://github.com/mawww/kakoune/wiki/Ranger)
 - [Surround selections](https://github.com/mawww/kakoune/wiki/Surround-selections)
 - [Kak daemon helper bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub)
