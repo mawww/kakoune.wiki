@@ -6,6 +6,12 @@ def git-edit -params 1 -shell-candidates %{ git ls-files } %{ edit %arg{1} }
 
 ## FZF
 
+[fzf](https://github.com/junegunn/fzf) is a basic fuzzy finder tool used to interactively filter large lists of data in a shell.
+
+In the following snippets, a tmux pane is opened with fzf ready to filter a list of files and a list of current buffers.
+
+Other kakoune lists could be filtered this way, taking [fzf.vim](https://github.com/junegunn/fzf.vim) as inspiration.
+
 ```kak
 def -docstring 'invoke fzf to open a file' \
   fzf-file %{ %sh{
