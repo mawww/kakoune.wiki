@@ -1,4 +1,4 @@
-[ranger](http://ranger.nongnu.org) is a console file manager with vi key bindings. It provides a minimalistic and nice curses interface with a view on the directory hierarchy.
+[ranger](http://ranger.nongnu.org) is a console file manager with vi key bindings. It provides a minimalist and nice curses interface with a view on the directory hierarchy.
 
 kakoune ships with a handy [`ranger` command](https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak) that opens a ranger instance in a tmux pane on the right. Selecting a file in this explorer loads its content in the kakoune on the left pane and let the ranger instance running.
 
@@ -37,3 +37,17 @@ map global user r :ranger<ret>
 Also you may encounter jobs control issues by opening tmux panes with the kakoune `new` command. For instance you may have difficulties using `<ctrl-z>` in the newly created pane.
 To circumvent this problem, use your normal tmux shortcut to open this new pane and run a kakoune instance connected to the same session as the previous pane.
 This session workflow is described in this [bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub).
+
+### Callback command after kakoune process unsuspension
+
+To reduce typing even more in this workflow, you can use the following kakoune command:
+
+```
+def suspend -params 1 %{ %sh{
+  /usr/bin/kill -SIGTSTP $PPID
+  echo "$1"
+}}
+```
+You can use it this way in kakoune command line: `:suspend ranger` (and of course map it to a key for quick access like `map global user z ':suspend ranger'`)
+
+What it does, is the same as manually typing `<ctrl-z>` (the first line), getting you back on your shell. You then start ranger with `rr` and select the files you need. The magic happens when you type `fg` to return to the suspended kakoune. It will execute the kakoune command passed as an argument as `:suspend` (line 2), which is `:ranger` in our case. So here, it will automatically edit the files we have chosen.
