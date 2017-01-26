@@ -32,3 +32,4 @@ Welcome to the kakoune wiki!
 - [Ranger](https://github.com/mawww/kakoune/wiki/Ranger)
 - [Surround selections](https://github.com/mawww/kakoune/wiki/Surround-selections)
 - [Kak daemon helper bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub)
+- [JSON-RPC UI](https://github.com/mawww/kakoune/wiki/JSON-RPC)
