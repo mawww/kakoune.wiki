@@ -52,13 +52,13 @@ We just discovered how to get messages from kakoune, but how do speak to it? Usi
 Open a new terminal and create a FIFO:
 
 ```sh
-mkfifo tmp/magritte
+mkfifo /tmp/magritte
 ```
 
 Start a new json kakoune client and plug in on this FIFO.
 
 ```sh
-kak -c yolo -ui json -e 'set global autoinfo normal' < tmp/magritte
+kak -c yolo -ui json -e 'set global autoinfo normal' < /tmp/magritte
 ```
 
 Note that we also enabled a kakoune option which basically activate info all the time. You can consider it as a help++.
@@ -66,7 +66,7 @@ Note that we also enabled a kakoune option which basically activate info all the
 Now, let's talk to kakoune through JSON-RPC protocol.
 
 ```sh
-echo '{ "jsonrpc": "2.0", "method": "keys", "params": ["iHello<esc>"] }' > tmp/magritte 
+echo '{ "jsonrpc": "2.0", "method": "keys", "params": ["iHello<esc>"] }' > /tmp/magritte 
 ```
 
 If you still have your normal kakoune client running on the `yolo` session, you should see the word `Hello` appear in the buffer. On the second client, you'll see draw command.
@@ -74,7 +74,7 @@ If you still have your normal kakoune client running on the `yolo` session, you 
 Let's try to trigger an info box:
 
 ```sh
-echo '{ "jsonrpc": "2.0", "method": "keys", "params": ["%sl<ret>d"] }' > tmp/magritte
+echo '{ "jsonrpc": "2.0", "method": "keys", "params": ["%sl<ret>d"] }' > /tmp/magritte
 ```
 Here, using the `d` key will trigger the info box `% : erase selected text`, and output in the second client:
 
