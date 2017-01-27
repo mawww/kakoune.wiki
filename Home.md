@@ -2,6 +2,8 @@ Welcome to the kakoune wiki!
 
 **The wiki is world writable, so do not hesitate to add information you found useful in it.**
 
+Common topics are also covered in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). Be sure to read those documents too.
+
 ---
 
 ## Introduction
@@ -15,6 +17,7 @@ Welcome to the kakoune wiki!
 - [Normal mode commands](https://github.com/mawww/kakoune/wiki/Normal-mode-commands)
 - [Avoid the escape key](https://github.com/mawww/kakoune/wiki/Avoid-the-escape-key)
 - [Implementing user mode (Leader key)](https://github.com/mawww/kakoune/wiki/Implementing-user-mode)
+- [Kakoune TV: screencasts with keys explanations](https://delapouite.github.io/kakoune-tv/)
 
 ## Code highlighting
 
