@@ -11,3 +11,4 @@ So here's a list of kak files written by community members to help you as a star
 - [rlofc kakrc](https://github.com/rlofc/dotfiles/tree/master/kak)
 - [casimir kakoune-extra](https://github.com/casimir/kakoune-extra)
 - [danr kakrc](https://github.com/danr/dotfiles/blob/master/config/kak/kakrc)
+- [WhatNodyn KakounePlugins](https://github.com/WhatNodyn/KakounePlugins)
