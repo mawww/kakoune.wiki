@@ -1,10 +1,5 @@
-To write newlines in the info boxes you need to have a string with actual
-newlines. There are many ways to do this, but one easy way is to make a
-multi-line (throwaway) variable:
+To write newlines in the info boxes you need to have a string with actual newlines, like this:
 
-    declare-option -hidden str _info_data %{First line in info box.
+    info %{First line in info box.
     Lots of information.
     Some more lines...}
-
-    info %opt{_info_data}
-    
