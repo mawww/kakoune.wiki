@@ -1,6 +1,6 @@
 Welcome to the kakoune wiki!
 
-**The wiki is world writable, so do not hesitate to add information you found useful in it.**
+**The wiki is world writable, so do not hesitate to add information you found useful in it.** (See [revisions history](https://github.com/mawww/kakoune/wiki/_history))
 
 Common topics are also covered in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). Be sure to read those documents too.
 
