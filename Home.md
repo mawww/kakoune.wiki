@@ -10,6 +10,7 @@ Common topics are also covered in the [official kakoune doc](https://github.com/
 
 - [Getting Started](https://github.com/mawww/kakoune/wiki/Getting-Started)
 - [Migrating from Vim](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim)
+- [Migrating from Vim popular plugins](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins)
 - [Generic How To](https://github.com/mawww/kakoune/wiki/How-To)
 
 ## Keys
