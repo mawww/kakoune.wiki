@@ -104,3 +104,8 @@ The `z` key is used to deal with marks (it's used for folding commands in vim). 
 ## Code folding
 
 There's currently no implementation of this feature. Follow this issue to discover how it goes: https://github.com/mawww/kakoune/issues/453
+
+## Vim plugins
+
+Most of Vim's power comes from its huge ecosystem of plugins. Many of them are not needed in kakoune because they are already provided as native commands.
+Checkout [this guide](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins) to learn mode about them.
