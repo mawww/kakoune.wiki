@@ -52,7 +52,7 @@ You can use it this way in kakoune command line: `:suspend ranger` (and of cours
 
 What it does, is the same as manually typing `<ctrl-z>` (the first line), getting you back on your shell. You then start ranger with `rr` and select the files you need. The magic happens when you type `fg` to return to the suspended kakoune. It will execute the kakoune command passed as an argument as `:suspend` (line 2), which is `:ranger` in our case. So here, it will automatically edit the files we have chosen.
 
-**Bonus**: If you don't want to type `rr` yourself after each suspend, you can let xdotool do the job, with this alternative version: 
+**Bonus**: If you don't want to type `rr` yourself after each suspend and `fg` to come back, you can let xdotool do the job, with this alternative version: 
 
 ```
 def suspend -params 2 %{ %sh{
@@ -61,5 +61,5 @@ def suspend -params 2 %{ %sh{
   echo "$2"
 }}
 
-map global user r ':suspend "ranger --choosefiles=/tmp/ranger-files" ranger<ret>'
+map global user r ':suspend "ranger --choosefiles=/tmp/ranger-files &&fg" ranger<ret>'
 ```
