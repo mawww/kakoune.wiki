@@ -1,5 +1,37 @@
 This page lists how tasks performed by popular Vim plugins can be executed by kakoune native commands.
 
+## tabular
+https://github.com/godlygeek/tabular
+
+Easily align text.
+
+#### vim usage
+
+from
+```
+one = 1
+two = 2
+three = 3
+four = 4
+```
+
+`:Tab/=`
+
+to
+```
+one   = 1
+two   = 2
+three = 3
+four  = 4
+```
+
+#### kakoune usage
+
+- select all buffer `%`
+- select all `=` chars with `s=`
+- use the align command `&`
+
+
 ## vim-exchange
 https://github.com/tommcdo/vim-exchange
 
@@ -24,4 +56,3 @@ I like bananas but I prefer chocolate
 - rotate the selections content with `<a-'>`
 
 Note that this approach is not limited to only 2 selections.
-
