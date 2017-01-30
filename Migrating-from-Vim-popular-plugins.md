@@ -56,3 +56,16 @@ I like bananas but I prefer chocolate
 - rotate the selections content with `<a-'>`
 
 Note that this approach is not limited to only 2 selections.
+
+## vim-highlightedyank
+https://github.com/machakann/vim-highlightedyank
+
+Make the yanked region apparent!
+
+### vim usage
+
+By adding this plugin, every time you yank something, like a text-object, it will briefly flash to visually confirm that you yanked what you intented.
+
+### kakoune usage
+
+This is in kakoune's DNA to always highlight the current selections, so there's no surprise. It always match your expectations.
