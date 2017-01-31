@@ -8,3 +8,4 @@ Other members can they chime in an offer their support or solutions.
 
 - `gF`: a more intelligent go to file command, that modify the current selection under / after the cursor so it matches a fs path, and try opening it by optionaly trying appending common file extension if needed.
 - surround.kak: better handling of asymmetric HTML/XML tags, like in the original. https://github.com/mawww/kakoune/wiki/Surround-selections
+- Keybinding for copying selections on matching substrings vertically #1116 https://github.com/mawww/kakoune/pull/1116
