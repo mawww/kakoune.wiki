@@ -1,8 +1,8 @@
-**This page is intended as an incubator for great kak script.**
+**This page is intended as an incubator for great kak scripts.**
 
-Members of the community can write down their ideas of functionalities that would improve the workflow that they don't have the time or skill to implement right now.
+Members of the community can write down ideas of functionalities they don't have the time or skill to implement right now.
 
-Other members can they chime in an offer their support or solutions.
+Other members can then chime in and offer their support or solutions.
 
 ## Wish list
 
