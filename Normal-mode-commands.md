@@ -62,8 +62,8 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>X</th><td>extend line</td><td>crop selections to whole lines</td><td/><td></td></tr>
 <tr><th>y</th><td>yank selected text</td><td/><td/><td></td></tr>
 <tr><th>Y</th><td></td><td/><td/><td></td></tr>
-<tr><th>z</th><td>restore selections</td><td/><td/><td></td></tr>
-<tr><th>Z</th><td>save selections</td><td/><td/><td></td></tr>
+<tr><th>z</th><td>restore selections</td><td>append selections from register</td><td/><td></td></tr>
+<tr><th>Z</th><td>save selections</td><td>append selections to register</td><td/><td></td></tr>
 
 <tr><th colspan="5">external shell commands</th></tr>
 <tr><th>!</th><td>insert command output</td><td>append command output</td><td/><td></td></tr>
