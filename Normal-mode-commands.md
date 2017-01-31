@@ -36,7 +36,7 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>K</th><td>extend up</td><td>keep selections not matching given regex</td><td/><td></td></tr>
 <tr><th>l</th><td>move right</td><td>select to line end</td><td/><td>line end</td></tr>
 <tr><th>L</th><td>extend right</td><td>extend to line end</td><td/><td></td></tr>
-<tr><th>m</th><td>select to matching character</td><td/><td/><td></td></tr>
+<tr><th>m</th><td>select to matching character</td><td>merge contiguous selections together</td><td/><td></td></tr>
 <tr><th>M</th><td>extend to matching character</td><td/><td/><td></td></tr>
 <tr><th>n</th><td>select next current search pattern match</td><td>select previous current search pattern match</td><td/><td></td></tr>
 <tr><th>N</th><td>extend with next current search pattern match</td><td>extend with previous current search pattern match</td><td/><td></td></tr>
