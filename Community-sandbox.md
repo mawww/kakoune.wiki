@@ -1,0 +1,10 @@
+**This page is intended as an incubator for great kak script.**
+
+Members of the community can write down their ideas of functionalities that would improve the workflow that they down have the time or skill to implement right now.
+
+Other members can they chime in an offer their support or solutions.
+
+## Wish list
+
+- `gF`: a more intelligent go to file command, that modify the current selection under / after the cursor so it matches a fs path, and try opening it by optionaly trying appending common file extension if needed.
+- surround.kak: better handling of asymmetric HTML/XML tags, like in the original. https://github.com/mawww/kakoune/wiki/Surround-selections
