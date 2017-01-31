@@ -1,6 +1,6 @@
 **This page is intended as an incubator for great kak script.**
 
-Members of the community can write down their ideas of functionalities that would improve the workflow that they down have the time or skill to implement right now.
+Members of the community can write down their ideas of functionalities that would improve the workflow that they don't have the time or skill to implement right now.
 
 Other members can they chime in an offer their support or solutions.
 
