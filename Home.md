@@ -25,6 +25,7 @@ Common topics are also covered in the [official kakoune doc](https://github.com/
 - [Syntax highlighting](https://github.com/mawww/kakoune/wiki/Syntax-Highlighting)
 - [Search highlighting](https://github.com/mawww/kakoune/wiki/Search-highlighting)
 - [Volatile highlighting](https://github.com/mawww/kakoune/wiki/Volatile-highlighters)
+- [Kakoune Ink: online editor to build colorschemes](https://delapouite.github.io/kakoune-ink/)
 
 ## Integration with OS and other tools
 
