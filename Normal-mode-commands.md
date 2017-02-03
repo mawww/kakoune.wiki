@@ -78,7 +78,8 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 
 <tr><th colspan="5">selections</th></tr>
 <tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
-<tr><th>&#8217;</th><td>rotate main selection</td><td>rotate selections content</td><td/><td></td></tr>
+<tr><th>'</th><td>rotate main selection</td><td>rotate main selection backwards</td><td/><td></td></tr>
+<tr><th>"</th><td>choose register</td><td>rotate selections content</td><td/><td></td></tr>
 <tr><th>;</th><td>reduce selections to their cursor</td><td>swap selections cursor and anchor</td><td/><td></td></tr>
 
 <tr><th colspan="5">search</th></tr>
