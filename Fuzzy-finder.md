@@ -1,3 +1,9 @@
+## Find
+
+``` kak
+def find -params 1 -shell-candidates %{ find -type f } %{ edit %arg{1} }
+```
+
 ## Git
 
 ``` kak
