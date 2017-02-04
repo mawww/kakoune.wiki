@@ -1,5 +1,12 @@
 This page lists how tasks performed by popular Vim plugins can be executed by kakoune native commands.
 
+## Plugins
+- [tabular](#tabular)
+- [vim-exchange](#vim-exchange)
+- [vim-highlightedyank](#vim-highlightedyank)
+- [vim-textobj-entire](#vim-textobj-entire)
+- [vim-textobj-indent](#vim-textobj-indent)
+
 ## tabular
 https://github.com/godlygeek/tabular
 
@@ -84,3 +91,15 @@ It avoids the `ggVG` dance. Let you do things like `yie` to yank all buffer.
 ### kakoune usage
 
 Use the builtin `&`. To yank all buffer: `&y`
+
+
+## vim-textobj-indent
+https://github.com/kana/vim-textobj-indent
+
+### vim usage
+
+Add the `i` text object to select a block of lines which are similarly indented to the current line. Example to delete `dii`.
+
+### kakoune usage
+
+Use the builtin `i` text object. Example to delete `<a-i>id`
