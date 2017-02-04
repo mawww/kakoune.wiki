@@ -57,6 +57,7 @@ I like bananas but I prefer chocolate
 
 Note that this approach is not limited to only 2 selections.
 
+
 ## vim-highlightedyank
 https://github.com/machakann/vim-highlightedyank
 
@@ -69,3 +70,17 @@ By adding this plugin, every time you yank something, like a text-object, it wil
 ### kakoune usage
 
 This is in kakoune's DNA to always highlight the current selections, so there's no surprise. It always match your expectations.
+
+
+## vim-textobj-entire
+https://github.com/kana/vim-textobj-entire
+
+Entire content of buffer.
+
+### vim usage
+
+It avoids the `ggVG` dance. Let you do things like `yie` to yank all buffer.
+
+### kakoune usage
+
+Use the builtin `&`. To yank all buffer: `&y`
