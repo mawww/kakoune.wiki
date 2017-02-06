@@ -105,6 +105,13 @@ The `z` key is used to deal with marks (it's used for folding commands in vim). 
 
 There's currently no implementation of this feature. Follow this issue to discover how it goes: https://github.com/mawww/kakoune/issues/453
 
+## UI
+
+The terminology of some ui elements is a bit different, but they work the same:
+
+- `listchars`, `lsc`: `add-highligher show_whitespaces`
+- `signs`, SignColumn (limited to 2 chars in vim): `add-highlighter flag_lines`
+
 ## Vim plugins
 
 Most of Vim's power comes from its huge ecosystem of plugins. Many of them are not needed in kakoune because they are already provided as native commands.
