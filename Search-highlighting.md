@@ -1,13 +1,13 @@
 Search highlighting
 -------------------
 
-First add a `search` face.
+First add a `search` face. Here, it will emphasis the searched word in bold and italic without changing the foreground or background colors:
 
 ``` kak
 face search +bi
 ```
 
-Then enable search highlighting.
+Then enable search highlighting. Dynregex is plugged on the content of the search register `/`:
 
 ``` kak
 add-highlighter dynregex '%reg{/}' 0:search
