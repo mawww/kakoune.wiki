@@ -90,7 +90,7 @@ It avoids the `ggVG` dance. Let you do things like `yie` to yank all buffer.
 
 ### kakoune usage
 
-Use the builtin `&`. To yank all buffer: `&y`
+Use the builtin `%`. To yank all buffer: `%y`
 
 
 ## vim-textobj-indent
