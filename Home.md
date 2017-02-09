@@ -4,6 +4,8 @@ Welcome to the kakoune wiki!
 
 Common topics are also covered in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). Be sure to read those documents too.
 
+If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddit https://www.reddit.com/r/kakoune/
+
 ---
 
 ## Introduction
