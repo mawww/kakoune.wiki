@@ -61,7 +61,7 @@ To use it, select some text, and hit the user key (comma) followed by 'w'`.
 ### Case insensitive search
 It is possible to make case insensitive regex by prefixing expression with `(?i)`. More information on supported regex https://github.com/mawww/kakoune#regex-syntax[Regex syntax].
 
-### Insert Spaces When Tab is Pressed
+### Indent When Tab is Pressed
 
 Put this two lines in your kakrc
 ```
