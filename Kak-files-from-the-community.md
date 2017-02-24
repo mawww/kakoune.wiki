@@ -5,6 +5,7 @@ Nevertheless, having some kind of inspiration on how to combine commands or how 
 So here's a list of kak files written by community members to help you as a starting point:
 
 - [search results for kakrc in gists](https://gist.github.com/search?utf8=%E2%9C%93&q=kakrc)
+- [search results for kakoune in github label](https://github.com/search?q=topic%3Akakoune&type=Repositories)
 - [mawww kakrc](https://github.com/mawww/config/blob/master/kakrc)
 - [lenormf kakoune-extra](https://github.com/lenormf/kakoune-extra)
 - [alexherbo2 kakrc](https://github.com/alexherbo2/dotfiles/tree/master/kak)
