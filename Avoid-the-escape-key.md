@@ -9,3 +9,15 @@ hook global InsertChar j %{ try %{
   exec <esc>
 }}
 ```
+
+jk to escape
+------------
+
+For using `jk` to exit insert mode use the following snippet.
+
+``` kak
+hook global InsertChar k %{ try %{
+  exec -draft hH <a-k>jk<ret> d
+  exec <esc>
+}}
+```
