@@ -3,12 +3,14 @@ The common pattern to do that is to use the `on-key` command-line command, plus 
 ``` kak
 def -hidden command-mode %{
   info %{
-    :: command
+    <space>: command
+    e: edit
     b: buffer
   }
   on-key %{ %sh{
     case $kak_key in
-      :) echo exec : ;;
+      '<space>') echo exec : ;;
+      e) echo exec ':edit<space>' ;;
       b) echo buffer-mode ;;
     esac
   }
@@ -18,11 +20,13 @@ def -hidden command-mode %{
 ``` kak
 def -hidden buffer-mode %{
   info %{
+    <space>: buffer
     n: next
     p: previous
   }
   on-key %{ %sh{
     case $kak_key in
+      '<space>') echo exec ':buffer<space>' ;;
       n) echo buffer-next ;;
       p) echo buffer-previous ;;
     esac
