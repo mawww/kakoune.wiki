@@ -3,7 +3,7 @@ The common pattern to do that is to use the `on-key` command-line command, plus 
 ``` kak
 def -hidden command-mode %{
   info -title Commands %{
-    <space>: command
+    :: command
     e: edit
     b: buffer
     w: write
@@ -11,7 +11,7 @@ def -hidden command-mode %{
   }
   on-key %{ %sh{
     case $kak_key in
-      '<space>') echo exec : ;;
+      :) echo exec : ;;
       e) echo exec ':edit<space>' ;;
       b) echo buffer-mode ;;
       w) echo write ;;
