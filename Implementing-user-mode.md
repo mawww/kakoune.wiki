@@ -2,7 +2,7 @@ The common pattern to do that is to use the `on-key` command-line command, plus 
 
 ``` kak
 def -hidden command-mode %{
-  info %{
+  info -title 'Command commands' %{
     <space>: command
     e: edit
     b: buffer
@@ -23,7 +23,7 @@ def -hidden command-mode %{
 
 ``` kak
 def -hidden buffer-mode %{
-  info %{
+  info -title 'Buffer commands' %{
     <space>: buffer
     n: next
     p: previous
