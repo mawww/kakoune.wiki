@@ -2,7 +2,7 @@ The common pattern to do that is to use the `on-key` command-line command, plus 
 
 ``` kak
 def -hidden command-mode %{
-  info -title 'Command commands' %{
+  info -title Commands %{
     <space>: command
     e: edit
     b: buffer
