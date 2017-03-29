@@ -1,18 +1,39 @@
 The common pattern to do that is to use the `on-key` command-line command, plus the switch statement of your shell.
 
 ``` kak
-def -hidden repl-mode %{ on-key %{ %sh{
-  case $kak_key in
-    R) echo repl ;;
-    r) echo send-text ;;
-  esac
-}}}
+def -hidden command-mode %{
+  info %{
+    :: command
+    b: buffer
+  }
+  on-key %{ %sh{
+    case $kak_key in
+      :) echo exec : ;;
+      b) echo buffer-mode ;;
+    esac
+  }
+}}
+```
+
+``` kak
+def -hidden buffer-mode %{
+  info %{
+    n: next
+    p: previous
+  }
+  on-key %{ %sh{
+    case $kak_key in
+      n) echo buffer-next ;;
+      p) echo buffer-previous ;;
+    esac
+  }
+}}
 ```
 
 Then expose the mode on a key.
 
 ``` kak
-map global user r :repl-mode<ret>
+map global normal : :command-mode<ret>
 ```
 
 ## Spacemacs like info when pressing user key : 
