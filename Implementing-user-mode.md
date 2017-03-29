@@ -6,12 +6,16 @@ def -hidden command-mode %{
     <space>: command
     e: edit
     b: buffer
+    w: write
+    q: quit
   }
   on-key %{ %sh{
     case $kak_key in
       '<space>') echo exec : ;;
       e) echo exec ':edit<space>' ;;
       b) echo buffer-mode ;;
+      w) echo write ;;
+      q) echo quit ;;
     esac
   }
 }}
