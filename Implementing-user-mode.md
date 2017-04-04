@@ -3,9 +3,9 @@ The common pattern to do that is to use the `on-key` command-line command, plus 
 ``` kak
 def -hidden command-mode %{
   info -title Commands %{
-    :: command
+    :: command-line mode
     e: edit
-    b: buffer
+    b: buffer mode
     w: write
     q: quit
   }
