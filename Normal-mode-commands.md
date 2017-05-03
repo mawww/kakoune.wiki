@@ -52,8 +52,8 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>S</th><td>split selected text on regex matches</td><td/><td/><td></td></tr>
 <tr><th>t</th><td>select to next character</td><td>select to previous character</td><td/><td>window top</td></tr>
 <tr><th>T</th><td>extend to next character</td><td>extend to previous character</td><td/><td></td></tr>
-<tr><th>u</th><td>undo</td><td/><td/><td></td></tr>
-<tr><th>U</th><td>redo</td><td/><td/><td></td></tr>
+<tr><th>u</th><td>undo</td><td>move backward in history</td><td/><td></td></tr>
+<tr><th>U</th><td>redo</td><td>move forward in history</td><td/><td></td></tr>
 <tr><th>v</th><td>manipulate view</td><td/><td/><td></td></tr>
 <tr><th>V</th><td>lock view mode</td><td/><td/><td></td></tr>
 <tr><th>w</th><td>select to next word start</td><td>select to next WORD start</td><td/><td></td></tr>
