@@ -1,4 +1,4 @@
-By default `%opt{modelinefmt}` has the following value: `%val{bufname} %val{cursor_line}:%val{cursor_char_column}`
+By default `%opt{modelinefmt}` has the following value: `%val{bufname} %val{cursor_line}:%val{cursor_char_column} {{context_info}} {{mode_info}} - %val{client}@[%val{session}]`
 
 Here's an [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline (status bar)
 
