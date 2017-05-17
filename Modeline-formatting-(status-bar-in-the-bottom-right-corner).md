@@ -1,5 +1,13 @@
 By default `%opt{modelinefmt}` has the following value: `%val{bufname} %val{cursor_line}:%val{cursor_char_column} {{context_info}} {{mode_info}} - %val{client}@[%val{session}]`
 
+The modeline is regularly updated, so:
+
+```
+set global modelinefmt '%sh{date}'
+```
+will display the current date with elapsing seconds.
+
+
 Here's an [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline (status bar)
 
 ```
