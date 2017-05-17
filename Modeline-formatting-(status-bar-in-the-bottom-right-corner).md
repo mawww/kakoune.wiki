@@ -7,8 +7,22 @@ set global modelinefmt '%sh{date}'
 ```
 will display the current date with elapsing seconds.
 
+Display how many buffers are currently opened:
 
-Here's an [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline (status bar)
+```
+set global modelinefmt '%sh{bs=${kak_buflist//[^:]};echo $((${#bs}+1))} buffers'
+```
+Explanation:
+```
+# $kak_buflist is a string having each buffer name separated by a colon
+%sh{
+  bs=${kak_buflist//[^:]}; # erase non colon chars
+  echo $((${#bs}+1)) # count the number of colons, and add 1
+}
+```
+
+
+Here's another [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline (status bar)
 
 ```
 ## customize the status bar
