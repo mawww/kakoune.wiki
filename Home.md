@@ -109,30 +109,43 @@ hook global WinSetOption filetype=rust %{
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/julia.kak">Julia</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/latex.kak">Latex</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lua.kak">Lua</a></th>
 <td>✔</td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lisp.kak">LISP</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/makefile.kak">Makefile</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/markdown.kak">Markdown</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/moon.kak">MoonScript</a></th>
 <td>✔</td><td></td></tr>
+
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ocaml.kak">Ocaml</a></th>
+<td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/perl.kak">Perl</a></th>
 <td></td><td><a href="http://perltidy.sourceforge.net/">perltidy</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/php.kak">PHP</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/python.kak">Python</a></th>
 <td></td><td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pony.kak">Pony</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pug.kak">Pug</a></th>
 <td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/sass.kak">SASS</a>
 & <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th>
 <td></td><td></td></tr>
