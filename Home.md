@@ -46,47 +46,57 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 
 Highlighting, indenting, tagging, building, linting…
 
-The *Alt File* column means that the script creates an `alt` command to switch between related buffers, for example switching between `.c` and `.h` files in **C**.
+#### Columns in the following table:
+
+- *Alt File*: the script creates an `alt` command to switch between related buffers, for example switching between `.c` and `.h` files in **C**.
+- *formatcmd*: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/manpages/hooks.asciidoc):
+
+```
+hook global WinSetOption filetype=rust %{
+  set window formatcmd 'rustfmt'
+}
+```
 
 <table><thead><tr>
 <th>Name</th>
 <th>Alt File</th>
+<th>formatcmd</th>
 </tr></thead><tbody>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/asciidoc.kak">AsciiDoc</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/c-family.kak">C & C++</a></th><td>✔</td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/clojure.kak">Clojure</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/coffee.kak">CoffeeScript</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/css.kak">CSS</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/d.kak">D</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/go.kak">Go</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/haml.kak">HAML</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/html.kak">HTML</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/hbs.kak">Handlebars</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/haskell.kak">Haskell</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ini.kak">INI</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/java.kak">Java</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/javascript.kak">JavaScript</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/julia.kak">Julia</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/latex.kak">Latex</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lua.kak">Lua</a></th><td>✔</td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lisp.kak">LISP</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/makefile.kak">Makefile</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/markdown.kak">Markdown</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/moon.kak">MoonScript</a></th><td>✔</td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/perl.kak">Perl</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/php.kak">PHP</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/python.kak">Python</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pony.kak">Pony</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pug.kak">Pug</a></th><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/asciidoc.kak">AsciiDoc</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/c-family.kak">C & C++</a></th><td>✔</td><td><a href="http://astyle.sourceforge.net/">astyle</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/clojure.kak">Clojure</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/coffee.kak">CoffeeScript</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/css.kak">CSS</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/d.kak">D</a></th><td></td><td><a href="https://github.com/dlang-community/dfmt">dfmt</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/go.kak">Go</a></th><td></td><td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/haml.kak">HAML</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/html.kak">HTML</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/hbs.kak">Handlebars</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/haskell.kak">Haskell</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ini.kak">INI</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/java.kak">Java</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/javascript.kak">JavaScript</a></th><td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/julia.kak">Julia</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/latex.kak">Latex</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lua.kak">Lua</a></th><td>✔</td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lisp.kak">LISP</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/makefile.kak">Makefile</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/markdown.kak">Markdown</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/moon.kak">MoonScript</a></th><td>✔</td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/perl.kak">Perl</a></th><td></td><td><a href="http://perltidy.sourceforge.net/">perltidy</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/php.kak">PHP</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/python.kak">Python</a></th><td></td><td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pony.kak">Pony</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pug.kak">Pug</a></th><td></td><td></td></tr>
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/sass.kak">SASS</a>
-& <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/sh.kak">Shell</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/ragel.kak">Ragel</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ruby.kak">Ruby</a></th><td>✔</td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/rust.kak">Rust</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/scala.kak">Scala</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/swift.kak">Swift</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/tupfile.kak">TUP</a></th><td></td></tr>
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/yaml.kak">YAML</a></th><td></td></tr>
+& <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/sh.kak">Shell</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/ragel.kak">Ragel</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ruby.kak">Ruby</a></th><td>✔</td><td><a href="http://batsov.com/rubocop/">rubocop</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/rust.kak">Rust</a></th><td></td><td><a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/scala.kak">Scala</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/swift.kak">Swift</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/tupfile.kak">TUP</a></th><td></td><td></td></tr>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/yaml.kak">YAML</a></th><td></td><td></td></tr>
 </tbody></table>
 
