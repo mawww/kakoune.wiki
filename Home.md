@@ -80,6 +80,12 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/d.kak">D</a></th>
 <td></td><td><a href="https://github.com/dlang-community/dfmt">dfmt</a></td></tr>
 
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elm.kak">elixir</a></th>
+<td></td><td></td></tr>
+
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elixir.kak">elm</a></th>
+<td></td><td><a href="https://github.com/avh4/elm-format">elm-format</a></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/go.kak">Go</a></th>
 <td></td><td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td></tr>
 
@@ -146,13 +152,6 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pug.kak">Pug</a></th>
 <td></td><td></td></tr>
 
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/sass.kak">SASS</a>
-& <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th>
-<td></td><td></td></tr>
-
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/sh.kak">Shell</a></th>
-<td></td><td></td></tr>
-
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/ragel.kak">Ragel</a></th>
 <td></td><td></td></tr>
 
@@ -162,7 +161,14 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/rust.kak">Rust</a></th>
 <td></td><td><a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a></td></tr>
 
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/sass.kak">SASS</a>
+& <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th>
+<td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/scala.kak">Scala</a></th>
+<td></td><td></td></tr>
+
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/sh.kak">Shell</a></th>
 <td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/swift.kak">Swift</a></th>
