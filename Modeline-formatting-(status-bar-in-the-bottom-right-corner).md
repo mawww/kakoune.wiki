@@ -21,8 +21,29 @@ Explanation:
 }
 ```
 
+To show the [relative position of the cursor in percent](https://github.com/lenormf/kakoune-extra/blob/master/widgets/percent.kak) using `wc`:
 
-Here's another [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline (status bar)
+```
+decl str modeline_pos_percent
+
+hook global WinCreate .* %{
+    hook window NormalIdle .* %{ %sh{
+        if [ -f "${kak_buffile}" ]; then
+            echo "set window modeline_pos_percent '$(($kak_cursor_line * 100 / $(wc -l < $kak_buffile)))'"
+        else
+            echo "
+                eval -save-regs 'm' %{
+                    exec -draft '%<a-s>:reg m %reg{#}<ret>'
+                    set window modeline_pos_percent %sh{echo \$((\$kak_cursor_line * 100 / \$kak_reg_m))}
+                }
+            "
+        fi
+    } }
+}
+```
+
+
+Here's another [example by lenormf](https://github.com/mawww/kakoune/issues/657) on how to add more info to the modeline, like the current git branch (status bar)
 
 ```
 ## customize the status bar
