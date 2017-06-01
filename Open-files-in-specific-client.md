@@ -2,7 +2,7 @@ Make use of `$KAK_{SESSION,CLIENT}` to open files in a client.
 
 The implications are not obvious, but you will be able to open files in the client from where you opened a shell or terminal, using the `:shell` and `:terminal` commands.
 
-[![](http://i.imgur.com/IvFQuBa.gif)](http://imgur.com/IvFQuBa)
+[Demo](http://imgur.com/IvFQuBa)
 
 Scripts
 -------
