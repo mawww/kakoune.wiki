@@ -20,7 +20,7 @@ String generate_context_info(const Context& context)
 }
 ```
 
-The `{{mode_info}}` also placeholder displays [hard-coded info](https://github.com/mawww/kakoune/blob/master/src/input_handler.cc#L291-L305), depending of the current mode:
+The `{{mode_info}}` placeholder also displays [hard-coded info](https://github.com/mawww/kakoune/blob/master/src/input_handler.cc#L291-L305), depending of the current mode:
 
 ```cpp
 DisplayLine mode_line() const override
