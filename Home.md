@@ -22,12 +22,14 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 - [Implementing user mode (Leader key)](https://github.com/mawww/kakoune/wiki/Implementing-user-mode)
 - [Kakoune TV: screencasts with keys explanations](https://delapouite.github.io/kakoune-tv/)
 
-## Code highlighting
+## User Interface
 
 - [Syntax highlighting](https://github.com/mawww/kakoune/wiki/Syntax-Highlighting)
 - [Search highlighting](https://github.com/mawww/kakoune/wiki/Search-highlighting)
 - [Volatile highlighting](https://github.com/mawww/kakoune/wiki/Volatile-highlighters)
 - [Line flags](https://github.com/mawww/kakoune/wiki/Line-flags)
+- [Custom status bar](https://github.com/mawww/kakoune/wiki/Modeline-formatting-(status-bar-in-the-bottom-right-corner))
+- [Custom info boxes](https://github.com/mawww/kakoune/wiki/info-boxes-with-multiple-lines)
 - [Kakoune Ink: online editor to build colorschemes](https://delapouite.github.io/kakoune-ink/)
 
 ## Integration with OS and other tools
