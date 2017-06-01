@@ -40,7 +40,7 @@ Scripts
 def -params .. shell -docstring 'Execute shell command' %{ %sh{
   export KAK_SESSION=$kak_session
   export KAK_CLIENT=$kak_client
-  $@ < /dev/null > /dev/null 2>&1 &
+  ($@) < /dev/null > /dev/null 2>&1 &
 }}
 ```
 
