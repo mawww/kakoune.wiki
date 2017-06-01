@@ -51,7 +51,7 @@ def -params .. shell -docstring 'Execute shell command' %{ %sh{
 # require x11.kak
 
 def -params .. terminal -docstring 'Open terminal' %{
-  shell -- %opt{termcmd} %sh{
+  shell %opt{termcmd} %sh{
     [ $# = 0 ] &&
       echo ${SHELL:-sh} ||
       echo $@
