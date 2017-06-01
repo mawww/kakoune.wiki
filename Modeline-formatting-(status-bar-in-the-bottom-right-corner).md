@@ -1,5 +1,47 @@
 By default `%opt{modelinefmt}` has the following value: `%val{bufname} %val{cursor_line}:%val{cursor_char_column} {{context_info}} {{mode_info}} - %val{client}@[%val{session}]`
 
+The `{{context_info}}` placeholder displays [hard-coded info](https://github.com/mawww/kakoune/blob/master/src/client.cc#L122-L136):
+
+```cpp
+String generate_context_info(const Context& context)
+{
+    String s = "";
+    if (context.buffer().is_modified())
+        s += "[+]";
+    if (context.client().input_handler().is_recording())
+        s += format("[recording ({})]", context.client().input_handler().recording_reg());
+    if (context.buffer().flags() & Buffer::Flags::New)
+        s += "[new file]";
+    if (context.hooks_disabled())
+        s += "[no-hooks]";
+    if (context.buffer().flags() & Buffer::Flags::Fifo)
+        s += "[fifo]";
+    return s;
+}
+```
+
+The `{{mode_info}}` also placeholder displays [hard-coded info](https://github.com/mawww/kakoune/blob/master/src/input_handler.cc#L291-L305), depending of the current mode:
+
+```cpp
+DisplayLine mode_line() const override
+{
+    AtomList atoms = { { to_string(context().selections().size()) + " sel", get_face("StatusLineInfo") } };
+    if (m_params.count != 0)
+    {
+        atoms.emplace_back(" param=", get_face("StatusLineInfo"));
+        atoms.emplace_back(to_string(m_params.count), get_face("StatusLineValue"));
+    }
+    if (m_params.reg)
+    {
+        atoms.emplace_back(" reg=", get_face("StatusLineInfo"));
+        atoms.emplace_back(StringView(m_params.reg).str(), get_face("StatusLineValue"));
+    }
+    return atoms;
+}
+```
+
+---
+
 The modeline is regularly updated, so:
 
 ```
