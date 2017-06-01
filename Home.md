@@ -32,6 +32,7 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 
 ## Integration with OS and other tools
 
+- [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Registers and Clipboard](https://github.com/mawww/kakoune/wiki/Registers-&-Clipboard)
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [Windows tips](https://github.com/mawww/kakoune/wiki/Windows-tips)
