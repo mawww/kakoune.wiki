@@ -37,7 +37,7 @@ Scripts
 [.config/kak/autoload/rc/shell.kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/autoload/rc/shell.kak)
 
 ``` kak
-def -params .. shell-docstring 'Execute shell command' %{ %sh{
+def -params .. shell -docstring 'Execute shell command' %{ %sh{
   export KAK_SESSION=$kak_session
   export KAK_CLIENT=$kak_client
   $@ < /dev/null > /dev/null 2>&1 &
