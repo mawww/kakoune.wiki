@@ -25,7 +25,7 @@ Scripts
 [ $KAK_SESSION ] && [ $KAK_CLIENT ] &&
 {
   for file in $@; do
-    command="$command; edit $(realpath $file)"
+    command="edit $(realpath $file); $command"
   done
   echo "eval -client $KAK_CLIENT '$command'" | kak -p $KAK_SESSION
 } ||
