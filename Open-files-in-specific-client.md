@@ -50,13 +50,13 @@ def -params .. shell -docstring 'Execute shell command' %{ %sh{
 # require shell.kak
 # require x11.kak
 
-def -params .. terminal -docstring 'Open terminal' %{ %sh{
+def -params .. terminal -docstring 'Open terminal' %{
   shell %opt{termcmd} %sh{
     [ $# = 0 ] &&
       echo ${SHELL:-sh} ||
       echo $@
   }
-}}
+}
 ```
 
 Configure your shell.
