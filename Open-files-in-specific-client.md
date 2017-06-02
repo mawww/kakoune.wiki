@@ -19,6 +19,10 @@ Scripts
   done
   echo "eval -client $KAK_CLIENT '$command'" | kak -p $KAK_SESSION
 } ||
+[ $KAK_SESSION ] &&
+{
+  kak -c $KAK_SESSION $@
+} ||
 {
   kak $@
 }
