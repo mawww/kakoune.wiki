@@ -2,7 +2,7 @@ TODO
 ----
 
 - Make [YouTube][] video (demo)
-- Add `-export` flag to `:{shell,terminal}` commands
+- Add `-export <variable>` flag to `:{shell,terminal}` commands
 
 Make use of `$KAK_{SESSION,CLIENT}` to open files in a client.
 
