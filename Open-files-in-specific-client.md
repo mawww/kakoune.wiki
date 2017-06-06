@@ -1,13 +1,10 @@
-TODO
-----
-
-- Make [YouTube][] video (demo)
-
 Make use of `$KAK_{SESSION,CLIENT}` to open files in a client.
 
 The implications are not obvious, but you will be able to open files in the client from where you opened a shell or terminal, using the `:shell` and `:terminal` commands.
 
-[WIP Demo](http://i.imgur.com/IvFQuBa.mp4) ([imgur][])
+[![Kakoune – Open files in specific client (YouTube)](https://i.ytimg.com/vi/v_Ffno9wiJ4/hqdefault.jpg)](https://youtu.be/v_Ffno9wiJ4)
+
+See [Kakoune – Open files in specific client (YouTube)](https://youtu.be/v_Ffno9wiJ4).
 
 Scripts
 -------
