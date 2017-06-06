@@ -43,8 +43,9 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/containers.hh">containers.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/context.hh">context.hh</a></td>
-<td></td></tr>
+<td>Jumplist</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/coord.hh">coord.hh</a></td>
 <td>BufferCoord, DisplayCoord</td></tr>
