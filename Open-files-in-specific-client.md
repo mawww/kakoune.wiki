@@ -2,7 +2,6 @@ TODO
 ----
 
 - Make [YouTube][] video (demo)
-- Add `-export <variable>` flag to `:{shell,terminal}` commands
 
 Make use of `$KAK_{SESSION,CLIENT}` to open files in a client.
 
@@ -15,32 +14,48 @@ Scripts
 
 [.config/kak/bin/kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/bin/kak)
 
-``` kak
+``` sh
 #!/bin/sh
 
-[ $KAK_SESSION ] && [ $KAK_CLIENT ] &&
-{
+if [ $KAK_SESSION ] && [ $KAK_CLIENT ]; then
   for file in $@; do
     command="edit $(realpath $file); $command"
   done
   echo "eval -client $KAK_CLIENT '$command'" | kak -p $KAK_SESSION
-} ||
-[ $KAK_SESSION ] &&
-{
+elif [ $KAK_SESSION ]; then
   kak -c $KAK_SESSION $@
-} ||
-{
+else
   kak $@
-}
+fi
 ```
 
 [.config/kak/autoload/rc/shell.kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/autoload/rc/shell.kak)
 
 ``` kak
-def -params .. shell -docstring 'Execute shell command' %{ %sh{
-  export KAK_SESSION=$kak_session
-  export KAK_CLIENT=$kak_client
-  ($@) < /dev/null > /dev/null 2>&1 &
+def -params .. shell -docstring %(shell [<switch>]… [<command>]…: execute shell command
+
+Switches:
+  -export <variable>: export variable) %{ %sh{
+  # $kak_session
+  # $kak_client
+  while [ "$1" ]; do
+    case $1 in
+      -export)
+        export="$export $2"
+        shift
+      ;;
+      *)
+        command="$command $1"
+      ;;
+    esac
+    shift
+  done
+  for variable in $export; do
+    key=$(echo kak_$variable | tr [:lower:] [:upper:])
+    value=kak_$variable
+    eval export $key='$'$value
+  done
+  ($command) < /dev/null > /dev/null 2>&1 &
 }}
 ```
 
@@ -50,13 +65,25 @@ def -params .. shell -docstring 'Execute shell command' %{ %sh{
 # require shell.kak
 # require x11.kak
 
-def -params .. terminal -docstring 'Open terminal' %{
-  shell %opt{termcmd} %sh{
-    [ $# = 0 ] &&
-      echo ${SHELL:-sh} ||
-      echo $@
-  }
-}
+def -params .. terminal -docstring %(terminal [<switch>]… [<command>]…: open terminal
+
+Switches:
+  -export <variable>: export variable) %{ %sh{
+  params=$@
+  default=${SHELL:-sh}
+  while [ "$1" ]; do
+    case $1 in
+      -export)
+        shift
+      ;;
+      *)
+        command="$command $1"
+      ;;
+    esac
+    shift
+  done
+  echo shell $kak_opt_termcmd $params ${command:-$default}
+}}
 ```
 
 Configure your shell.
