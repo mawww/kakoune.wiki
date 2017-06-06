@@ -8,7 +8,7 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as you need.
+The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `=` and `+`
 
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
 
@@ -34,7 +34,7 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>J</th><td>extend down</td><td>join lines and select spaces</td><td/><td></td></tr>
 <tr><th>k</th><td>move up</td><td>keep selections matching given regex</td><td/><td>buffer top</td></tr>
 <tr><th>K</th><td>extend up</td><td>keep selections not matching given regex</td><td/><td></td></tr>
-<tr><th>l</th><td>move right</td><td>select to line end</td><td/><td>line end</td></tr>
+<tr><th>l</th><td>move right</td><td>select to line end</td><td>force screen redraw</td><td>line end</td></tr>
 <tr><th>L</th><td>extend right</td><td>extend to line end</td><td/><td></td></tr>
 <tr><th>m</th><td>select to matching character</td><td>merge contiguous selections together</td><td/><td></td></tr>
 <tr><th>M</th><td>extend to matching character</td><td/><td/><td></td></tr>
@@ -102,6 +102,12 @@ The `D` and `Y` keys have no attributed purpose yet. Fill free to use them as yo
 <tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
 <tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
 <tr><th>:</th><td>enter command prompt</td><td>ensure selection cursor is after anchor</td><td/><td></td></tr>
+<tr><th>#</th><td></td><td></td><td/><td></td></tr>
+<tr><th>^</th><td></td><td></td><td/><td></td></tr>
+<tr><th>-</th><td></td><td></td><td/><td></td></tr>
+<tr><th>_</th><td></td><td></td><td/><td></td></tr>
+<tr><th>=</th><td></td><td></td><td/><td></td></tr>
+<tr><th>+</th><td></td><td></td><td/><td></td></tr>
 
 <tr><th colspan="5"></th></tr>
 <tr><th>Up</th><td>move up</td><td/><td/><td></td></tr>
