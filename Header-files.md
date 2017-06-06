@@ -4,8 +4,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <table>
 <tbody>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/alias_registry.hh">alias_registry.hh</a></td>
 <td>Registry to add/remove command aliases</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/array_view.hh">array_view.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/assert.hh">assert.hh</a></td>
@@ -26,10 +28,13 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/client_manager.hh">client_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/clock.hh">clock.hh</a></td>
 <td>Aliases for Clock and Timepoint</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/color.hh">color.hh</a></td>
 <td>Struct Color { r, g, b }</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/command_manager.hh">command_manager.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/commands.hh">commands.hh</a></td>
@@ -40,12 +45,16 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/context.hh">context.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/coord.hh">coord.hh</a></td>
 <td>BufferCoord, DisplayCoord</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/diff.hh">diff.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/display_buffer.hh">display_buffer.hh</a></td>
-<td></td></tr>
+<td>A DisplayBuffer has a vector of DisplayLine made of DisplayAtom</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/enum.hh">enum.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/env_vars.hh">env_vars.hh</a></td>
@@ -54,12 +63,16 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/exception.hh">exception.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/face.hh">face.hh</a></td>
 <td>Face struct { fg, bg, attributes }</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/face_registry.hh">face_registry.hh</a></td>
-<td></td></tr>
+<td>This registry maps Faces with FaceAliases (like "Prompt"). Provides get_face()</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/file.hh">file.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/flags.hh">flags.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/hash.hh">hash.hh</a></td>
@@ -78,8 +91,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/insert_completer.hh">insert_completer.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/json_ui.hh">json_ui.hh</a></td>
 <td>RPC interface emitting JSON to stdout instead of printing box on the screen</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/keymap_manager.hh">keymap_manager.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/keys.hh">keys.hh</a></td>
@@ -90,8 +105,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/meta.hh">meta.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ncurses_ui.hh">ncurses_ui.hh</a></td>
-<td></td></tr>
+<td>Draw the screen, the menus, the info-boxes.</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/normal.hh">normal.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/optional.hh">optional.hh</a></td>
@@ -124,8 +141,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/shared_string.hh">shared_string.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/shell_manager.hh">shell_manager.hh</a></td>
 <td>Manager in charge of evaluating %sh{ } blocks</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/string.hh">string.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/unicode.hh">unicode.hh</a></td>
