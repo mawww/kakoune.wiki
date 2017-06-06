@@ -71,7 +71,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td>This registry maps Faces with FaceAliases (like "Prompt"). Provides get_face()</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/file.hh">file.hh</a></td>
-<td></td></tr>
+<td>Connect buffers and the underlying file system representation through read/write operations</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/flags.hh">flags.hh</a></td>
 <td></td></tr>
@@ -149,8 +149,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/unicode.hh">unicode.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/units.hh">units.hh</a></td>
-<td></td></tr>
+<td>LineCount, ByteCount, CharCount, ColumnCount</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/unit_tests.hh">unit_tests.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/user_interface.hh">user_interface.hh</a></td>
@@ -163,8 +165,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/value.hh">value.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/vector.hh">vector.hh</a></td>
-<td></td></tr>
+<td>Vector type using specific memory domain</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/window.hh">window.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/word_db.hh">word_db.hh</a></td>
