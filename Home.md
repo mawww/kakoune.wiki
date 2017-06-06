@@ -41,7 +41,6 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 - [EditorConfig](https://github.com/mawww/kakoune/wiki/EditorConfig)
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
 - [Ranger](https://github.com/mawww/kakoune/wiki/Ranger)
-- [Surround selections](https://github.com/mawww/kakoune/wiki/Surround-selections)
 - [Kak daemon helper bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub)
 - [JSON-RPC UI](https://github.com/mawww/kakoune/wiki/JSON-RPC)
 
