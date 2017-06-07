@@ -81,7 +81,6 @@ The following table offers a bird eye view of kakoune C++ source code.
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/exception.hh">exception.hh</a></td>
 <td></td></tr>
 
-
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/face.hh">face.hh</a></td>
 <td>Face struct { fg, bg, attributes }</td></tr>
 
@@ -102,14 +101,19 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighter_group.hh">highlighter_group.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighter.hh">highlighter.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighters.hh">highlighters.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/hook_manager.hh">hook_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/input_handler.hh">input_handler.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/insert_completer.hh">insert_completer.hh</a></td>
 <td></td></tr>
 
@@ -118,8 +122,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/keymap_manager.hh">keymap_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/keys.hh">keys.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/line_modification.hh">line_modification.hh</a></td>
 <td></td></tr>
 
@@ -134,14 +140,19 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/normal.hh">normal.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/optional.hh">optional.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/option.hh">option.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/option_manager.hh">option_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/option_types.hh">option_types.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/parameters_parser.hh">parameters_parser.hh</a></td>
 <td></td></tr>
 
@@ -155,7 +166,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td>Regular expression wrapping class, providing correct utf8 support on top of boost::regex</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/register_manager.hh">register_manager.hh</a></td>
-<td></td></tr>
+<td>StaticRegister, DynamicRegister with get/set operations</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/remote.hh">remote.hh</a></td>
 <td>Client/Server communication code</td></tr>
@@ -170,7 +181,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/selectors.hh">selectors.hh</a></td>
-<td></td></tr>
+<td>select_word, select_to_next_word, select_paragraph, select_matching…</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/shared_string.hh">shared_string.hh</a></td>
 <td></td></tr>
@@ -209,7 +220,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td>Vector type using specific memory domain</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/window.hh">window.hh</a></td>
-<td></td></tr>
+<td>A view on a Buffer. set_dimensions, scroll…</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/word_db.hh">word_db.hh</a></td>
 <td>Word Database support, maintaining the list of words available in a buffer for fast word completion</td></tr>
