@@ -10,22 +10,31 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/array_view.hh">array_view.hh</a></td>
 <td>ArrayView<T> a non owning view into consecutive memory</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/assert.hh">assert.hh</a></td>
 <td>kak_assert macro and associated utility functions</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/backtrace.hh">backtrace.hh</a></td>
 <td>Callstack gathering utility</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/buffer.hh">buffer.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/buffer.inl.hh">buffer.inl.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/buffer_manager.hh">buffer_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/buffer_utils.hh">buffer_utils.hh</a></td>
 <td>Various utility functions related to buffers</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/changes.hh">changes.hh</a></td>
 <td>Utilities for updating ranges/selections according to buffer changes</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/client.hh">client.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/client_manager.hh">client_manager.hh</a></td>
 <td></td></tr>
 
@@ -37,10 +46,14 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/command_manager.hh">command_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/commands.hh">commands.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/completion.hh">completion.hh</a></td>
 <td></td></tr>
+
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/containers.hh">containers.hh</a></td>
 <td>Various container related utilities, such as range based adapters and pipe syntax support (container | filter(<func>) | transform(<func>)...)</td></tr>
 
@@ -58,12 +71,16 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/enum.hh">enum.hh</a></td>
 <td>Utilities for ad-hoc reflection support for enums</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/env_vars.hh">env_vars.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/event_manager.hh">event_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/exception.hh">exception.hh</a></td>
 <td></td></tr>
+
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/face.hh">face.hh</a></td>
 <td>Face struct { fg, bg, attributes }</td></tr>
@@ -76,10 +93,13 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/flags.hh">flags.hh</a></td>
 <td>Utilities for adding flag like bitwise operations on enum types</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/hash.hh">hash.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/hash_map.hh">hash_map.hh</a></td>
 <td>Custom insertion order preserving hash map implementation</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighter_group.hh">highlighter_group.hh</a></td>
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighter.hh">highlighter.hh</a></td>
@@ -102,8 +122,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/line_modification.hh">line_modification.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/memory.hh">memory.hh</a></td>
 <td>Utilities for tracking where memory is allocated</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/meta.hh">meta.hh</a></td>
 <td>meta programming utilities</td></tr>
 
@@ -122,24 +144,34 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/parameters_parser.hh">parameters_parser.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ranked_match.hh">ranked_match.hh</a></td>
 <td>Fuzzy matching completion ranking utilities</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ref_ptr.hh">ref_ptr.hh</a></td>
 <td>Intrusive reference counter pointer implementation</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/regex.hh">regex.hh</a></td>
 <td>Regular expression wrapping class, providing correct utf8 support on top of boost::regex</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/register_manager.hh">register_manager.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/remote.hh">remote.hh</a></td>
 <td>Client/Server communication code</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/safe_ptr.hh">safe_ptr.hh</a></td>
 <td>Special RefPtr variant that does not participate in lifetime handling, but asserts at destruction that the ref count is 0</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/scope.hh">scope.hh</a></td>
-<td></td></tr>
+<td>Nested bags: global -> buffer -> window. Bring together: OptionManager, HookManager, KeymapManager and AliasRegistry</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/selection.hh">selection.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/selectors.hh">selectors.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/shared_string.hh">shared_string.hh</a></td>
 <td></td></tr>
 
@@ -148,6 +180,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/string.hh">string.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/unicode.hh">unicode.hh</a></td>
 <td></td></tr>
 
@@ -156,14 +189,19 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/unit_tests.hh">unit_tests.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/user_interface.hh">user_interface.hh</a></td>
-<td></td></tr>
+<td>Abstract class for Ncurses, JSON and dummy UIs</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/utf8.hh">utf8.hh</a></td>
 <td>utf8 decoding/encoding support functions</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/utf8_iterator.hh">utf8_iterator.hh</a></td>
 <td>utf8 adapter iterator</td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/utils.hh">utils.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/value.hh">value.hh</a></td>
 <td>Value class, able to contain an object of any other type</td></tr>
 
@@ -172,6 +210,8 @@ The following table offers a bird eye view of kakoune C++ source code.
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/window.hh">window.hh</a></td>
 <td></td></tr>
+
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/word_db.hh">word_db.hh</a></td>
 <td>Word Database support, maintaining the list of words available in a buffer for fast word completion</td></tr>
+
 </tbody></table>
