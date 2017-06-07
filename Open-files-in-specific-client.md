@@ -33,8 +33,9 @@ def -params .. shell -docstring %(shell [<switch>]… [<command>]…: execute sh
 
 Switches:
   -export <variable>: export variable) %{ %sh{
-  # $kak_session
-  # $kak_client
+  # Ensure Kakoune sets these variables by making them appear in the source:
+  # – kak_session
+  # – kak_client
   while [ "$1" ]; do
     case $1 in
       -export)
