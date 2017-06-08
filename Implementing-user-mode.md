@@ -17,8 +17,8 @@ def -hidden command-mode %{
       w) echo write ;;
       q) echo quit ;;
     esac
-  }
-}}
+  }}
+}
 ```
 
 ``` kak
@@ -34,8 +34,8 @@ def -hidden buffer-mode %{
       n) echo buffer-next ;;
       p) echo buffer-previous ;;
     esac
-  }
-}}
+  }}
+}
 ```
 
 Then expose the mode on a key.
