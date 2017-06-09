@@ -91,6 +91,13 @@ hook global InsertKey <backspace> %{ try %{
 }}
 ```
 
+### Read local kakrc file
+It can at times be useful to override / extend your configuration based on the local directory, this can be done easily by just adding the following to your kakrc file
+
+``` kak
+try %{ source .kakrc.local }
+```
+
 ## Scripts
 
 ### Highlight FIXME/TODO/XXX keywords in comments
