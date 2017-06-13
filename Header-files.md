@@ -103,7 +103,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighter.hh">highlighter.hh</a></td>
-<td></td></tr>
+<td>An Highlighter is a function which mutates a DisplayBuffer in order to change the visual representation of a file. It could be changing text color, adding information text (line numbering for example) or replacing buffer content (folding for example)</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/highlighters.hh">highlighters.hh</a></td>
 <td></td></tr>
