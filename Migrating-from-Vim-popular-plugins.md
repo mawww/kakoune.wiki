@@ -7,6 +7,7 @@ This page lists how tasks performed by popular Vim plugins can be executed by ka
 - [vim-textobj-entire](#vim-textobj-entire)
 - [vim-textobj-indent](#vim-textobj-indent)
 - [NERD Commenter / vim-commentary](#nerd-commenter--vim-commentary)
+- [syntastic](#syntastic)
 
 ## tabular
 https://github.com/godlygeek/tabular
@@ -117,3 +118,15 @@ use the new command `gc` followed by a move or a text-object to add comments.
 #### kakoune usage
 
 use the [builtin commands](https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak) `comment-block`, `comment-line` and `comment-selection`.
+
+## syntastic
+https://github.com/vim-syntastic/syntastic
+
+#### vim usage
+
+syntastic runs an external tool in background to find syntax errors. it then updates the UI to show them
+
+#### kakoune usage
+
+use the [builtin lint commands](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak).
+When you provide the correct path to the external tool for a given language (example `eslint` for JavaScript files), it will list the errors in a dedicated buffer (similar to location list in vim), add error and warning flags in the gutter and also show inline infoboxes displaying error messages.
