@@ -35,16 +35,14 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 ## Integration with OS and other tools
 
 - [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
+- [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [Registers and Clipboard](https://github.com/mawww/kakoune/wiki/Registers-&-Clipboard)
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [Windows tips](https://github.com/mawww/kakoune/wiki/Windows-tips)
-- [EditorConfig](https://github.com/mawww/kakoune/wiki/EditorConfig)
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
-- [Ranger](https://github.com/mawww/kakoune/wiki/Ranger)
-- [Kak daemon helper bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub)
 - [JSON-RPC UI](https://github.com/mawww/kakoune/wiki/JSON-RPC)
 
-## Supported tools
+## Supported tools in `rc` dir
 
 For the meaning the content of the *Clients* column below, see [use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/How-To#use-kakoune-as-an-ide)
 
@@ -53,11 +51,13 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <th>Commands</th>
 <th>Clients</th>
 <th>Site</th>
+<th>More info…</th>
 </tr></thead><tbody>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak">comment</a></td>
 <td>comment-block, comment-line</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -67,12 +67,14 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>tag, tag-complete, ctags-funcinfo, ctags-enable-autoinfo, ctags-generate, update-tags</td>
 <td></td>
 <td><a href="https://ctags.io">https://ctags.io</a></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/doc.kak">doc</a></td>
 <td>doc</td>
 <td>docsclient</td>
+<td></td>
 <td></td>
 </tr>
 
@@ -81,11 +83,13 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>editorconfig-load</td>
 <td></td>
 <td><a href="http://editorconfig.org">http://editorconfig.org</a></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/EditorConfig">editorconfig…</a></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak">format</a></td>
 <td>format</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -95,6 +99,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>git</td>
 <td>docsclient</td>
 <td><a href="https://git-scm.com">https://git-scm.com</a></td>
+<td></td>
 </tr>
 
 <tr>
@@ -102,12 +107,14 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>go-complete, go-enable-autocomplete, go-disable-autocomplete, go-doc-info, go-print-signature, go-jump, go-share-selection</td>
 <td>jumpclient</td>
 <td><a href="https://github.com/nsf/gocode">https://github.com/nsf/gocode</a></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/grep.kak">grep</a></td>
 <td>grep, grep-prev, grep-next</td>
 <td>jumpclient, toolsclient</td>
+<td></td>
 <td></td>
 </tr>
 
@@ -116,6 +123,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>iterm-new-vertical, iterm-new-horizontal, iterm-new-tab, iterm-new-window, iterm-focus</td>
 <td></td>
 <td><a href="https://www.iterm2.com">https://www.iterm2.com</a></td>
+<td></td>
 </tr>
 
 <tr>
@@ -123,11 +131,13 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>jedi-complete, jedi-enable-autocomplete, jedi-disable-autocomplete</td>
 <td></td>
 <td><a href="https://github.com/davidhalter/jedi">https://github.com/davidhalter/jedi</a></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak">lint</a></td>
 <td>lint, lint-enable, lint-disable, lint-prev, lint-next</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -137,12 +147,14 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>make, make-prev, make-next</td>
 <td>jumpclient, toolsclient</td>
 <td></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/man.kak">man</a></td>
 <td>man</td>
 <td>docsclient</td>
+<td></td>
 <td></td>
 </tr>
 
@@ -151,6 +163,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>racer-complete, racer-enable-autocomplete, racer-disable-autocomplete</td>
 <td></td>
 <td><a href="https://github.com/racer-rust/racer">https://github.com/racer-rust/racer</a></td>
+<td></td>
 </tr>
 
 <tr>
@@ -158,11 +171,13 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>ranger</td>
 <td></td>
 <td><a href="https://github.com/ranger/ranger">https://github.com/ranger/ranger</a></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Ranger">ranger…</a></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/spell.kak">spell</a></td>
 <td>spell, spell-next, spell-replace</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -172,11 +187,13 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>tmux-new-vertical, tmux-new-horizontal, tmux-new-window, tmux-focus</td>
 <td></td>
 <td><a href="https://github.com/tmux/tmux">https://github.com/tmux/tmux</a></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/tmux-repl.kak">tmux-repl</a></td>
 <td>tmux-repl-vertical, tmux-repl-horizontal, tmux-repl-window</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -186,6 +203,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>x11-new, x11-focus</td>
 <td></td>
 <td></td>
+<td></td>
 </tr>
 
 <tr>
@@ -193,11 +211,12 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>x11-repl, x11-send-text</td>
 <td></td>
 <td></td>
+<td></td>
 </tr>
 
 </tbody></table>
 
-## Supported languages
+## Supported languages in `rc` dir
 
 Highlighting, indenting, tagging, building, linting…
 
