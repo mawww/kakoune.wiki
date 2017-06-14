@@ -46,46 +46,153 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 
 ## Supported tools
 
+For the meaning the content of the *Clients* column below, see [use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/How-To#use-kakoune-as-an-ide)
+
 <table><thead><tr>
 <th>Name</th>
 <th>Commands</th>
 <th>Clients</th>
+<th>Site</th>
 </tr></thead><tbody>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak">comment</a></td>
 <td>comment-block, comment-line</td>
 <td></td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ctags.kak">ctags</a></td>
+<td>tag, tag-complete, ctags-funcinfo, ctags-enable-autoinfo, ctags-generate, update-tags</td>
+<td></td>
+<td><a href="https://ctags.io">https://ctags.io</a></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/doc.kak">doc</a></td>
 <td>doc</td>
 <td>docsclient</td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/editorconfig.kak">editorconfig</a></td>
+<td>editorconfig-load</td>
+<td></td>
+<td><a href="http://editorconfig.org">http://editorconfig.org</a></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak">format</a></td>
 <td>format</td>
 <td></td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak">git</a></td>
+<td>git</td>
+<td>docsclient</td>
+<td><a href="https://git-scm.com">https://git-scm.com</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/go-tools.kak">go</a></td>
+<td>go-complete, go-enable-autocomplete, go-disable-autocomplete, go-doc-info, go-print-signature, go-jump, go-share-selection</td>
+<td>jumpclient</td>
+<td><a href="https://github.com/nsf/gocode">https://github.com/nsf/gocode</a></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/grep.kak">grep</a></td>
 <td>grep, grep-prev, grep-next</td>
 <td>jumpclient, toolsclient</td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/iterm.kak">iterm</a></td>
+<td>iterm-new-vertical, iterm-new-horizontal, iterm-new-tab, iterm-new-window, iterm-focus</td>
+<td></td>
+<td><a href="https://www.iterm2.com">https://www.iterm2.com</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/jedi.kak">jedi</a></td>
+<td>jedi-complete, jedi-enable-autocomplete, jedi-disable-autocomplete</td>
+<td></td>
+<td><a href="https://github.com/davidhalter/jedi">https://github.com/davidhalter/jedi</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak">lint</a></td>
+<td>lint, lint-enable, lint-disable, lint-prev, lint-next</td>
+<td></td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/make.kak">make</a></td>
 <td>make, make-prev, make-next</td>
 <td>jumpclient, toolsclient</td>
+<td></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/man.kak">man</a></td>
 <td>man</td>
 <td>docsclient</td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/racer.kak">racer</a></td>
+<td>racer-complete, racer-enable-autocomplete, racer-disable-autocomplete</td>
+<td></td>
+<td><a href="https://github.com/racer-rust/racer">https://github.com/racer-rust/racer</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak">ranger</a></td>
+<td>ranger</td>
+<td></td>
+<td><a href="https://github.com/ranger/ranger">https://github.com/ranger/ranger</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/spell.kak">spell</a></td>
+<td>spell, spell-next, spell-replace</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/tmux.kak">tmux</a></td>
+<td>tmux-new-vertical, tmux-new-horizontal, tmux-new-window, tmux-focus</td>
+<td></td>
+<td><a href="https://github.com/tmux/tmux">https://github.com/tmux/tmux</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/tmux-repl.kak">tmux-repl</a></td>
+<td>tmux-repl-vertical, tmux-repl-horizontal, tmux-repl-window</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/x11.kak">x11</a></td>
+<td>x11-new, x11-focus</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/x11-repl.kak">x11-repl</a></td>
+<td>x11-repl, x11-send-text</td>
+<td></td>
+<td></td>
 </tr>
 
 </tbody></table>
