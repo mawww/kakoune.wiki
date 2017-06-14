@@ -44,6 +44,52 @@ If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddi
 - [Kak daemon helper bin stub](https://github.com/mawww/kakoune/wiki/Convenient-kak-daemon-helper---bin-stub)
 - [JSON-RPC UI](https://github.com/mawww/kakoune/wiki/JSON-RPC)
 
+## Supported tools
+
+<table><thead><tr>
+<th>Name</th>
+<th>Commands</th>
+<th>Clients</th>
+</tr></thead><tbody>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak">comment</a></td>
+<td>comment-block, comment-line</td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/doc.kak">doc</a></td>
+<td>doc</td>
+<td>docsclient</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak">format</a></td>
+<td>format</td>
+<td></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/grep.kak">grep</a></td>
+<td>grep, grep-prev, grep-next</td>
+<td>jumpclient, toolsclient</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/make.kak">make</a></td>
+<td>make, make-prev, make-next</td>
+<td>jumpclient, toolsclient</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/man.kak">man</a></td>
+<td>man</td>
+<td>docsclient</td>
+</tr>
+
+</tbody></table>
+
 ## Supported languages
 
 Highlighting, indenting, tagging, building, linting…
@@ -188,5 +234,3 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 </tbody></table>
-
-
