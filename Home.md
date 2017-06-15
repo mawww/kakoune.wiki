@@ -139,7 +139,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>lint, lint-enable, lint-disable, lint-prev, lint-next</td>
 <td></td>
 <td></td>
-<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Lint">lint…</a></td>
 </tr>
 
 <tr>
