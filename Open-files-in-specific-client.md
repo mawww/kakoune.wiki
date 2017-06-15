@@ -75,12 +75,13 @@ Switches:
         shift
       ;;
       *)
-        command="$command $1"
+        command=true
+        break
       ;;
     esac
     shift
   done
-  echo shell $kak_opt_termcmd $params ${command:-$default}
+  echo shell $kak_opt_termcmd $params $([ $command ] || echo $default)
 }}
 ```
 
