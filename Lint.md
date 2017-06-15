@@ -1,0 +1,48 @@
+A [**lint.kak**](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak) rc script is provided by default in kakoune.
+
+Its goal is to run an external linter program asynchronously and to display useful feedback:
+
+- In a new `*lint-output*` buffer it will list the current diagnostic.
+- In the *gutter column* it will add red or yellow flags on each line needing your attention.
+- Inline infoboxes will display messages about the issue where it's relevant. 
+
+The `lint.kak` script offers the following commands:
+
+```
+# the heavy lifting is done here
+def lint -docstring 'Parse the current buffer with a linter'
+
+# switches
+def lint-enable -docstring "Activate automatic diagnostics of the code"
+def lint-disable -docstring "Disable automatic diagnostics of the code"
+
+# navigation commands
+def lint-next -docstring "Jump to the next line that contains an error"
+def lint-prev -docstring "Jump to the previous line that contains an error"
+```
+
+In order to make the lint operations work, you must tell kakoune how to run your external linter:
+
+```
+decl -docstring %{
+shell command to which the path of a copy of the current buffer will be passed
+The output returned by this command is expected to comply with the following format:
+ {filename}:{line}:{column}: {kind}: {message}
+} \
+    str lintcmd
+```
+
+as stated above, you need to set the `lintcmd` option with a linter that output a certain log format.
+
+You can use different linters for each different languages. For instance with JavaScript, you can put
+the following snippet in your `kakrc`:
+
+```
+hook global WinSetOption filetype=javascript %{
+  set window lintcmd 'eslint -f ~/eslint-kakoune.js'
+  lint-enable
+}
+```
+
+in this case we're setting [eslint](http://eslint.org/) as our `lintcmd`. In order for eslint to output something
+that can be digested by kakoune, we need to specify a [custom formatter](https://github.com/Delapouite/eslint-formatter-kakoune).
