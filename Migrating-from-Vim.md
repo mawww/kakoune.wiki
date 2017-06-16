@@ -119,7 +119,13 @@ For example if in a terminal you start a first instance of kakoune: `kak -s myse
 
 So with a bit of coordination, you could tell that the first terminal is your main editor, and the second one displays related info such as the output of `grep` or `lint` commands and therefore conceptually acts as an equivalent of vim's Quickfix window. See [Use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/How-To#use-kakoune-as-an-ide) for a quick recipe.
 
-## Vim plugins
+## Vim plugins - VimL, VimScript
 
 Most of Vim's power comes from its huge ecosystem of plugins. Many of them are not needed in kakoune because they are already provided as native commands.
 Checkout [this guide](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins) to learn mode about them.
+
+You can of course write your own script if you need to extend the core functionalities. Kakoune has voluntarily no built-in language but offers a simple (but powerful) string expansion system, `%sh{}` blocks, that let you express your thoughts from simple shell one-liners to complete programs in `awk`, `python`, `ruby`, `js`…
+
+That's why there's no distinction between `command` and `function`. There are only commands.
+
+Check the content of the [`rc`](https://github.com/mawww/kakoune/tree/master/rc) directory or this [community contributions page](https://github.com/mawww/kakoune/wiki/Kak-files-from-the-community) to have a taste.
