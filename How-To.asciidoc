@@ -1,5 +1,8 @@
 ## General tips
 
+### Disable regex during search
+Surround your query with `\Q` and `\E`
+
 ### Disable auto indentation
 Use the `disabled_hooks` option, setting it to `.*-indent` will disable all indent hooks (which by convention uses `<lang>-indent` as their hook group).
 
