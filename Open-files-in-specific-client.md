@@ -15,6 +15,8 @@ Scripts
 #!/bin/sh
 
 if [ $KAK_SESSION ] && [ $KAK_CLIENT ]; then
+  # Support to target line and column for the first file
+  # $ kak <file> +<line>:[column]
   if test $# -ge 2; then
     file=$(realpath $1)
     target=$(echo $2 | pcregrep --om-separator ' ' --only-matching={1,2} '^[+]([0-9]+)(?::([0-9]+))?$')
