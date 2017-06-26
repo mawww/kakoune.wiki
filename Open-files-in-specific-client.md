@@ -15,6 +15,15 @@ Scripts
 #!/bin/sh
 
 if [ $KAK_SESSION ] && [ $KAK_CLIENT ]; then
+  if test $# -ge 2; then
+    file=$(realpath $1)
+    target=$(echo $2 | pcregrep --om-separator ' ' --only-matching={1,2} '^[+]([0-9]+)(?::([0-9]+))?$')
+    if [ "$target" ]; then
+      command="edit $file $target"
+      shift
+      shift
+    fi
+  fi
   for file in $@; do
     command="edit $(realpath $file); $command"
   done
