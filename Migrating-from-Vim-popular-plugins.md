@@ -8,6 +8,7 @@ This page lists how tasks performed by popular Vim plugins can be executed by ka
 - [vim-textobj-indent](#vim-textobj-indent)
 - [NERD Commenter / vim-commentary](#nerd-commenter--vim-commentary)
 - [syntastic](#syntastic)
+- [vim-gitgutter](#vim-gitgutter)
 
 ## tabular
 https://github.com/godlygeek/tabular
@@ -130,3 +131,14 @@ syntastic runs an external tool in background to find syntax errors. it then upd
 
 use the [builtin lint commands](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak).
 When you provide the correct path to the external tool for a given language (example `eslint` for JavaScript files), it will list the errors in a dedicated buffer (similar to location list in vim), add error and warning flags in the gutter and also show inline infoboxes displaying error messages.
+
+## vim-gitgutter
+https://github.com/airblade/vim-gitgutter
+
+#### vim usage
+
+vim-gitgutter displays signs like `+` (green) or `-` (red) near line numbers indicating additions or deletions of code.
+
+#### kakoune usage
+
+use the [builtin git command](https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak) `git show-diff`
