@@ -47,6 +47,7 @@ Switches:
   # Ensure Kakoune sets these variables by making them appear in the source:
   # – kak_session
   # – kak_client
+  # – kak_buffile
   while [ "$1" ]; do
     case $1 in
       -export)
