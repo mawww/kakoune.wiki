@@ -1,5 +1,17 @@
 # Adding a Syntax Highlighter
+
 Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/manpages/highlighters.asciidoc) file, along with reading an existing highlighter that should give you a good idea of how highlighting works.
+
+## Examples
+
+### column, line
+
+```
+# same ideas apply to `line`
+addhl column 4 red           # all chars in column 4 will be have a red color
+addhl column 5 red,blue+b    # all chars in column 5 will be red on blue and in bold
+addhl column 6 PrimaryCursor # all chars in column 6 will be the same face than `PrimaryCursor` (see below)
+```
 
 ## Faces
 
