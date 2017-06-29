@@ -1,10 +1,8 @@
-## General tips
+**Many questions are already answered in the official https://github.com/mawww/kakoune/blob/master/doc/manpages/faq.asciidoc[FAQ]**
+
 
 ### Disable regex during search
 Surround your query with `\Q` and `\E`
-
-### Disable auto indentation
-Use the `disabled_hooks` option, setting it to `.*-indent` will disable all indent hooks (which by convention uses `<lang>-indent` as their hook group).
 
 ### Use Ag or Ack as the grep program
 Use the `grepcmd` option, for *Ag*, set it to `ag --column` for example
