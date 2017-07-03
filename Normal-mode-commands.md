@@ -8,7 +8,7 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `=` and `+`
+The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `=` and `+`. [See suggestions](#suggestions)
 
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
 
@@ -125,3 +125,24 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
 
 </tbody></table>
+
+## Suggestions
+
+```
+# vim old habits
+map global normal D '<a-l>d'
+map global normal Y '<a-l>y'
+
+# black hole registers
+map global normal <a-c> '"_c'
+map global normal <a-d> '"_d'
+
+map global normal '#' :comment-line<ret>
+
+# append/prepend new line without entering insert mode
+map global normal <a-o> Z\o<esc>z
+map global normal <a-O> Z\O<esc>z
+
+# split selection on boundaries https://github.com/mawww/kakoune/issues/550
+map global normal <a-S> s\A|\Z<ret>
+```
