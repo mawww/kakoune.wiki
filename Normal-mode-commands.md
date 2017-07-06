@@ -8,7 +8,7 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `=` and `+`. [See suggestions](#suggestions)
+The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `(`, `)`, `=` and `+`. [See suggestions](#suggestions)
 
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
 
@@ -92,6 +92,8 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>]</th><td>select to object end</td><td>select to inner object end</td><td/><td></td></tr>
 <tr><th>{</th><td>extend to object start</td><td>extend to inner object start</td><td/><td></td></tr>
 <tr><th>}</th><td>extend to object end</td><td>extend to inner object end</td><td/><td></td></tr>
+<tr><th>(</th><td></td><td></td><td/><td></td></tr>
+<tr><th>)</th><td></td><td></td><td/><td></td></tr>
 
 <tr><th colspan="5">text case</th></tr>
 <tr><th>`</th><td>convert to lower case in selections</td><td>swap case in selections</td><td/><td></td></tr>
