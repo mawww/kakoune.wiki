@@ -47,7 +47,7 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>q</th><td>replay recorded macro</td><td/><td/><td></td></tr>
 <tr><th>Q</th><td>start or end macro recording</td><td/><td/><td></td></tr>
 <tr><th>r</th><td>replace with character</td><td/><td/><td></td></tr>
-<tr><th>R</th><td>replace selected text with yanked text</td><td>replace selected text with yanked text</td><td/><td></td></tr>
+<tr><th>R</th><td>replace selected text with paired yanked text</td><td>replace selected text with all yanked texts</td><td/><td></td></tr>
 <tr><th>s</th><td>select regex matches in selected text</td><td>split selected text on line ends</td><td>push current selections in jump list</td><td></td></tr>
 <tr><th>S</th><td>split selected text on regex matches</td><td/><td/><td></td></tr>
 <tr><th>t</th><td>select to next character</td><td>select to previous character</td><td/><td>window top</td></tr>
