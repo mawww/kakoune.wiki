@@ -3,12 +3,14 @@ This page lists how tasks performed by popular Vim plugins can be executed by ka
 ## Plugins
 - [tabular](#tabular)
 - [vim-exchange](#vim-exchange)
+- [vim-swap](#vim-swap)
 - [vim-highlightedyank](#vim-highlightedyank)
 - [vim-textobj-entire](#vim-textobj-entire)
 - [vim-textobj-indent](#vim-textobj-indent)
 - [NERD Commenter / vim-commentary](#nerd-commenter--vim-commentary)
 - [syntastic](#syntastic)
 - [vim-gitgutter](#vim-gitgutter)
+
 
 ## tabular
 https://github.com/godlygeek/tabular
@@ -67,6 +69,21 @@ I like bananas but I prefer chocolate
 
 Note that this approach is not limited to only 2 selections.
 
+## vim-swap
+https://github.com/machakann/vim-swap
+
+Swap delimited items, like function arguments `(foo, bar, quux)` to `(quux, foo, bar)`
+
+#### vim usage
+
+new operator are available to do the swapping `g<` and `g>`
+
+#### kakoune usage
+
+- select inside the parens with `<a-i>(`
+- split `, ` chars with `S`
+- rotate the selections content with `<a-">`
+
 
 ## vim-highlightedyank
 https://github.com/machakann/vim-highlightedyank
@@ -120,6 +137,7 @@ use the new command `gc` followed by a move or a text-object to add comments.
 
 use the [builtin commands](https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak) `comment-block`, `comment-line` and `comment-selection`.
 
+
 ## syntastic
 https://github.com/vim-syntastic/syntastic
 
@@ -131,6 +149,7 @@ syntastic runs an external tool in background to find syntax errors. it then upd
 
 use the [builtin lint commands](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak).
 When you provide the correct path to the external tool for a given language (example `eslint` for JavaScript files), it will list the errors in a dedicated buffer (similar to location list in vim), add error and warning flags in the gutter and also show inline infoboxes displaying error messages.
+
 
 ## vim-gitgutter
 https://github.com/airblade/vim-gitgutter
