@@ -38,3 +38,4 @@ Other members can then chime in and offer their support or solutions.
 - [Splitjoin](https://github.com/AndrewRadev/splitjoin.vim) vim plugin functionality
 - [parinfer](https://github.com/shaunlebron/parinfer/blob/master/lib/doc/integrating.md)
 - [join](https://github.com/sk1418/Join)
+- [vim-move](https://github.com/matze/vim-move)
