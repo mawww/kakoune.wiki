@@ -135,13 +135,13 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 map global normal D '<a-l>d'
 map global normal Y '<a-l>y'
 
-# black hole registers
+# black hole registers https://github.com/mawww/kakoune/issues/1175
 map global normal <a-c> '"_c'
 map global normal <a-d> '"_d'
 
 map global normal '#' :comment-line<ret>
 
-# append/prepend new line without entering insert mode
+# append/prepend new line without entering insert mode https://github.com/mawww/kakoune/issues/1480
 map global normal <a-o> Z\o<esc>z
 map global normal <a-O> Z\O<esc>z
 
