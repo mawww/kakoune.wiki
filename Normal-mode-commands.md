@@ -140,6 +140,7 @@ map global normal <a-c> '"_c'
 map global normal <a-d> '"_d'
 
 map global normal '#' :comment-line<ret>
+map global normal '<a-#>' :comment-block<ret>
 
 # append/prepend new line without entering insert mode https://github.com/mawww/kakoune/issues/1480
 map global normal <a-o> Z\o<esc>z
