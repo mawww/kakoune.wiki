@@ -16,9 +16,9 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>A</th><td>insert at line end</td><td/><td/><td></td></tr>
 <tr><th>b</th><td>select to previous word start</td><td>select to previous WORD start</td><td>scroll one page up</td><td>window bottom</td></tr>
 <tr><th>B</th><td>extend to previous word start</td><td>extend to previous WORD start</td><td/><td></td></tr>
-<tr><th>c</th><td>change selected text</td><td/><td/><td>window center</td></tr>
+<tr><th>c</th><td>change selected text</td><td>change selected text without yanking</td><td/><td>window center</td></tr>
 <tr><th>C</th><td>copy selection on next lines</td><td>copy selection on previous lines</td><td/><td></td></tr>
-<tr><th>d</th><td>erase selected text</td><td/><td/><td></td></tr>
+<tr><th>d</th><td>erase selected text</td><td>erase selected text without yanking</td><td/><td></td></tr>
 <tr><th>D</th><td></td><td/><td/><td></td></tr>
 <tr><th>e</th><td>select to next word end</td><td>select to next WORD end</td><td/><td>buffer end</td></tr>
 <tr><th>E</th><td>extend to next word end</td><td>extend to next WORD end</td><td/><td></td></tr>
@@ -134,10 +134,6 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 # vim old habits
 map global normal D '<a-l>d'
 map global normal Y '<a-l>y'
-
-# black hole registers https://github.com/mawww/kakoune/issues/1175
-map global normal <a-c> '"_c'
-map global normal <a-d> '"_d'
 
 map global normal '#' :comment-line<ret>
 map global normal '<a-#>' :comment-block<ret>
