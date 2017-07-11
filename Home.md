@@ -109,10 +109,10 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/grep.kak">grep</a></td>
-<td>grep, grep-prev, grep-next</td>
+<td>grep, grep-previous-match, grep-next-match</td>
 <td>jumpclient, toolsclient</td>
 <td></td>
-<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Grep">grep…</a></td>
 </tr>
 
 <tr>
