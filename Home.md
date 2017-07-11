@@ -2,15 +2,14 @@ Welcome to the kakoune wiki!
 
 **The wiki is world writable, so do not hesitate to add information you found useful in it.** (See [revisions history](https://github.com/mawww/kakoune/wiki/_history))
 
-Common topics are also covered in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). Be sure to read those documents too.
+It offers extra knowledge complementing common topics covered in the [README](https://github.com/mawww/kakoune/blob/master/README.asciidoc) and in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). So be sure to read those documents beforehand.
 
-If you need more help, don't hesitate to ask on freenode IRC `#kakoune` or reddit https://www.reddit.com/r/kakoune/
+If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https://webchat.freenode.net/?channels=kakoune) or reddit https://www.reddit.com/r/kakoune/
 
 ---
 
 ## Introduction
 
-- [Getting Started](https://github.com/mawww/kakoune/wiki/Getting-Started)
 - [Migrating from Vim](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim)
 - [Migrating from Vim popular plugins](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins)
 - [Generic How To](https://github.com/mawww/kakoune/wiki/How-To)
