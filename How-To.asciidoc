@@ -93,10 +93,8 @@ try %{ source .kakrc.local }
 ```
 and then adding a .kakrc.local file to the place you launch kakoune from for a given project.
 
-## Scripts
 
-### Highlight FIXME/TODO/XXX keywords in comments
-Source the following script in your `kakrc`: https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
+## Scripts
 
 ### How to get the process id of the current kakoune client?
 if you run this in the kakoune command line:
