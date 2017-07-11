@@ -3,7 +3,9 @@
 - [Highlighters](#highlighters)
 - [Volatile highlighting](#volatile-highlighting)
 - [Search highlighting](#search-highlighting)
+- [81st column chars](#highlight-characters-in-the-81st-column)
 - [Faces](#faces)
+
 
 ## Highlighters
 
@@ -28,6 +30,7 @@ addhl ranges foo                     # use this option as the parameter
 set buffer foo '2:3.1,3.10|blue'     # update the option to trigger changes
 ```
 
+
 ## Volatile highlighting
 
 Highlight on `yank`, `delete`, `change` and `paste` commands.
@@ -51,8 +54,8 @@ hook global NormalKey [^ydcpP] %{ try %{
 - [volatile-highlighters.kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/autoload/rc/volatile-highlighters.kak)
 - [volatile-highlights.el](https://github.com/k-talo/volatile-highlights.el)
 
-## Search highlighting
 
+## Search highlighting
 
 First add a `search` face. Here, it will emphasis the searched word in bold and italic without changing the foreground or background colors:
 
@@ -87,6 +90,15 @@ Search highlighting is re-enabled when you are searching.
 ### Source
 
 [search.kak](https://github.com/alexherbo2/dotfiles/blob/master/kak/autoload/rc/search.kak)
+
+
+## Highlight characters in the 81st column
+Declare this hook in your `kakrc` file if you use spaces for indentation:
+`hook global WinCreate .* %{addhl regex ^\V{80}(\V) 1:Error}`
+
+Declare this instead if you use tabs for indentation, where [tabstop] is the value of tabstop, and [80/tabstop] is 80 divided by the value of tabstop:
+`hook global WinCreate .* %{addhl regex ^(\t|\V{[tabstop]}){[80/tabstop]}(\V) 2:Error}`
+
 
 ## Faces
 
