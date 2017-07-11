@@ -4,6 +4,7 @@
 - [Volatile highlighting](#volatile-highlighting)
 - [Search highlighting](#search-highlighting)
 - [81st column chars](#highlight-characters-in-the-81st-column)
+- [FIXME/TODO/XXX keywords in comments](#fixmetodoxxx-keywords-in-comments)
 - [Faces](#faces)
 
 
@@ -98,6 +99,10 @@ Declare this hook in your `kakrc` file if you use spaces for indentation:
 
 Declare this instead if you use tabs for indentation, where [tabstop] is the value of tabstop, and [80/tabstop] is 80 divided by the value of tabstop:
 `hook global WinCreate .* %{addhl regex ^(\t|\V{[tabstop]}){[80/tabstop]}(\V) 2:Error}`
+
+
+### FIXME/TODO/XXX keywords in comments
+Source the following script in your `kakrc`: https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
 
 
 ## Faces
