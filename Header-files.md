@@ -154,7 +154,13 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/parameters_parser.hh">parameters_parser.hh</a></td>
-<td></td></tr>
+<td>
+ParametersParser provides tools to parse command parameters.
+There are 3 types of parameters:
+* unnamed options, which are accessed by position (ignoring named ones)
+* named boolean options, which are enabled using '-name' syntax
+* named string options,  which are defined using '-name value' syntax
+</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ranked_match.hh">ranked_match.hh</a></td>
 <td>Fuzzy matching completion ranking utilities</td></tr>
