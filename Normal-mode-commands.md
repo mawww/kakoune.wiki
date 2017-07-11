@@ -40,8 +40,8 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>M</th><td>extend to matching character</td><td/><td/><td></td></tr>
 <tr><th>n</th><td>select next current search pattern match</td><td>select previous current search pattern match</td><td/><td></td></tr>
 <tr><th>N</th><td>extend with next current search pattern match</td><td>extend with previous current search pattern match</td><td/><td></td></tr>
-<tr><th>o</th><td>insert on new line below</td><td/><td>jump backward in jump list</td><td></td></tr>
-<tr><th>O</th><td>insert on new line above</td><td/><td/><td></td></tr>
+<tr><th>o</th><td>insert on new line below</td><td>add a new empty line below</td><td>jump backward in jump list</td><td></td></tr>
+<tr><th>O</th><td>insert on new line above</td><td>add a new empty line above</td><td/><td></td></tr>
 <tr><th>p</th><td>paste after selected text</td><td>paste every yanked selection after selected text</td><td/><td></td></tr>
 <tr><th>P</th><td>paste before selected text</td><td>paste every yanked selection before selected text</td><td/><td></td></tr>
 <tr><th>q</th><td>replay recorded macro</td><td/><td/><td></td></tr>
@@ -141,10 +141,6 @@ map global normal <a-d> '"_d'
 
 map global normal '#' :comment-line<ret>
 map global normal '<a-#>' :comment-block<ret>
-
-# append/prepend new line without entering insert mode https://github.com/mawww/kakoune/issues/1480
-map global normal <a-o> Z\o<esc>z
-map global normal <a-O> Z\O<esc>z
 
 # split selection on boundaries https://github.com/mawww/kakoune/issues/550
 map global normal <a-S> s\A|\Z<ret>
