@@ -1,12 +1,5 @@
 **Many questions are already answered in the official https://github.com/mawww/kakoune/blob/master/doc/manpages/faq.asciidoc[FAQ]**
 
-
-### Disable regex during search
-Surround your query with `\Q` and `\E`
-
-### Use Ag or Ack as the grep program
-Use the `grepcmd` option, for *Ag*, set it to `ag --column` for example
-
 ### Display line numbers for all files
 Declare this hook into your `kakrc` file:  
 `hook global WinCreate .* %{addhl number_lines}`
@@ -54,6 +47,9 @@ To use it, select some text, and hit the user key (comma) followed by 'w'`.
 
 ### Case insensitive search
 It is possible to make case insensitive regex by prefixing expression with `(?i)`. More information on supported regex https://github.com/mawww/kakoune#regex-syntax[Regex syntax].
+
+### Disable regex during search
+Surround your query with `\Q` and `\E`
 
 ### Indent when Tab is pressed
 
