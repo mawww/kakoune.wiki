@@ -128,4 +128,4 @@ You can of course write your own script if you need to extend the core functiona
 
 That's why there's no distinction between `command` and `function`. There are only commands.
 
-Check the content of the [`rc`](https://github.com/mawww/kakoune/tree/master/rc) directory or this [community contributions page](https://github.com/mawww/kakoune/wiki/Kak-files-from-the-community) to have a taste.
+Check the content of the [`rc`](https://github.com/mawww/kakoune/tree/master/rc) directory or this [[community contributions page|Community]] to have a taste.
