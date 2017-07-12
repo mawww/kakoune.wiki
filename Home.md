@@ -16,9 +16,10 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 ## Keys
 
-- [Normal mode commands](https://github.com/mawww/kakoune/wiki/Normal-mode-commands)
-- [Avoid the escape key](https://github.com/mawww/kakoune/wiki/Avoid-the-escape-key)
-- [Implementing user mode (Leader key)](https://github.com/mawww/kakoune/wiki/Implementing-user-mode)
+- [[Normal mode commands|Normal-mode-commands]]
+- [[Indentation & Tabulation|Indentation-&-Tabulation]]
+- [[Avoid the escape key|Avoid-the-escape-key]]
+- [[Implementing user mode (Leader key)|Implementing-user-mode]]
 - [Kakoune TV: screencasts with keys explanations](https://delapouite.github.io/kakoune-tv/)
 
 ## User Interface
