@@ -32,7 +32,8 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/coffee.kak">CoffeeScript</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td></td>
+<td><a href="https://github.com/clutchski/coffeelint">coffeelint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/css.kak">CSS</a></th>
 <td></td><td></td><td><a href="https://stylelint.io">stylelint</a></td></tr>
@@ -43,11 +44,12 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elm.kak">elixir</a></th>
 <td></td><td></td><td></td></tr>
 
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elixir.kak">elm</a></th>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elm.kak">elm</a></th>
 <td></td><td><a href="https://github.com/avh4/elm-format">elm-format</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/go.kak">Go</a></th>
-<td></td><td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td><td></td></tr>
+<td></td><td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td>
+<td><a href="https://github.com/golang/lint">golint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/haml.kak">HAML</a></th>
 <td></td><td></td><td></td></tr>
@@ -59,13 +61,14 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/haskell.kak">Haskell</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td></td>
+<td><a href="https://github.com/ndmitchell/hlint">hlint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ini.kak">INI</a></th>
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/java.kak">Java</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td></td><td><a href="https://github.com/checkstyle/checkstyle">checkstyle</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/javascript.kak">JavaScript</a></th>
 <td></td>
@@ -131,7 +134,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/sh.kak">Shell</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td></td><td><a href="https://www.shellcheck.net/">shellcheck</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/swift.kak">Swift</a></th>
 <td></td><td></td><td></td></tr>
