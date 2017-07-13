@@ -41,7 +41,7 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/d.kak">D</a></th>
 <td></td><td><a href="https://github.com/dlang-community/dfmt">dfmt</a></td><td></td></tr>
 
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elm.kak">elixir</a></th>
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elixir.kak">elixir</a></th>
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/elm.kak">elm</a></th>
