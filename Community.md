@@ -22,6 +22,7 @@ So here's a list of kak files written by community members to help you as a star
 - [danr kakrc](https://github.com/danr/dotfiles/blob/master/config/kak)
 - [WhatNodyn KakounePlugins](https://github.com/WhatNodyn/KakounePlugins)
 - [occivink kakrc](https://github.com/occivink/config/tree/master/.config/kak)
+- [armoury](https://github.com/leemachin/armoury) An asynchronous plugin manager for kakoune, still in its infancy
 
 ## Sandbox / Wish list
 
