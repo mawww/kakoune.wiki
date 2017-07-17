@@ -1,0 +1,1 @@
+Kakoune provides the `ctags.kak` script, but this wont work with out of the box ctags from sourceforge.net. It relies on the readtags command that is available in exuberant-ctags, but not installed by default. The easiest way would be to use ctags from http://github.com/fishman/ctags which will install the readtags command.
