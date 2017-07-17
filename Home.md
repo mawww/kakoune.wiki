@@ -39,7 +39,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [Windows tips](https://github.com/mawww/kakoune/wiki/Windows-tips)
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
-- [JSON-RPC UI](https://github.com/mawww/kakoune/wiki/JSON-RPC)
+- [[JSON-RPC UI|JSON-RPC]]
 
 ## Supported tools in `rc` dir
 
@@ -66,7 +66,7 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 <td>tag, tag-complete, ctags-funcinfo, ctags-enable-autoinfo, ctags-generate, update-tags</td>
 <td></td>
 <td><a href="https://ctags.io">https://ctags.io</a></td>
-<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Ctags">ctags…</a></td>
 </tr>
 
 <tr>
