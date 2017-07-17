@@ -62,6 +62,14 @@ For the meaning the content of the *Clients* column below, see [use kakoune as a
 </tr>
 
 <tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/clang.kak">clang</a></td>
+<td>clang-parse, clang-complete, clang-enable-autocomplete, clang-enable-diagnostics, clang-diagnostics-next</td>
+<td></td>
+<td><a href="https://clang.llvm.org/">https://clang.llvm.org</a></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Clang">clang…</a></td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ctags.kak">ctags</a></td>
 <td>tag, tag-complete, ctags-funcinfo, ctags-enable-autoinfo, ctags-generate, update-tags</td>
 <td></td>
