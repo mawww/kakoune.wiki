@@ -1,9 +1,5 @@
 **Many questions are already answered in the official https://github.com/mawww/kakoune/blob/master/doc/manpages/faq.asciidoc[FAQ]**
 
-### Display line numbers for all files
-Declare this hook into your `kakrc` file:  
-`hook global WinCreate .* %{addhl number_lines}`
-
 ### Automatically break lines at 80 char
 The following hook will do the trick, when added to your `kakrc`:  
 `hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"}`
