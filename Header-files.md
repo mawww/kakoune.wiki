@@ -51,11 +51,10 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/completion.hh">completion.hh</a></td>
-<td></td></tr>
-
+<td>Build CandidateList from a string query used to populate menus</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/containers.hh">containers.hh</a></td>
-<td>Various container related utilities, such as range based adapters and pipe syntax support (container | filter(<func>) | transform(<func>)...)</td></tr>
+<td>Various container related utilities, such as range based adapters and pipe syntax support (container | filter(<func>) | transform(<func>)...</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/context.hh">context.hh</a></td>
 <td>Jumplist</td></tr>
