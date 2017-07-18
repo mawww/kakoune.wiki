@@ -10,22 +10,23 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 ## Introduction
 
-- [Migrating from Vim](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim)
-- [Migrating from Vim popular plugins](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins)
+- [[Migrating from Vim|Migrating-from-Vim]]
+- [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
 - [Generic How To](https://github.com/mawww/kakoune/wiki/How-To)
 
 ## Keys
 
 - [[Normal mode commands|Normal-mode-commands]]
 - [[Indentation & Tabulation|Indentation-&-Tabulation]]
+- [[Regex|Regex]]
 - [[Avoid the escape key|Avoid-the-escape-key]]
 - [[Implementing user mode (Leader key)|Implementing-user-mode]]
 - [Kakoune TV: screencasts with keys explanations](https://delapouite.github.io/kakoune-tv/)
 
 ## User Interface
 
-- [Highlighters](https://github.com/mawww/kakoune/wiki/Highlighters)
-- [Line flags](https://github.com/mawww/kakoune/wiki/Line-flags)
+- [[Highlighters|Highlighters]]
+- [[Line flags (line numbers, gutter signs…)|Line-flags]]
 - [Custom status bar](https://github.com/mawww/kakoune/wiki/Modeline-formatting-(status-bar-in-the-bottom-right-corner))
 - [Custom info boxes](https://github.com/mawww/kakoune/wiki/info-boxes-with-multiple-lines)
 - [Kakoune Ink: online editor to build colorschemes](https://delapouite.github.io/kakoune-ink/)
@@ -37,7 +38,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [Registers and Clipboard](https://github.com/mawww/kakoune/wiki/Registers-&-Clipboard)
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
-- [Windows tips](https://github.com/mawww/kakoune/wiki/Windows-tips)
+- [[Windows tips|Windows-tips]]
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
 - [[JSON-RPC UI|JSON-RPC]]
 
