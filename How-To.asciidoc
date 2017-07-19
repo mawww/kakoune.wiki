@@ -85,29 +85,3 @@ def -hidden extend-next-word %{
 map global normal w :select-next-word<ret>
 map global normal W :extend-next-word<ret>
 ```
-
-## Building Kakoune
-
-### Building with clang
-Bash shell
-[source,shell]
-----
-cd src
-export CXX=clang++; make
-----
-
-Fish shell
-[source,shell]
-----
-cd src
-env CXX=clang++ make
-----
-
-### Building on GuixSD
-[source,shell]
-----
-cd kakoune/src
-guix environment --ad-hoc gcc@6.3.0 make@4.2.1 boost@1.61.0 ncurses@6.0 libstdc++@4.9.4 binutils@2.27
-make
-env LD_LIBRARY_PATH=$LIBRARY_PATH ./kak
-----
