@@ -1,9 +1,5 @@
 **Many questions are already answered in the official https://github.com/mawww/kakoune/blob/master/doc/manpages/faq.asciidoc[FAQ]**
 
-### Automatically break lines at 80 char
-The following hook will do the trick, when added to your `kakrc`:  
-`hook buffer InsertChar [^\n] %{exec -draft "gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"}`
-
 ### Use kakoune as an IDE
 As a convention, many commands respect the `toolsclient`, `docsclient` and `jumpclient` options. These string options store the name of the client to use. `toolsclient` will be used for `:make` and `:grep` commands, when an entry is selected in them, they will try to open the file in the `jumpclient` client. The `:man` and `:doc` commands will display their content in the `docsclient`.
 
