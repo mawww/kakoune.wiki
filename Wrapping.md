@@ -1,4 +1,12 @@
+## Using the builtin highlighter
+
+```kak
+addhl wrap
+```
+
 ## Automatically break lines at 80 chars
+
+The following hook will add newline characters `\n' in the buffer.
 
 ```kak
 hook buffer InsertChar [^\n] %{
