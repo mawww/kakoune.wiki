@@ -12,7 +12,6 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 - [[Migrating from Vim|Migrating-from-Vim]]
 - [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
-- [Generic How To](https://github.com/mawww/kakoune/wiki/How-To)
 
 ## Keys
 
@@ -36,17 +35,20 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 ## Integration with OS and other tools
 
 - [[Languages|Languages]]
+- [[IDE|IDE]]
 - [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [[Registers & Clipboard|Registers-&-Clipboard]]
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [[Windows tips|Windows-tips]]
-- [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
+- [[Fuzzy finders (FZF, FASD…)|Fuzzy-finder]]
 - [[JSON-RPC UI|JSON-RPC]]
+- [[wc|Wc]]
+- [[Shell Scripting|Shell-scripting]]
 
 ## Supported tools in `rc` dir
 
-For the meaning the content of the *Clients* column below, see [use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/How-To#use-kakoune-as-an-ide)
+For the meaning the content of the *Clients* column below, see [[use kakoune as an IDE|IDE]]
 
 <table><thead><tr>
 <th>Name</th>
