@@ -18,6 +18,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 - [[Normal mode commands|Normal-mode-commands]]
 - [[Indentation & Tabulation|Indentation-&-Tabulation]]
+- [[Selections|Selections]]
 - [[Regex|Regex]]
 - [[Avoid the escape key|Avoid-the-escape-key]]
 - [[Implementing user mode (Leader key)|Implementing-user-mode]]
@@ -36,7 +37,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [[Languages|Languages]]
 - [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
-- [Registers and Clipboard](https://github.com/mawww/kakoune/wiki/Registers-&-Clipboard)
+- [[Registers & Clipboard|Registers-&-Clipboard]]
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [[Windows tips|Windows-tips]]
 - [Fuzzy finders (FZF, FASD…)](https://github.com/mawww/kakoune/wiki/Fuzzy-finder)
