@@ -18,6 +18,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 - [[Normal mode commands|Normal-mode-commands]]
 - [[Indentation & Tabulation|Indentation-&-Tabulation]]
+- [[Wrapping|Wrapping]]
 - [[Selections|Selections]]
 - [[Regex|Regex]]
 - [[Avoid the escape key|Avoid-the-escape-key]]
