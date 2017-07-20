@@ -55,33 +55,3 @@ You'll get a random number, corresponding to the PID of the temp subshell used t
 ```
 echo %sh{ echo $PPID }
 ```
-
-### How to make x select lines downward, and X - select lines upward.
-
-https://github.com/mawww/kakoune/issues/1285[more here]
-
-```
-def -hidden -params 1 extend-line-down %{
-  exec "<a-:>%arg{1}X"
-}
-def -hidden -params 1 extend-line-up %{
-  exec "<a-:><a-;>%arg{1}K<a-x>"
-}
-map global normal x ":extend-line-down %val{count}<ret>"
-map global normal X ":extend-line-up %val{count}<ret>"
-```
-
-### How to make word keys discern CamelCase? 
-
-so when you want to select the word - you select it like textobject, https://github.com/mawww/kakoune/issues/1285[more here]
-
-```
-def -hidden select-next-word %{
-  exec /[A-Z][a-z]+|[A-Z]+|[a-z]+<ret>
-}
-def -hidden extend-next-word %{
-  exec ?[A-Z][a-z]+|[A-Z]+|[a-z]+<ret>
-}
-map global normal w :select-next-word<ret>
-map global normal W :extend-next-word<ret>
-```
