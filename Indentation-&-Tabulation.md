@@ -37,3 +37,7 @@ hook global InsertKey <backspace> %{ try %{
   exec -draft hGh<a-k>\A\h+\Z<ret>gihyp<lt>
 }}
 ```
+
+## See also
+
+- [[Wrapping|Wrapping]]
