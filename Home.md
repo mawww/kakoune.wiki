@@ -19,7 +19,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [[Indentation & Tabulation|Indentation-&-Tabulation]]
 - [[Wrapping|Wrapping]]
 - [[Selections|Selections]]
-- [[Regex|Regex]]
+- [[Regex|Regex]] — expressions used in prompt
 - [[Avoid the escape key|Avoid-the-escape-key]]
 - [[Implementing user mode (Leader key)|Implementing-user-mode]]
 - [Kakoune TV: screencasts with keys explanations](https://delapouite.github.io/kakoune-tv/)
@@ -28,10 +28,10 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 Tips to customize the way kakoune looks in the terminal
 
-- [[Highlighters|Highlighters]]
-- [[Line flags (line numbers, gutter signs…)|Line-flags]]
-- [Custom status bar](https://github.com/mawww/kakoune/wiki/Modeline-formatting-(status-bar-in-the-bottom-right-corner))
-- [[Info boxes|Info-boxes]]
+- [[Highlighters|Highlighters]] 
+- [[Line flags|Line-flags]] — line numbers, gutter signs
+- [[Status line|Status-Line]] — modeline
+- [[Info boxes|Info-boxes]] — interactive help
 - [Kakoune Ink: online editor to build colorschemes](https://delapouite.github.io/kakoune-ink/)
 
 ## Integration with OS and other tools
