@@ -27,6 +27,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [[Wrapping|Wrapping]] — stop at 80chars
 - [[Selections|Selections]] — derived text manipulation primitives
 - [[Regex|Regex]] — expressions used in prompt, for searching, splitting, filtering…
+- [[Undo tree|Undo-tree]] — navigate through history
 
 ## User Interface
 
@@ -40,16 +41,16 @@ Tips to customize the way kakoune looks in the terminal
 
 ## Integration with OS and other tools
 
-- [[Languages|Languages]]
-- [[IDE|IDE]]
+- [[Languages|Languages]] — support for `C`, `C++`, `Java`, `Python`…
+- [[IDE|IDE]] — organize multiple windows
 - [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
-- [[Registers & Clipboard|Registers-&-Clipboard]]
+- [[Registers & Clipboard|Registers-&-Clipboard]] — cut, copy, paste with system
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
-- [[Windows tips|Windows-tips]]
-- [[Fuzzy finders (FZF, FASD…)|Fuzzy-finder]]
-- [[JSON-RPC UI|JSON-RPC]]
-- [[wc|Wc]]
+- [[Windows tips|Windows-tips]] — specific to the Microsoft OS
+- [[Fuzzy finders|Fuzzy-finder]] — FZF, FASD…
+- [[JSON-RPC UI|JSON-RPC]] — build custom UI
+- [[wc|Wc]] — count chars, words, lines
 - [[Shell Scripting|Shell-scripting]]
 
 ## Supported tools in `rc` dir
