@@ -26,10 +26,12 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 ## User Interface
 
+Tips to customize the way kakoune looks in the terminal
+
 - [[Highlighters|Highlighters]]
 - [[Line flags (line numbers, gutter signs…)|Line-flags]]
 - [Custom status bar](https://github.com/mawww/kakoune/wiki/Modeline-formatting-(status-bar-in-the-bottom-right-corner))
-- [Custom info boxes](https://github.com/mawww/kakoune/wiki/info-boxes-with-multiple-lines)
+- [[Info boxes|Info-boxes]]
 - [Kakoune Ink: online editor to build colorschemes](https://delapouite.github.io/kakoune-ink/)
 
 ## Integration with OS and other tools
