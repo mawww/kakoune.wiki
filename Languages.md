@@ -150,3 +150,4 @@ hook global WinSetOption filetype=rust %{
 ## Languages supported by the community:
 
 - [stylus](https://github.com/Delapouite/kakoune-stylus)
+- [typescript](https://github.com/atomrc/kakoune-typescript)
