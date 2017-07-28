@@ -111,7 +111,7 @@ The following table offers a bird eye view of kakoune C++ source code.
 <td></td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/input_handler.hh">input_handler.hh</a></td>
-<td></td></tr>
+<td>modes definition: Normal, Insert, Menu, Prompt…</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/insert_completer.hh">insert_completer.hh</a></td>
 <td></td></tr>
