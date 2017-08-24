@@ -24,7 +24,7 @@ def -docstring 'invoke fzf to open a file' \
     if [ -z "$TMUX" ]; then
       echo echo only works inside tmux
     else
-      FILE=$(ls -1 | fzf-tmux -d 15)
+      FILE=$(find * -type f | fzf-tmux -d 15)
       if [ -n "$FILE" ]; then
         printf 'eval -client %%{%s} edit %%{%s}\n' "${kak_client}" "${FILE}" | kak -p "${kak_session}"
       fi
