@@ -23,6 +23,7 @@ So here's a list of kak files written by community members to help you as a star
 - [WhatNodyn KakounePlugins](https://github.com/WhatNodyn/KakounePlugins)
 - [occivink kakrc](https://github.com/occivink/config/tree/master/.config/kak)
 - [armoury](https://github.com/leemachin/armoury) An asynchronous plugin manager for kakoune, still in its infancy
+- [mark.kak](https://gist.github.com/anonymous/bf652c978029d44f51d1717c1b7600db) Partial port of the vim plugin [Mark](https://vim.sourceforge.io/scripts/script.php?script_id=2666)
 
 ## Sandbox / Wish list
 
