@@ -53,9 +53,6 @@ The following table offers a bird eye view of kakoune C++ source code.
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/completion.hh">completion.hh</a></td>
 <td>Build CandidateList from a string query used to populate menus</td></tr>
 
-<tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/containers.hh">containers.hh</a></td>
-<td>Various container related utilities, such as range based adapters and pipe syntax support (container | filter(<func>) | transform(<func>)...</td></tr>
-
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/context.hh">context.hh</a></td>
 <td>Jumplist</td></tr>
 
@@ -160,6 +157,9 @@ There are 3 types of parameters:
 * named boolean options, which are enabled using '-name' syntax
 * named string options,  which are defined using '-name value' syntax
 </td></tr>
+
+<tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ranges.hh">ranges.hh</a></td>
+<td>Various container related utilities, such as range based adapters and pipe syntax support (container | filter(<func>) | transform(<func>)...</td></tr>
 
 <tr><td><a href="https://github.com/mawww/kakoune/blob/master/src/ranked_match.hh">ranked_match.hh</a></td>
 <td>Fuzzy matching completion ranking utilities</td></tr>
