@@ -33,3 +33,24 @@ def -hidden extend-next-word-part %{
 map global normal w :select-next-word-part<ret>
 map global normal W :extend-next-word-part<ret>
 ```
+
+### Conversion between common case conventions
+
+```
+# foo_bar → fooBar
+# foo-bar → fooBar
+# foo bar → fooBar
+def camelcase %{
+  exec `s[-_<space>]<ret>d~
+}
+
+# fooBar → foo_bar
+def snakecase %{
+  exec s[A-Z]<ret>`i_<esc>
+}
+
+# fooBar → foo-bar
+def kebabcase %{
+  exec s[A-Z]<ret>`i-<esc>
+}
+```
