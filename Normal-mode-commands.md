@@ -124,6 +124,7 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>PageUp</th><td>scroll one page up</td><td/><td/><td></td></tr>
 
 <tr><th>Space</th><td>remove all selection except main</td><td>remove main selection</td><td/><td></td></tr>
+<tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
 
 </tbody></table>
