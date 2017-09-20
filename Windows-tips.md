@@ -31,7 +31,12 @@ startkak() {
 }
 kak -c shell "$@" || startkak "$@";
 ```
-
+### kak.exe
+If kak is installed as `/usr/local/bin/kak` rather than `/usr/local/bin/kak.exe` the above won't work (cygstart brings up a "how do you want to open this file" dialog rather than starting kak). I believe if compiled with clang, you'll get the .exe version, if GCC, you'll get the extensionless one, but I haven't had a chance to confirm this. If you have the wrong one, just move it:
+```
+mv /usr/local/bin/kak /usr/local/bin/kak.exe
+```
+and it'll work correctly. Cygwin seems to have some magic to deal with this, so you won't have to add the '.exe' anywhere else.
 ### Registry Key
 Copy the following into a text file ending in '.reg' and right click and "Merge", or add it to the registry manually:
 
