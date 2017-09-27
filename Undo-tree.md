@@ -4,6 +4,8 @@ It does this bookkeeping in a non linear way: it means that if you undo a few ch
 
 Let's see how it works through a concrete example.
 
+## Example
+
 Open a new buffer and insert the text `hello`. Next make your first change by adding ` world`. Finally you decide this is better to change `world` to `universe`.
 Here's how your history looks:
 
@@ -39,3 +41,9 @@ If you do a simple undo (`u`), you will get back to `hello world` and doing a re
 Fear not, there's a way to teleport to it! As you see in the diagram above, each modification as a unique autoincrement id. This number is independent of your current branch. By pressing `<a-u>` from the `hello world` state, which has number 3, your go the the state number 2 `hello universe`. `<a-U>` goes the opposite direction by incrementing the history id.
 
 So to recap the couple `u` and `U` lets you move backward and forward in the last branch while their alternative versions `<a-u>` `<a-U>` follow absolute history id which may be located somewhere else in the history tree.
+
+## UI and scripting
+
+You can know your position in the tree by looking at the status bar after pressing `<a-u>` or `<a-U>`. The message `moved to change #3 (11)` indicates that your currently on the history node `3` on a total of `11`.
+
+While scripting you have access to the `$kak_history_id`
