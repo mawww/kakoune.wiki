@@ -54,3 +54,16 @@ def kebabcase %{
   exec s[A-Z]<ret>`i-<esc>
 }
 ```
+
+### How to keep selections which have more than 10 chars?
+
+First solution using the *keep regex* primitive `<a-k>`:
+
+`<a-k>.{10,}`
+
+Second solution using the `$` primitive.
+In this particular case it's longer to type but it's more generic and powerful since you can construct predicates based on any value:
+
+`$[ ${#kak_selection} -gt 10 ]<ret>`
+
+Here we use a combination of the shell test command `[` and the `#` operator in the var expansion.
