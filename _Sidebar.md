@@ -7,38 +7,38 @@
 
 ## Keys
 
-* [Normal mode commands](Normal-mode-commands) — *cheat sheet of all keys used in normal mode (also with `alt`, `ctrl`)*
-* [Avoid the escape key](Avoid-the-escape-key) — *leave insert mode quickly*
-* [Implementing user mode (Leader key)](Implementing-user-mode) — *organize personal mappings*
-* [Kakoune explain](https://delapouite.github.io/kakoune-explain) — *translate kakoune keys sequence to plain english*
-* [Kakoune TV](https://delapouite.github.io/kakoune-tv/) — *screencasts with keys explanations*
+* [Normal mode commands](Normal-mode-commands)
+* [Avoid the escape key](Avoid-the-escape-key)
+* [Implementing user mode (Leader key)](Implementing-user-mode)
+* [Kakoune explain](https://delapouite.github.io/kakoune-explain)
+* [Kakoune TV](https://delapouite.github.io/kakoune-tv/)
 
 ## Editing
 
-* [Indentation & Tabulation](Indentation-&-Tabulation) — *tabs vs spaces*
-* [Wrapping](Wrapping) — *stop at 80chars*
-* [Selections](Selections) — *derived text manipulation primitives*
-* [Regex](Regex) — *expressions used in prompt, for searching, splitting, filtering…*
-* [Undo tree](Undo-tree) — *navigate through history*
+* [Indentation & Tabulation](Indentation-&-Tabulation)
+* [Wrapping](Wrapping)
+* [Selections](Selections)
+* [Regex](Regex)
+* [Undo tree](Undo-tree)
 
 ## User Interface
 
-* [Highlighters](Highlighters) — *enhance buffer content, with syntax color*
-* [Line flags](Line-flags) — *line numbers, gutter signs*
-* [Status line](Status-Line) — *modeline*
-* [Info boxes](Info-boxes) — *interactive help*
-* [Kakoune Ink](https://delapouite.github.io/kakoune-ink/) — *online editor to build colorschemes*
+* [Highlighters](Highlighters)
+* [Line flags](Line-flags)
+* [Status line](Status-Line)
+* [Info boxes](Info-boxes)
+* [Kakoune Ink](https://delapouite.github.io/kakoune-ink/)
 
 ## Integration with OS and other tools
 
-* [Languages](Languages) — *support for `C`, `C++`, `Java`, `Python`…*
-* [IDE](IDE) — *organize multiple windows*
+* [Languages](Languages)
+* [IDE](IDE)
 * [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 * [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
-* [Registers & Clipboard](Registers-&-Clipboard) — *cut, copy, paste with system*
+* [Registers & Clipboard](Registers-&-Clipboard)
 * [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
-* [Windows tips](Windows-tips) — *specific to the Microsoft OS*
-* [Fuzzy finders](Fuzzy-finder) — *FZF, FASD…*
-* [JSON-RPC UI](JSON-RPC) — *build custom UI*
-* [wc](Wc) — *count chars, words, lines*
+* [Windows tips](Windows-tips)
+* [Fuzzy finders](Fuzzy-finder)
+* [JSON-RPC UI](JSON-RPC)
+* [wc](Wc)
 * [Shell Scripting](Shell-scripting)
