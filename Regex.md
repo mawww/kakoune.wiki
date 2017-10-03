@@ -32,3 +32,4 @@ Use the *Quote* flags, by surrounding your query with `\Q` and `\E`. Everything 
 
 - http://regexr.com/
 - https://regex101.com/
+- http://sed.js.org
