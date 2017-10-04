@@ -1,4 +1,10 @@
-### How to make `x` select lines downward and `X` select lines upward.
+### How to select all occurrences of the main selection?
+
+```
+map global user a '*%s<c-/><ret>' -docstring 'select all'
+```
+
+### How to make `x` select lines downward and `X` select lines upward?
 
 [more here](https://github.com/mawww/kakoune/issues/1285)
 
@@ -12,6 +18,8 @@ def -hidden -params 1 extend-line-up %{
 map global normal x ":extend-line-down %val{count}<ret>"
 map global normal X ":extend-line-up %val{count}<ret>"
 ```
+
+Also checkout the [vertical-selection plugin](https://github.com/occivink/kakoune-vertical-selection)
 
 ### How to make word keys discern camelCase or snake_case parts? 
 
@@ -34,7 +42,7 @@ map global normal w :select-next-word-part<ret>
 map global normal W :extend-next-word-part<ret>
 ```
 
-### Conversion between common case conventions
+### How to convert between common case conventions?
 
 ```
 # foo_bar → fooBar
@@ -67,3 +75,10 @@ In this particular case it's longer to type but it's more generic and powerful s
 `$[ ${#kak_selection} -gt 10 ]<ret>`
 
 Here we use a combination of the shell test command `[` and the `#` operator in the var expansion.
+
+### Plugins dealing with selections : 
+
+- [vertical-selection](https://github.com/occivink/kakoune-vertical-selection) copy the current selection up and downwards to all lines matching the current selection.
+- [interactive-itersel](https://github.com/occivink/kakoune-interactive-itersel) interactively iterate over the current selections one by one.
+- [select-view](https://github.com/Delapouite/kakoune-select-view) select the visible part of a buffer.
+- [auto-percent](https://github.com/Delapouite/kakoune-auto-percent) enhance some primitives with bigger selections
