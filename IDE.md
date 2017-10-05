@@ -19,7 +19,7 @@ def ide %{
 }
 ```
 
-Then it's https://github.com/mawww/config/blob/bd58ee3f0314be8561846681d2e837d9545fdde6/ide.kak [up to tmux] or your window manager to fit them correctly on your monitor.
+Then it's up to [tmux](https://github.com/mawww/config/blob/bd58ee3f0314be8561846681d2e837d9545fdde6/ide.kak) or your window manager (dwm, i3, xmonad…) to fit them correctly on your monitor.
 
 
 ## Read local kakrc file
