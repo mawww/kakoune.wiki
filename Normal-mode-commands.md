@@ -133,12 +133,14 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 
 ```
 # vim old habits
-map global normal D '<a-l>d'
-map global normal Y '<a-l>y'
+map global normal D '<a-l>d' -docstring 'delete to end of line'
+map global normal Y '<a-l>y' -docstring 'yank to end of line'
 
-map global normal '#' :comment-line<ret>
-map global normal '<a-#>' :comment-block<ret>
+map global normal '#' :comment-line<ret> -docstring 'comment line'
+map global normal '<a-#>' :comment-block<ret> -docstring 'comment block'
 
 # split selection on boundaries https://github.com/mawww/kakoune/issues/550
-map global normal <a-S> s\A|\Z<ret>
+map global normal <a-S> s\A|\Z<ret> -docstring 'split selections on boundaries'
+
+map global goto m '<esc>m;' -docstring 'matching char'
 ```
