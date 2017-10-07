@@ -1,3 +1,24 @@
+Kakoune provides a simple way to bind keys to a personal namespace, the `user` mode which is triggered by the `,` by default.
+
+```
+map global user e :echo 'foo<ret>'
+```
+
+which means that `foo` will be displayed in the status bar by pressing `,e`.
+
+If you don't find the `,` key convenient, you can remap it, for example to `<space>`:
+
+```
+# space is my leader
+map global normal <space> , -docstring 'leader'
+map global normal <backspace> <space> -docstring 'remove all sels except main'
+map global normal <a-backspace> <a-space> -docstring 'remove main sel'
+```
+
+---
+If the `user` keymode is not big enough, you can implement your own, triggered by the key you want.
+Good candidates can be `<a-g>` or `<a-v>` since `g` and `v` already work quite the same.
+
 The common pattern to do that is to use the `on-key` command-line command, plus the switch statement of your shell.
 
 ``` kak
