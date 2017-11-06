@@ -23,7 +23,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 ## Editing
 
-- [[Indentation & Tabulation|Indentation-&-Tabulation]] — tabs vs spaces
+- [[Indentation & Tabulation|Indentation---Tabulation]] — tabs vs spaces
 - [[Wrapping|Wrapping]] — stop at 80chars
 - [[Selections|Selections]] — derived text manipulation primitives
 - [[Regex|Regex]] — expressions used in prompt, for searching, splitting, filtering…
@@ -45,7 +45,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[IDE|IDE]] — organize multiple windows
 - [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
-- [[Registers & Clipboard|Registers-&-Clipboard]] — cut, copy, paste with system
+- [[Registers & Clipboard|Registers---Clipboard]] — cut, copy, paste with system
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 - [[Windows tips|Windows-tips]] — specific to the Microsoft OS
 - [[Fuzzy finders|Fuzzy-finder]] — FZF, FASD…
