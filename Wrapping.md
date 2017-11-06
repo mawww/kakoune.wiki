@@ -16,7 +16,7 @@ hook buffer InsertChar [^\n] %{
 
 ## See also
 
-- [[Indentation & Tabulation|Indentation-&-Tabulation]]
+- [[Indentation & Tabulation|Indentation---Tabulation]]
 - [rc/formatter.kak](https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak)
 - [fold command](https://en.wikipedia.org/wiki/Fold_(Unix))
 - [fmt command](https://en.wikipedia.org/wiki/Fmt_(Unix))
