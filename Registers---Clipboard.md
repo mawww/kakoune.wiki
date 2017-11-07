@@ -2,7 +2,7 @@
 If your kak panes are from the same session (either created through `:new` or explicitly by running in client mode `kak -c <session>`), registers are shared, so copy paste should work directly, without needing to use the system clipboard.
 
 # Using the System Clipboard
-You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/index.php/Clipboard) like `xsel` or `xclip`.
+You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/index.php/Clipboard) like `xsel`, `xclip` or `pbcopy`/`pbpaste` ([macOS](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/man1/pbcopy.1.html)).
 
 ## To yank (copy)
 `<a-|> xsel --input --clipboard <ret>`
@@ -13,6 +13,12 @@ You may want to use the following hook to automate the dialog with the system cl
 ```
 hook global NormalKey y|d|c %{ nop %sh{
   printf %s "$kak_reg_dquote" | xsel --input --clipboard
+}}
+```
+or the macOS equivalent using `pbcopy`:
+```
+hook global NormalKey y|d|c %{ nop %sh{
+  printf %s "$kak_reg_dquote" | pbcopy
 }}
 ```
 
