@@ -3,7 +3,7 @@ Line flags are information optionally displayed in new columns on the left of th
 Line numbers belong to this category of UI gutter widgets. To enable them in your `kakrc`:
 
 ```kak 
-hook global WinCreate .* %{addhl number_lines}
+hook global WinCreate .* %{addhl window/ number_lines}
 ```
 
 Line flags can also provide valuable contextual data ; when using [git-tools.kak](https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak) and triggering the `git blame` command, the name and date of the last commit of each lines will be displayed in an extra column on the left.
