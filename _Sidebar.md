@@ -1,7 +1,9 @@
+[![kakoune logo](http://kakoune.org/img/kakoune_logo_full.png)](https://github.com/mawww/kakoune/wiki)
 # [Wiki Home Page](https://github.com/mawww/kakoune/wiki)
 
 ## Onboarding
 
+* [Why Kakoune?](http://kakoune.org/why-kakoune/why-kakoune.html)
 * [Migrating from Vim](Migrating-from-Vim)
 * [Migrating from Vim popular plugins](Migrating-from-Vim-popular-plugins)
 
