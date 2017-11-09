@@ -51,6 +51,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[Windows tips|Windows-tips]] — specific to the Microsoft OS
 - [[Fuzzy finders|Fuzzy-finder]] — FZF, FASD…
 - [[JSON-RPC UI|JSON-RPC]] — build custom UI
+- [[bc|Bc]] — increment numbers, simple math…
 - [[wc|Wc]] — count chars, words, lines
 - [[Shell Scripting|Shell-scripting]]
 
