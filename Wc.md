@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/Wc_(Unix)
+
 ## Display the amount of words in the current selection
 
 Use the following keybinding to have the amount of words in the current buffer displayed in the statusbar:  
