@@ -42,5 +42,6 @@
 * [Windows tips](Windows-tips)
 * [Fuzzy finders](Fuzzy-finder)
 * [JSON-RPC UI](JSON-RPC)
+* [bc](Bc)
 * [wc](Wc)
 * [Shell Scripting](Shell-scripting)
