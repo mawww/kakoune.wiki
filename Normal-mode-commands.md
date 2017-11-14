@@ -49,7 +49,7 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>r</th><td>replace with character</td><td/><td/><td></td></tr>
 <tr><th>R</th><td>replace selected text with paired yanked text</td><td>replace selected text with all yanked texts</td><td/><td></td></tr>
 <tr><th>s</th><td>select regex matches in selected text</td><td>split selected text on line ends</td><td>push current selections in jump list</td><td></td></tr>
-<tr><th>S</th><td>split selected text on regex matches</td><td/><td/><td></td></tr>
+<tr><th>S</th><td>split selected text on regex matches</td><td>select first and last characters of each selections</td><td/><td></td></tr>
 <tr><th>t</th><td>select to next character</td><td>select to previous character</td><td/><td>window top</td></tr>
 <tr><th>T</th><td>extend to next character</td><td>extend to previous character</td><td/><td></td></tr>
 <tr><th>u</th><td>undo</td><td>move backward in history</td><td/><td></td></tr>
@@ -138,9 +138,6 @@ map global normal Y '<a-l>y' -docstring 'yank to end of line'
 
 map global normal '#' :comment-line<ret> -docstring 'comment line'
 map global normal '<a-#>' :comment-block<ret> -docstring 'comment block'
-
-# split selection on boundaries https://github.com/mawww/kakoune/issues/550
-map global normal <a-S> s\A|\Z<ret> -docstring 'split selections on boundaries'
 
 map global goto m '<esc>m;' -docstring 'matching char'
 ```
