@@ -43,6 +43,19 @@ def -docstring 'invoke fzf to select a buffer' \
     fi
 } }
 ```
+## Rofi
+
+Select an open buffer using [Rofi](https://github.com/DaveDavenport/rofi/)
+
+```kak
+define-command rofi-buffers \
+-docstring 'Select an open buffer using Rofi' %{ %sh{
+    BUFFER=$(printf %s\\n "${kak_buflist}" | tr : '\n' | rofi -dmenu)
+    if [ -n "$BUFFER" ]; then
+    	echo "eval -client '$kak_client' 'buffer ${BUFFER}'" | kak -p ${kak_session}
+    fi
+} }  
+```
 
 ## Fast file finder: [fasd](https://github.com/clvv/fasd) integration
 
