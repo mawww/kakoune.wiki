@@ -57,6 +57,18 @@ define-command rofi-buffers \
 } }  
 ```
 
+Using Ag + Rofi to select files in your project directory.
+
+```kak
+define-command rofi-files \
+-docstring 'Select files in project using Ag and Rofi' %{ %sh{
+    FILE=$(ag -g "" | rofi -dmenu)
+    if [ -n "$FILE" ]; then
+        printf 'eval -client %%{%s} edit %%{%s}\n' "${kak_client}" "${FILE}" | kak -p "${kak_session}"
+    fi
+} }
+```
+
 ## Fast file finder: [fasd](https://github.com/clvv/fasd) integration
 
 Add <code>function k () kak \`fasd -f $1\`</code> to your .zshrc to open frecent files with <code>k filename</code>
