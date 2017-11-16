@@ -71,8 +71,8 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>|</th><td>pipe each selection through filter and replace with output</td><td>pipe each selection through command and ignore output</td><td/><td></td></tr>
 
 <tr><th colspan="5">align / indent</th></tr>
-<tr><th>&amp;</th><td>align selection cursors</td><td>copy indentation</td><td/><td></td></tr>
-<tr><th>@</th><td>convert tabs to spaces in selections</td><td>convert spaces to tabs in selections</td><td/><td></td></tr>
+<tr><th>&amp;</th><td>align cursors</td><td>copy indentation</td><td/><td></td></tr>
+<tr><th>@</th><td>convert tabs to spaces</td><td>convert spaces to tabs</td><td/><td></td></tr>
 <tr><th>&lt;</th><td>deindent</td><td>deindent, not including incomplete indent</td><td/><td></td></tr>
 <tr><th>&gt;</th><td>indent</td><td>indent, including empty lines</td><td/><td></td></tr>
 
@@ -80,7 +80,7 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
 <tr><th>'</th><td>rotate main selection</td><td>rotate main selection backwards</td><td/><td></td></tr>
 <tr><th>"</th><td>choose register</td><td>rotate selections content</td><td/><td></td></tr>
-<tr><th>;</th><td>reduce selections to their cursor</td><td>swap selections cursor and anchor</td><td/><td></td></tr>
+<tr><th>;</th><td>reduce selections to their cursor</td><td>swap cursors and anchors</td><td/><td></td></tr>
 
 <tr><th colspan="5">search</th></tr>
 <tr><th>*</th><td>set search pattern to main selection content</td><td>set search pattern to main selection content, do not detect words</td><td/><td></td></tr>
@@ -96,14 +96,14 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>)</th><td></td><td></td><td/><td></td></tr>
 
 <tr><th colspan="5">text case</th></tr>
-<tr><th>`</th><td>convert to lower case in selections</td><td>swap case in selections</td><td/><td></td></tr>
-<tr><th>~</th><td>convert to upper case in selections</td><td/><td/><td></td></tr>
+<tr><th>`</th><td>convert to lower case</td><td>swap case</td><td/><td></td></tr>
+<tr><th>~</th><td>convert to upper case</td><td/><td/><td></td></tr>
 
 <tr><th colspan="5"></th></tr>
 <tr><th>,</th><td>user mappings</td><td/><td/><td></td></tr>
 <tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
 <tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
-<tr><th>:</th><td>enter command prompt</td><td>ensure selection cursor is after anchor</td><td/><td></td></tr>
+<tr><th>:</th><td>enter command prompt</td><td>ensure cursor is after anchor</td><td/><td></td></tr>
 <tr><th>#</th><td></td><td></td><td/><td></td></tr>
 <tr><th>^</th><td></td><td></td><td/><td></td></tr>
 <tr><th>-</th><td></td><td></td><td/><td></td></tr>
@@ -123,7 +123,7 @@ The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, 
 <tr><th>PageDown</th><td>scroll one page down</td><td/><td/><td></td></tr>
 <tr><th>PageUp</th><td>scroll one page up</td><td/><td/><td></td></tr>
 
-<tr><th>Space</th><td>remove all selection except main</td><td>remove main selection</td><td/><td></td></tr>
+<tr><th>Space</th><td>remove all selections except main</td><td>remove main selection</td><td/><td></td></tr>
 <tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
 
