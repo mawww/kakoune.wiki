@@ -55,7 +55,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/html.kak">HTML</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td><a href="https://github.com/reshape/reshape">reshape</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/hbs.kak">Handlebars</a></th>
 <td></td><td></td><td></td></tr>
