@@ -10,6 +10,8 @@ _For iTerm2, you can set the option key as meta by going to iTerm > Preferences 
 
 The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `_`, `(`, `)`, `=` and `+`. [See suggestions](#suggestions)
 
+For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kakoune-explain/keys.html)
+
 <table><thead><tr><th>Key</th><th>Description</th><th>ALT&nbsp;+&nbsp;key</th><th>CTRL&nbsp;+&nbsp;key</th><th>g&nbsp;key&nbsp;(goto)</th></tr></thead><tbody>
 
 <tr><th>a</th><td>insert after selected text</td><td>select whole object</td><td/><td>last buffer</td></tr>
