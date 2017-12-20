@@ -18,11 +18,7 @@ convert kakoune_logo_32.png /kakoune32.ico
 startkak() {
     echo "Making new session";
     # Remove dead sessions
-    for SESSION in $(kak -l |grep dead| cut -d' ' -f 1) 
-    do
-        echo "Deleting dead session $SESSION"
-        rm /tmp/kakoune/$USER/$SESSION
-    done
+    kak -clear
     cygstart --hide /usr/local/bin/kak -d -s shell;
     while [ -z $(kak -l|grep shell) ] ; do
         sleep 0.1
