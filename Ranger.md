@@ -1,4 +1,4 @@
-[ranger](http://ranger.nongnu.org) is a console file manager with vi key bindings. It provides a minimalist and nice curses interface with a view on the directory hierarchy.
+[ranger](https://ranger.github.io/) is a console file manager with vi key bindings. It provides a minimalist and nice curses interface with a view on the directory hierarchy.
 
 kakoune ships with a handy [`ranger` command](https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak) that opens a ranger instance in a tmux pane on the right. Selecting a file in this explorer loads its content in the kakoune on the left pane and let the ranger instance running.
 
