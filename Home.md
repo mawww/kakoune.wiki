@@ -24,7 +24,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 
 ## Editing
 
-- [[Indentation & Tabulation|Indentation---Tabulation]] — tabs vs spaces
+- [[Indentation & Tabulation|Indentation-and-Tabulation]] — tabs vs spaces
 - [[Wrapping|Wrapping]] — stop at 80chars
 - [[Selections|Selections]] — derived text manipulation primitives
 - [[Regex|Regex]] — expressions used in prompt, for searching, splitting, filtering…
