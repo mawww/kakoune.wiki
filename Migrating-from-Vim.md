@@ -117,7 +117,7 @@ The terminology of some ui elements is a bit different, but they work the same:
 By default in kakoune, multiple clients can share the same environment (opened buffers…) if they are connected to the same session.
 For example if in a terminal you start a first instance of kakoune: `kak -s mysession foo.txt`, you can then open a second terminal and connect a second kakoune client: `kak -c mysession`.
 
-So with a bit of coordination, you could tell that the first terminal is your main editor, and the second one displays related info such as the output of `grep` or `lint` commands and therefore conceptually acts as an equivalent of vim's Quickfix window. See [Use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/How-To#use-kakoune-as-an-ide) for a quick recipe.
+So with a bit of coordination, you could tell that the first terminal is your main editor, and the second one displays related info such as the output of `grep` or `lint` commands and therefore conceptually acts as an equivalent of vim's Quickfix window. See [Use kakoune as an IDE](https://github.com/mawww/kakoune/wiki/IDE) for a quick recipe.
 
 ## Vim plugins - VimL, VimScript
 
