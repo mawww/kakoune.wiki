@@ -13,6 +13,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 - [Why Kakoune?](http://kakoune.org/why-kakoune/why-kakoune.html)
 - [[Migrating from Vim|Migrating-from-Vim]]
 - [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
+- [Migrating from Vis](https://github.com/martanne/vis/wiki/Differences-from-Kakoune)
 
 ## Keys
 
