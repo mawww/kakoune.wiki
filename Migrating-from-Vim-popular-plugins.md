@@ -161,3 +161,8 @@ vim-gitgutter displays signs like `+` (green) or `-` (red) near line numbers ind
 #### kakoune usage
 
 use the [builtin git command](https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak) `git show-diff`
+
+
+## Bonus time
+
+Kakoune also have many [plugins](http://kakoune.org/plugins.html) on its own!
