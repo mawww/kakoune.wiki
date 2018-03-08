@@ -2,7 +2,7 @@
 
 In this [PR](https://github.com/mawww/kakoune/pull/1065), a C++ solution is proposed to embed a buffer list bar in the default `ncurses` UI.
 
-This wiki pages offers an alternative working with stock Kakoune and rely on peripheral tools to achieve the same.
+This wiki page offers an alternative working with stock Kakoune and rely on peripheral tools to achieve the same.
 
 The main trick is to use an external _status bar_. They are usually used to display information about the OS (memory, network usage…). But most of them accept arbitrary text on `stdin`. So, we can write a small `.kak` script that pipe information to it using a FIFO.
 
@@ -14,7 +14,7 @@ In this example we use [lemonbar](https://github.com/LemonBoy/bar) a small (~100
 - `bar-refresh` that takes an argument and send the text to lemonbar
 - `bar-destroy` that remove the FIFO (it should destroy lemonbar but it's not done here, feel free to fix that part)
 
-Then you can build your own commands like `bar-refresh-buflist`, but it can be anything, like stuffs related to the current mode (Normal, Insert)…
+Then you can build your own commands like `bar-refresh-buflist`. This one focus on the buffer lit but it can be anything, like stuffs related to the current mode (Normal, Insert), git branches, debugger…
 
 ```
 declare-option str barcmd 'lemonbar'
