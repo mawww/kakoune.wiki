@@ -1,7 +1,7 @@
 ### How to select all occurrences of the main selection?
 
 ```
-map global user a '*%s<c-/><ret>' -docstring 'select all'
+map global user a '*%s<ret>' -docstring 'select all'
 ```
 
 ### How to make `x` select lines downward and `X` select lines upward?
