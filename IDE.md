@@ -30,3 +30,7 @@ It can at times be useful to override / extend your configuration based on the l
 try %{ source .kakrc.local }
 ```
 and then adding a .kakrc.local file to the place you launch kakoune from for a given project.
+
+## Buffer list
+
+The [[Bar|Bar]] page explains how to add extra status bars.
