@@ -34,7 +34,9 @@ set buffer foo '2:3.1,3.10|blue'     # update the option to trigger changes
 
 ## Volatile highlighting
 
-### [volatile-highlighting](https://github.com/alexherbo2/volatile-highlighting.kak)
+### Extensions
+
+#### [volatile-highlighting](https://github.com/alexherbo2/volatile-highlighting.kak)
 
 Highlight on `yank`, `delete`, `change` and `paste` commands.
 The highlight disappears at the next command.
