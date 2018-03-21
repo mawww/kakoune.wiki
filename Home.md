@@ -56,6 +56,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[bc|Bc]] — increment numbers, simple math…
 - [[wc|Wc]] — count chars, words, lines
 - [[Shell Scripting|Shell-scripting]]
+- [[Manipulating dates with Chronic]] — Changing time format, Incrementing / Decrementing dates
 
 ## Supported tools in `rc` dir
 
