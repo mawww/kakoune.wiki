@@ -4,7 +4,7 @@
 
 # Examples
 
-## Changing date format
+## Changing time format
 
 ### Selection
 
