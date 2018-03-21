@@ -8,7 +8,9 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `(`, `)`, `=` and `+`. [See suggestions](#suggestions)
+The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `(`, `)`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
+
+Beware of keys *homonyms* like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
 
 For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kakoune-explain/keys.html)
 
@@ -129,6 +131,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>Space</th><td>remove all selections except main</td><td>remove main selection</td><td/><td></td></tr>
 <tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
+<tr><th>Return</th><td></td><td/><td/><td></td></tr>
 
 </tbody></table>
 
