@@ -34,3 +34,9 @@ Therefore you can add the following mappings:
 
 ### Paste after
 `map global user p '<a-!>xsel --output --clipboard<ret>'`
+
+## Linewise vs characterwise
+
+If the content of the register you're about to paste ends with a new line char `\n`, the `p` command effect will be transformed from a `InputMode::Append` to `InsertMode::InsertAtNextLineBegin` meanwhile a `P` command effect will be transformed from a `InputMode::Insert` to `InsertMode::InsertAtLineBegin`.
+
+There's no easy way to avoid this behavior. So use the `_` trim command before yanking a line you need to be pasted on the same line than your target.
