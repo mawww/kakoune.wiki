@@ -80,9 +80,14 @@ In this particular case it's longer to type but it's more generic and powerful s
 
 Here we use a combination of the shell test command `[` and the `#` operator in the var expansion.
 
+### How to sort lines?
+
+Pipe your selection into [sort](https://en.wikipedia.org/wiki/Sort_(Unix)): `|sort<ret>`
+You can also deduplicate with the `uniq` command or reverse the letters of a word with `rev` using similar strategies.
+
 ### Plugins dealing with selections : 
 
 - [vertical-selection](https://github.com/occivink/kakoune-vertical-selection) copy the current selection up and downwards to all lines matching the current selection.
-- [interactive-itersel](https://github.com/occivink/kakoune-interactive-itersel) interactively iterate over the current selections one by one.
+- [phantom-selection](https://github.com/occivink/kakoune-phantom-selection) interactively iterate over the current selections one by one.
 - [select-view](https://github.com/Delapouite/kakoune-select-view) select the visible part of a buffer.
 - [auto-percent](https://github.com/Delapouite/kakoune-auto-percent) enhance some primitives with bigger selections
