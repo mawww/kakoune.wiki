@@ -8,7 +8,7 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The following keys are free for you to customize: `D`, `Y`, `#`, `^`, `-`, `(`, `)`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
+The following keys are free for you to customize: `0`, `D`, `Y`, `#`, `^`, `-`, `(`, `)`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
 
 Beware of keys *homonyms* like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
 
@@ -146,4 +146,15 @@ map global normal '#' :comment-line<ret> -docstring 'comment line'
 map global normal '<a-#>' :comment-block<ret> -docstring 'comment block'
 
 map global goto m '<esc>m;' -docstring 'matching char'
+
+# if you press 0 alone, it will echo "foo".
+# if you press 0 after a number to express a count, like 10, it will work as usual.
+map global normal 0 ':zero "echo foo"<ret>'
+define-command zero -params 1 %{ %sh{
+  if [ $kak_count = 0 ]; then
+    echo "$1"
+  else
+    echo "exec ${kak_count}0"
+  fi
+}}
 ```
