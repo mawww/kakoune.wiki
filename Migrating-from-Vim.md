@@ -39,7 +39,7 @@ feature per se, but just a nice way Kakoune features work together.
 
 Substitute in selection (assume that selection has been made already) with sub-patterns:
  * vim: `:'<,'>s/(word1):(word2):(word3):(word4)/\4\2\3\1/`
- * kak: `s(word1):(word2):(word3):(word4)<ret> c<c-r>4<c-r>2<c-r>3<c-r>1<esc>`
+ * kak: `s(word1):(word2):(word3):(word4)<ret>c<c-r>4<c-r>2<c-r>3<c-r>1<esc>`
  * kak: `| sed -e 's/\(word1\)\(word2\)\(word3\)\(word4\)/\4\2\3\1/'`
 
 Note that again the first Kakoune version is again some keys shorter. The second 
