@@ -9,9 +9,9 @@ addhl window wrap
 The following hook will add newline characters `\n' in the buffer.
 
 ```kak
-hook buffer InsertChar [^\n] %{
+hook buffer InsertChar [^\n] %{ try %{
    exec -draft "Gh<a-k>.{80,}<ret><a-;>bi<ret><esc>"
-}
+} }
 ```
 
 ## See also
