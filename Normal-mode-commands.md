@@ -8,7 +8,7 @@ Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
 - [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
-The following keys are free for you to customize: `0`, `D`, `Y`, `#`, `^`, `-`, `(`, `)`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
+The following keys are free for you to customize: `0`, `D`, `Y`, `'`, `#`, `^`, `-`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
 
 Beware of keys *homonyms* like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
 
@@ -82,8 +82,8 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 
 <tr><th colspan="5">selections</th></tr>
 <tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
-<tr><th>'</th><td>rotate main selection</td><td>rotate main selection backwards</td><td/><td></td></tr>
-<tr><th>"</th><td>choose register</td><td>rotate selections content</td><td/><td></td></tr>
+<tr><th>(</th><td>rotate main selection backward</td><td>rotate selections content backward</td><td/><td></td></tr>
+<tr><th>)</th><td>rotate main selection forward</td><td>rotate selections content forward</td><td/><td></td></tr>
 <tr><th>;</th><td>reduce selections to their cursor</td><td>swap cursors and anchors</td><td/><td></td></tr>
 <tr><th>_</th><td>trim selections</td><td></td><td/><td></td></tr>
 
@@ -97,8 +97,6 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>]</th><td>select to object end</td><td>select to inner object end</td><td/><td></td></tr>
 <tr><th>{</th><td>extend to object start</td><td>extend to inner object start</td><td/><td></td></tr>
 <tr><th>}</th><td>extend to object end</td><td>extend to inner object end</td><td/><td></td></tr>
-<tr><th>(</th><td></td><td></td><td/><td></td></tr>
-<tr><th>)</th><td></td><td></td><td/><td></td></tr>
 
 <tr><th colspan="5">text case</th></tr>
 <tr><th>`</th><td>convert to lower case</td><td>swap case</td><td/><td></td></tr>
@@ -109,10 +107,11 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
 <tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
 <tr><th>:</th><td>enter command prompt</td><td>ensure cursor is after anchor</td><td/><td></td></tr>
+<tr><th>"</th><td>choose register</td><td></td><td/><td></td></tr>
+<tr><th>'</th><td></td><td></td><td/><td></td></tr>
 <tr><th>#</th><td></td><td></td><td/><td></td></tr>
 <tr><th>^</th><td></td><td></td><td/><td></td></tr>
 <tr><th>-</th><td></td><td></td><td/><td></td></tr>
-
 <tr><th>=</th><td></td><td></td><td/><td></td></tr>
 <tr><th>+</th><td></td><td></td><td/><td></td></tr>
 
