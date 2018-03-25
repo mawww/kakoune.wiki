@@ -17,7 +17,7 @@
 
 ## Editing
 
-* [Indentation & Tabulation](Indentation---Tabulation)
+* [Indentation & Tabulation](Indentation-and-Tabulation)
 * [Wrapping](Wrapping)
 * [Selections](Selections)
 * [Regex](Regex)
