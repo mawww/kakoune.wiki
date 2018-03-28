@@ -130,7 +130,7 @@ So with a bit of coordination, you could tell that the first terminal is your ma
 ## Vim plugins - VimL, VimScript
 
 Most of Vim's power comes from its huge ecosystem of plugins. Many of them are not needed in kakoune because they are already provided as native commands.
-Checkout [this guide](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins) to learn mode about them.
+Check out [this guide](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins) to learn more about them.
 
 You can of course write your own script if you need to extend the core functionalities. Kakoune has voluntarily no built-in language but offers a simple (but powerful) string expansion system, `%sh{}` blocks, that let you express your thoughts from simple shell one-liners to complete programs in `awk`, `python`, `ruby`, `js`…
 
