@@ -165,4 +165,4 @@ use the [builtin git command](https://github.com/mawww/kakoune/blob/master/rc/ex
 
 ## Bonus time
 
-Kakoune also have many [plugins](http://kakoune.org/plugins.html) on its own!
+Kakoune also has many [plugins](http://kakoune.org/plugins.html) on its own!
