@@ -1,7 +1,7 @@
 Vi(m) to Kakoune:
 =================
 
-Kakoune is inspired heavily by Vim, it strives to be as efficient as
+Kakoune is inspired heavily by Vim. It strives to be as efficient as
 Vim, more consistent and simpler. A big difference is that a lot of
 special features in Vim just become regular interaction of basic
 features in Kakoune.
