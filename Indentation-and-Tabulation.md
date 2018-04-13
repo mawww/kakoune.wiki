@@ -15,7 +15,7 @@ to automatically indent with spaces. The number of spaces specified in the `inde
 It can be paired to an analogous commands that deindents when `shift`+`tab` is pressed:
 
 ```kak
-map global insert <backtab> '<a-;><lt>'
+map global insert <s-tab> '<a-;><lt>'
 ```
 
 
