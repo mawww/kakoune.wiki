@@ -73,7 +73,7 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/javascript.kak">JavaScript</a></th>
 <td></td>
 <td><a href="https://github.com/prettier/prettier">prettier</a></td>
-<td><a href="http://http://eslint.org">eslint</a></td></tr>
+<td><a href="https://eslint.org/">eslint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/json.kak">JSON</a></th>
 <td></td><td><a href="https://stedolan.github.io/jq/">jq</a></td><td></td></tr>
