@@ -82,7 +82,7 @@ new operator are available to do the swapping `g<` and `g>`
 
 - select inside the parens with `<a-i>(`
 - split `, ` chars with `S`
-- rotate the selections content with `<a-">`
+- rotate the selections content with `<a-)>`
 
 
 ## vim-highlightedyank
