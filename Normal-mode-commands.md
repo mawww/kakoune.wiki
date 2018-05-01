@@ -1,5 +1,5 @@
 A list of key and commands for normal mode. Meant to supplement the
- [keymap](https://raw.githubusercontent.com/mawww/kakoune/master/doc/keymap) and [keys doc](https://github.com/mawww/kakoune/blob/master/doc/manpages/keys.asciidoc) - especially for people using alternate keyboard layouts.
+ [keymap](https://raw.githubusercontent.com/mawww/kakoune/master/doc/keymap) and [keys doc](https://github.com/mawww/kakoune/raw/master/doc/pages/keys.asciidoc) - especially for people using alternate keyboard layouts.
 
 _By default, the Alt-key doesn’t work in Mac OSX-Terminal. Today I found a simple solution for this problem:
 Terminal > Preferences > Settings > Keyboard
