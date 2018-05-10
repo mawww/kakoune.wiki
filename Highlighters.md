@@ -10,7 +10,7 @@
 
 ## Highlighters
 
-Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/manpages/highlighters.asciidoc) file.
+Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/pages/highlighters.asciidoc) file.
 
 ### Examples
 
