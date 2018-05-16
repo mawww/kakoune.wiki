@@ -32,10 +32,32 @@ hook global InsertChar \t %{
 When `\t` is inserted, it will go back one char (`h`), and expand tabs (`@`). 
 This in an exposable context (`-draft`) for each selection (`-itersel`).
 
-``` kak
+```kak
 hook global InsertKey <backspace> %{ try %{
   exec -draft hGh<a-k>\A\h+\Z<ret>gihyp<lt>
 }}
+```
+
+## Use Tab for both indenting and completion
+
+When the completion menu is visible in insert mode, `<tab>` and `<s-tab>` will cycle through the available options. When the completion menu is not shown, or when the character before the cursor is whitespace, `<tab>` and `<s-tab>` are just handled normally, so the previous tab-expansion example still works.
+
+```kak
+hook global InsertCompletionShow .* %{
+    try %{
+        # this command temporarily removes cursors preceded by whitespace;
+        # if there are no cursors left, it raises an error, does not
+        # continue to execute the mapping commands, and the error is eaten
+        # by the `try` command so no warning appears.
+        execute-keys -draft 'h<a-K>\h<ret>'
+        map window insert <tab> <c-n>
+        map window insert <s-tab> <c-p>
+    }
+}
+hook global InsertCompletionHide .* %{
+    unmap window insert <tab> <c-n>
+    unmap window insert <s-tab> <c-p>
+}
 ```
 
 ## See also
