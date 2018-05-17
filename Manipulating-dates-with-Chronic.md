@@ -44,4 +44,31 @@ Wednesday, 21 March 2018
 2018-03-22
 ```
 
+## Grepping
+
+### Examples
+
+``` kak
+grep-period 'To do' '%F' today week
+```
+
+### Configuration
+
+``` kak
+define-command grep-period -params 4.. -docstring 'grep-period <pattern> <format> <time-start> <time-end> [argument…]: Grep period' %{ %sh{
+  pattern=$1
+  format=$2
+  start=$3
+  end=$4
+  shift 4
+  factory=day
+  format="($pattern.+$format)|($format.+$pattern)"
+  regex=$(
+    chronic-period "$format" "$start" "$end" "$factory" |
+    paste --serial --delimiters '|'
+  )
+  printf "grep '%s' %s" "$regex" "$@"
+}}
+```
+
 [Chronic]: https://github.com/alexherbo2/chronic
