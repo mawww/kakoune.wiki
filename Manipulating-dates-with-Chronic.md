@@ -48,6 +48,8 @@ Wednesday, 21 March 2018
 
 ### Examples
 
+Grep things to do over the next 7 days:
+
 ``` kak
 grep-period 'To do' '%F' today week
 ```
