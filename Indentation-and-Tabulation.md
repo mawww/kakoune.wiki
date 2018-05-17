@@ -30,7 +30,7 @@ hook global InsertChar \t %{
 ```
 
 When `\t` is inserted, it will go back one char (`h`), and expand tabs (`@`). 
-This in an exposable context (`-draft`) for each selection (`-itersel`).
+This in an exposable context (`-draft`).
 
 ```kak
 hook global InsertKey <backspace> %{ try %{
