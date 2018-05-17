@@ -25,7 +25,7 @@ This effectively makes tab jump to the next tabstop, and replace the newly inser
 
 ``` kak
 hook global InsertChar \t %{
-  exec -draft -itersel h@
+  exec -draft h@
 }
 ```
 
