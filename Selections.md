@@ -85,6 +85,18 @@ Here we use a combination of the shell test command `[` and the `#` operator in 
 Pipe your selection into [sort](https://en.wikipedia.org/wiki/Sort_(Unix)): `|sort<ret>`
 You can also deduplicate with the `uniq` command or reverse the letters of a word with `rev` using similar strategies.
 
+### How to select the smallest single selection containing every selection
+
+```
+def selection-hull %{
+  eval -save-regs 'abc' %{
+    exec '"aZ' '<space>"bZ' '"az<a-space>"cZ'
+    eval -itersel %{ exec '"b<a-Z>u' }
+    exec '"bz'
+  }
+}
+```
+
 ### Plugins dealing with selections : 
 
 - [vertical-selection](https://github.com/occivink/kakoune-vertical-selection) copy the current selection up and downwards to all lines matching the current selection.
