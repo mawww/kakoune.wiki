@@ -128,7 +128,7 @@ hook global WinSetOption filetype=rust %{
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/sass.kak">SASS</a>
 & <a href="https://github.com/mawww/kakoune/blob/master/rc/extra/scss.kak">SCSS</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/scala.kak">Scala</a></th>
 <td></td><td></td><td></td></tr>
