@@ -25,7 +25,7 @@ server_name=$(basename `PWD`)
 socket_file=$(kak -l | grep $server_name)
 
 if [[ $socket_file == "" ]]; then        
-    # Create new kakoune deamon for current dir
+    # Create new kakoune daemon for current dir
     kak -d -s $server_name
 fi
 
