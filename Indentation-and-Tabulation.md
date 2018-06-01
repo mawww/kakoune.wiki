@@ -24,19 +24,28 @@ map global insert <s-tab> '<a-;><lt>'
 This effectively makes tab jump to the next tabstop, and replace the newly inserted tab with the right amount of spaces.
 
 ``` kak
-hook global InsertChar \t %{
-  exec -draft h@
-}
+hook global InsertChar \t %{ try %{
+    execute-keys -draft h %opt{indentwidth}@
+} }
 ```
 
-When `\t` is inserted, it will go back one char (`h`), and expand tabs (`@`). 
+When `\t` is inserted, it will go back one char (`h`), and expand tabs (`@`), converting the tab into the number of spaces configured with `indentwidth` (instead of the default, which is to use `tabstop`). 
 This in an exposable context (`-draft`).
 
+You probably also want to be able to delete a `indentwidth`'s worth of spaces when you press `<backspace>`:
+
 ```kak
-hook global InsertKey <backspace> %{ try %{
-  exec -draft hGh<a-k>\A\h+\Z<ret>gihyp<lt>
-}}
+define-command -hidden my-backspace %{
+    try %{
+        execute-keys -draft hGh <a-k>\A\h+\z<ret> <lt>
+    } catch %{
+        execute-keys <backspace>
+    }
+}
+map global insert <backspace> '<a-;>:my-backspace<ret>'
 ```
+
+This will intercept `<backspace>`, and see if the part of the line before the cursor is all whitespace (`hGh <a-k>\A\h+\z<ret>`). If it is, reduce the indentation (`<lt>`), otherwise execute the normal backspace behavior.
 
 ## Use Tab for both indenting and completion
 
