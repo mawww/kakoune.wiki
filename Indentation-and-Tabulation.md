@@ -35,17 +35,19 @@ This in an exposable context (`-draft`).
 You probably also want to be able to delete a `indentwidth`'s worth of spaces when you press `<backspace>`:
 
 ```kak
-define-command -hidden my-backspace %{
+# NOTE: this is broken 
+map global insert <backspace> ⌫
+hook global InsertChar ⌫ %{ try %{
+    execute-keys <backspace>
     try %{
         execute-keys -draft hGh <a-k>\A\h+\z<ret> <lt>
     } catch %{
         execute-keys <backspace>
     }
-}
-map global insert <backspace> '<a-;>:my-backspace<ret>'
+} }
 ```
 
-This will intercept `<backspace>`, and see if the part of the line before the cursor is all whitespace (`hGh <a-k>\A\h+\z<ret>`). If it is, reduce the indentation (`<lt>`), otherwise execute the normal backspace behavior.
+This is a messy workaround, which should soon become unnecessary. This will intercept `<backspace>`, and replace it with the unicode character "⌫" (this can be substituted with a different character if you plan to type "⌫" into your buffers). Then the hook will execute, deleting the unicode character. The hook the checks if the part of the line before the cursor is all whitespace (`hGh <a-k>\A\h+\z<ret>`). If it is, reduce the indentation (`<lt>`), otherwise execute the normal backspace behavior.
 
 ## Use Tab for both indenting and completion
 
