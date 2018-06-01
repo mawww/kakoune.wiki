@@ -35,7 +35,6 @@ This in an exposable context (`-draft`).
 You probably also want to be able to delete a `indentwidth`'s worth of spaces when you press `<backspace>`:
 
 ```kak
-# NOTE: this is broken 
 map global insert <backspace> ⌫
 hook global InsertChar ⌫ %{ try %{
     execute-keys <backspace>
