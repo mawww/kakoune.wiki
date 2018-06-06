@@ -61,5 +61,5 @@ def suspend -params 2 %{ %sh{
   echo "$2"
 }}
 
-map global user r ':suspend "ranger --choosefiles=/tmp/ranger-files &&fg" ranger<ret>'
+map global user r ':suspend "ranger --choosefiles=/tmp/ranger-files &&fg;history -d $(history 1)" ranger<ret>'
 ```
