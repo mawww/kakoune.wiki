@@ -23,7 +23,6 @@ So here's a list of kak files written by community members to help you as a star
 - [WhatNodyn KakounePlugins](https://github.com/WhatNodyn/KakounePlugins)
 - [occivink kakrc](https://github.com/occivink/config/tree/master/.config/kak)
 - [armoury](https://github.com/leemachin/armoury) An asynchronous plugin manager for kakoune, still in its infancy
-- [kakoune-mark](https://github.com/fsub/kakoune-mark) A kakoune plugin to highlight multiple words in different colors 
 
 ## Sandbox / Wish list
 
