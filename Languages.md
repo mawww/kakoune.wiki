@@ -109,7 +109,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/core/python.kak">Python</a></th>
-<td></td><td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a></td><td></td></tr>
+<td></td><td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a><br><a href="https://github.com/ambv/black">black</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/pony.kak">Pony</a></th>
 <td></td><td></td><td></td></tr>
