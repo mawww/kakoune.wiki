@@ -57,6 +57,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[wc|Wc]] — count chars, words, lines
 - [[Shell Scripting|Shell-scripting]]
 - [[Manipulating dates with Chronic]] — Changing time format, Incrementing / Decrementing dates
+- [[Readline]] - Making `bash` and other apps that use Readline feel more Kakoune-y
 
 ## Supported tools in `rc` dir
 
