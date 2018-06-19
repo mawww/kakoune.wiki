@@ -1,5 +1,7 @@
 GNU Readline is a library that prints a prompt and waits for you to type something and press Enter. It's most famously used by `bash` for command-line editing, but is also used by many other programs like [the PostgreSQL command-line client](https://www.postgresql.org/docs/current/static/install-requirements.html) and [the Python interactive interpreter](https://docs.python.org/3/library/readline.html). Readline (as you might expect, being a GNU project) defaults to and extensively supports [Emacs](https://www.gnu.org/software/emacs/) style keybindings, but also supports very extensive configuration for custom keybindings.
 
+**Note:** If you want to use Real Kakoune to edit a command-line, you can bind a key to `edit-and-execute-command` (`<c-x><c-e>` in Emacs mode, not bound by default in Vi mode) which opens the current command in `$EDITOR`. For `bash` specifically, there's also the `fc` command.
+
 Because Kakoune's editing model is very different from the ones Readline was designed to support, it's not possible to implement it exactly. However, if you stick the following into `~/.inputrc`, you'll get something that feels at least a little familiar:
 
 ```
