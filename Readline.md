@@ -33,6 +33,8 @@ set keymap vi
 "\C-a\C-xT": vi-char-search
 "\C-a\C-x0": beginning-of-line
 "\C-a\C-x$": end-of-line
+"\C-a\C-xd": kill-region
+"\C-a\C-xy": copy-region-as-kill
 
 # Kakoune keybindings defined as concatenations of the above functions
 "h": "\C-a\C-xm\C-a\C-xh"
@@ -76,7 +78,10 @@ set keymap vi
 "gg": beginning-of-history
 "gk": beginning-of-history
 "gj": end-of-history
-"ge": end-of-history
+"ge": end-of-history 
+"c": "\C-a\C-xdi"
+"y": "\C-a\C-xy"
+"P": "\C-a\C-xhp"
 ```
 
 # Known problems
@@ -84,3 +89,12 @@ set keymap vi
 - We emulate Kakoune's selection system on top of Readline's Emacs-style regions. However, Emacs' convention is that the character under the cursor is *not* part of the region, while Kakoune says that the character under the cursor *is* part of the selection. There's probably no good way around that.
 - Readline's standard vi keybindings map `f`, `t`, `F` and `T` all to the same command, `vi-char-search`, which presumably decides what to do based on what key it was bound to. Surprisingly, Kakoune-style `F` and `T` bindings work, but `<a-f>` and `<a-t>` bindings do not.
 - Readline does not highlight the "region", what Kakoune would call the "selection", making this even harder to use than the bugginess would suggest.
+
+# See what mode you are in
+
+```
+set show-mode-in-prompt on
+set vi-ins-mode-string \1\e[6 q\2
+set vi-cmd-mode-string \1\e[2 q\2
+```
+From https://stackoverflow.com/a/42107711/165544
