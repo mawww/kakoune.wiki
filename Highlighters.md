@@ -73,7 +73,7 @@ Declare this instead if you use tabs for indentation, where [tabstop] is the val
 
 
 ### FIXME/TODO/XXX keywords in comments
-Source the following script in your `kakrc`: https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
+Source the following script in your `kakrc`: (https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf)[gdt.kak]. It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
 
 
 ## Faces
