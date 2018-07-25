@@ -1,7 +1,7 @@
 ## Using the builtin highlighter
 
 ```kak
-addhl window wrap
+addhl global/ wrap
 ```
 
 ## Automatically break lines at 80 chars
