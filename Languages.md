@@ -36,7 +36,7 @@ hook global WinSetOption filetype=rust %{
 <td><a href="https://github.com/clutchski/coffeelint">coffeelint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/css.kak">CSS</a></th>
-<td></td><td></td><td><a href="https://stylelint.io">stylelint</a></td></tr>
+<td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td><td><a href="https://stylelint.io">stylelint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/d.kak">D</a></th>
 <td></td><td><a href="https://github.com/dlang-community/dfmt">dfmt</a></td><td></td></tr>
@@ -100,7 +100,7 @@ hook global WinSetOption filetype=rust %{
 <td>✔</td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ocaml.kak">Ocaml</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td><a href="https://github.com/OCamlPro/ocp-indent">ocp-indent</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/perl.kak">Perl</a></th>
 <td></td><td><a href="http://perltidy.sourceforge.net/">perltidy</a></td><td></td></tr>
