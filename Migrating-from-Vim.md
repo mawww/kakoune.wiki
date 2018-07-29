@@ -117,7 +117,7 @@ There's currently no implementation of this feature. Follow this issue to discov
 
 The terminology of some ui elements is a bit different, but they work the same:
 
-- `listchars`, `lsc`: `add-highligher show_whitespaces`
+- `listchars`, `lsc`: `add-highlighter show_whitespaces`
 - `signs`, SignColumn (limited to 2 chars in vim): `add-highlighter flag_lines`. See [Line flags](https://github.com/mawww/kakoune/wiki/Line-flags)
 
 ## Quickfix and Location windows
