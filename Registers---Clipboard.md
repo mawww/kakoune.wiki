@@ -12,13 +12,13 @@ You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/ind
 You may want to use the following hook to automate the dialog with the system clipboard, on each `y`, `d` or `c` operations:
 ```
 hook global NormalKey y|d|c %{ nop %sh{
-  printf %s "$kak_reg_dquote" | xsel --input --clipboard
+  printf %s "$kak_main_reg_dquote" | xsel --input --clipboard
 }}
 ```
 or the macOS equivalent using `pbcopy`:
 ```
 hook global NormalKey y|d|c %{ nop %sh{
-  printf %s "$kak_reg_dquote" | pbcopy
+  printf %s "$kak_main_reg_dquote" | pbcopy
 }}
 ```
 
