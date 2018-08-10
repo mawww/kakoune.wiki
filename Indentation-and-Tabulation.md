@@ -2,10 +2,10 @@
 
 ## Paste some text from the clipboard without triggering indentation
 
-Use `\` before entering insert mode to prevent hooks from being executed in this insert session (`\i` for example, then use your terminal pasting capability like `shift-insert` or mouse middle click).
+Use <kbd>\</kbd> before entering insert mode to prevent hooks from being executed in this insert session (<kbd>\</kbd> <kbd>i</kbd> for example, then use your terminal pasting capability like <kbd>Shift</kbd> <kbd>Insert</kbd> or mouse middle click).
 
 
-## Indent when the `<tab>` is pressed
+## Indent when the <kbd>Tab</kbd> is pressed
 
 Put this line in your kakrc:
 
@@ -14,14 +14,14 @@ map global insert <tab> '<a-;><gt>'
 ```
 
 to automatically indent with spaces. The number of spaces specified in the `indentwidth` option will be used.
-It can be paired to an analogous commands that deindents when `shift`+`tab` is pressed:
+It can be paired to an analogous commands that deindents when <kbd>Shift</kbd> <kbd>Tab</kbd> is pressed:
 
 ```kak
 map global insert <s-tab> '<a-;><lt>'
 ```
 
 
-## Expand tabs to spaces when `<tab>` is pressed
+## Expand tabs to spaces when <kbd>Tab</kbd> is pressed
 
 ``` kak
 hook global InsertChar \t %{ try %{
@@ -35,9 +35,9 @@ hook global InsertDelete ' ' %{ try %{
 }}
 ```
 
-## Use Tab for both indenting and completion
+## Use <kbd>Tab</kbd> for both indenting and completion
 
-When the completion menu is visible in insert mode, `<tab>` and `<s-tab>` will cycle through the available options. When the completion menu is not shown, or when the character before the cursor is whitespace, `<tab>` and `<s-tab>` are just handled normally, so the previous tab-expansion example still works.
+When the completion menu is visible in insert mode, <kbd>Tab</kbd> and <kbd>Shift</kbd> <kbd>Tab</kbd> will cycle through the available options. When the completion menu is not shown, or when the character before the cursor is whitespace, <kbd>Tab</kbd> and <kbd>Shift</kbd> <kbd>Tab</kbd> are just handled normally, so the previous tab-expansion example still works.
 
 ```kak
 hook global InsertCompletionShow .* %{
