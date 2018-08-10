@@ -5,7 +5,7 @@
 Use <kbd>\\</kbd> before entering insert mode to prevent hooks from being executed in this insert session (<kbd>\\</kbd> <kbd>i</kbd> for example, then use your terminal pasting capability like <kbd>Shift</kbd> <kbd>Insert</kbd> or mouse middle click).
 
 
-## Indent when the <kbd>Tab</kbd> is pressed
+## Indentation and <kbd>Tab</kbd> handling — Through a mapping
 
 Put this line in your kakrc:
 
@@ -21,7 +21,7 @@ map global insert <s-tab> '<a-;><lt>'
 ```
 
 
-## Expand tabs to spaces when <kbd>Tab</kbd> is pressed
+## Indentation and <kbd>Tab</kbd> handling — Through hooks
 
 ``` kak
 hook global InsertChar \t %{ try %{
