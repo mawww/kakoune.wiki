@@ -1,3 +1,5 @@
+[![Tabs versus Spaces (Silicon Valley)](https://img.youtube.com/vi/V7PLxL8jIl8/0.jpg)](https://youtu.be/V7PLxL8jIl8)
+
 ## Paste some text from the clipboard without triggering indentation
 
 Use `\` before entering insert mode to prevent hooks from being executed in this insert session (`\i` for example, then use your terminal pasting capability like `shift-insert` or mouse middle click).
