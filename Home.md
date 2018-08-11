@@ -11,6 +11,7 @@ If you need more help, don't hesitate to ask on [freenode IRC `#kakoune`](https:
 ## Onboarding
 
 - [Why Kakoune?](http://kakoune.org/why-kakoune/why-kakoune.html)
+- [Walkthrough / tutorial](https://github.com/mawww/kakoune/blob/master/contrib/TRAMPOLINE)
 - [[Migrating from Vim|Migrating-from-Vim]]
 - [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
 - [Migrating from Vis](https://github.com/martanne/vis/wiki/Differences-from-Kakoune)
