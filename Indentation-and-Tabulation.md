@@ -19,7 +19,7 @@ map global insert <s-tab> '<a-;><lt>'
 
 ``` kak
 hook global InsertChar \t %{ try %{
-  execute-keys -draft 'h<a-h><a-k>\A\h+\z<ret><a-;>;@'
+  execute-keys -draft "h<a-h><a-k>\A\h+\z<ret><a-;>;%opt{indentwidth}@"
 }}
 ```
 
