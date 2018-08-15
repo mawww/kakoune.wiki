@@ -25,7 +25,7 @@ copy a line:
  * kak: `xy`
 
 global replace:
- * vim: `:%s/word/replacement<ret>`
+ * vim: `:%s/word/replacement/g<ret>`
  * kak: `%sword<ret>creplacement<esc>`
 
 Explanation: `%` selects the entire buffer, `s` opens a prompt for a
@@ -34,7 +34,7 @@ per matches (hence, all occurences of word are selected). `c` deletes
 the selection contents and enter insert mode, replacement is typed and
 <esc> goes back to normal mode.
 
-Note that the Kakoune version is one key less, and is not a special
+Note that the Kakoune version is three key less, and is not a special
 feature per se, but just a nice way Kakoune features work together.
 
 Substitute in selection (assume that selection has been made already) with sub-patterns:
