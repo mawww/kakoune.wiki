@@ -97,6 +97,24 @@ def selection-hull %{
 }
 ```
 
+# How to prepend lines with their number?
+
+To go from
+```
+foo
+bar
+qux
+```
+
+to 
+```
+1foo
+2bar
+3qux
+```
+
+Make one selection per line (with `<a-s>` for instance), enter insert mode with `I` to move cursors at the beginning of each line and insert the content of the *index register* with `<c-r>#`.
+
 ### Plugins dealing with selections : 
 
 - [vertical-selection](https://github.com/occivink/kakoune-vertical-selection) copy the current selection up and downwards to all lines matching the current selection.
