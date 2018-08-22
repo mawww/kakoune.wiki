@@ -32,11 +32,12 @@ def -docstring 'invoke fzf to open a file' \
 } }
 # the original version no longer works since kak_buflist is no longer ":" separated.
 # this one works if you don't have single quote in file names.
+
 def -override -docstring 'invoke fzf to select a buffer' \
-  fzf-buffer %{nop %sh{
+  fzf-buffer %{eval %sh{
       BUFFER=$(printf %s\\n ${kak_buflist} | sed "s/'//g" |fzf-tmux -d 15)
       if [ -n "$BUFFER" ]; then
-        echo "eval -client '$kak_client' 'buffer ${BUFFER}'" | kak -p ${kak_session}
+        echo buffer ${BUFFER}
       fi
 } }
 
