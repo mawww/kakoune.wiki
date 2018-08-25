@@ -49,17 +49,17 @@ that can be digested by kakoune, we need to specify a [custom formatter](https:/
 
 # Pylint
 To use pylint, add follow code in kakrc
-
-> hook global WinSetOption filetype=python %{
->     set global lintcmd kak_pylint
->     lint-enable
-> }
-
+```
+hook global WinSetOption filetype=python %{
+    set global lintcmd kak_pylint
+    lint-enable
+}
+```
 and then put the follow file in your path
-
-> cat kak_pylint
-> #!/bin/sh
-> pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn  |
->     awk '{split(,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
-
+```
+cat kak_pylint
+#!/bin/sh
+pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn  |
+    awk '{split(,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
+```
 make it executable: chmod +x kak_pylint
