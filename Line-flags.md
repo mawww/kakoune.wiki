@@ -3,7 +3,7 @@ Line flags are information optionally displayed in new columns on the left of th
 Line numbers belong to this category of UI gutter widgets. To enable them in your `kakrc`:
 
 ```kak 
-addhl global number_lines
+add-highlighter global/ number-lines
 ```
 
 Line flags can also provide valuable contextual data ; when using [git-tools.kak](https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak) and triggering the `git blame` command, the name and date of the last commit of each lines will be displayed in an extra column on the left.
@@ -34,6 +34,5 @@ Previous to this [commit](https://github.com/mawww/kakoune/commit/c4db46b58b3bd4
 ### Examples
 
 This feature is used in [kakoune-palette](https://github.com/Delapouite/kakoune-palette)
-
 
 
