@@ -76,7 +76,7 @@ hook global WinSetOption filetype=rust %{
 <td><a href="https://eslint.org/">eslint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/json.kak">JSON</a></th>
-<td></td><td><a href="https://stedolan.github.io/jq/">jq</a></td><td></td></tr>
+<td></td><td><a href="https://stedolan.github.io/jq/">jq</a><br><a href="https://github.com/prettier/prettier">prettier</a></td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/julia.kak">Julia</a></th>
 <td></td><td></td><td></td></tr>
@@ -143,7 +143,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/base/yaml.kak">YAML</a></th>
-<td></td><td></td><td></td></tr>
+<td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td></td><td></td></tr>
 
 </tbody></table>
 
