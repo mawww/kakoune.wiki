@@ -7,7 +7,7 @@ special features in Vim just become regular interaction of basic
 features in Kakoune.
 
 Operations and moves are reversed in Kakoune. First select whatever text
-you want to operate on, and then use an modifying operation. That makes
+you want to operate on, and then use a modifying operation. That makes
 things more consistent (Vim needs a separate `x` and `d` operation
 because of the operator -> move order, Kakoune only needs the `d`
 operation). That also allows more complex selections.
