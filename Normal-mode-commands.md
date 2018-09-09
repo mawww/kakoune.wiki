@@ -140,6 +140,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 # vim old habits
 map global normal D '<a-l>d' -docstring 'delete to end of line'
 map global normal Y '<a-l>y' -docstring 'yank to end of line'
+map global normal = :format<ret> -docstring 'format buffer'
 
 map global normal '#' :comment-line<ret> -docstring 'comment line'
 map global normal '<a-#>' :comment-block<ret> -docstring 'comment block'
