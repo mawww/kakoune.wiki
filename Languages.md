@@ -151,3 +151,5 @@ hook global WinSetOption filetype=rust %{
 
 - [stylus](https://github.com/Delapouite/kakoune-stylus)
 - [typescript](https://github.com/atomrc/kakoune-typescript)
+- [crystal](https://gitlab.com/notramo/crystal.kak)
+- [elvish](https://gitlab.com/notramo/elvish.kak)
