@@ -4,7 +4,7 @@ https://en.wikipedia.org/wiki/Bc_(programming_language)
 
 ```
 def -hidden -params 2 inc %{
-  eval %sh{
+  evaluate-commands %sh{
     if [ "$1" = 0 ]
     then
 	count=1
