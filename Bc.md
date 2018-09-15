@@ -3,15 +3,17 @@ https://en.wikipedia.org/wiki/Bc_(programming_language)
 ## Incrementing / decrementing numbers
 
 ```
-def -hidden -params 3 inc %{%sh{
+def -hidden -params 2 inc %{
+  eval %sh{
     if [ "$1" = 0 ]
     then
-        count=1
+	count=1
     else
-        count="$1"
+	count="$1"
     fi
-    printf '%s%s\n' 'exec h"_/\d<ret><a-i>na' "$2($count)<esc>|bc<ret>"
-}}
+    printf '%s%s\n' 'exec h"_/\d<ret><a-i>na' "$2($count)<esc>|bc<ret>h"
+  }
+}
 map global normal <c-a> ':inc %val{count} +<ret>'
 map global normal <c-x> ':inc %val{count} -<ret>'
 ```
