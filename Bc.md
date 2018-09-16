@@ -3,7 +3,7 @@ https://en.wikipedia.org/wiki/Bc_(programming_language)
 ## Incrementing / decrementing numbers
 
 ```
-def -hidden -params 2 inc %{
+define-command -hidden -params 2 inc %{
   evaluate-commands %sh{
     if [ "$1" = 0 ]
     then
