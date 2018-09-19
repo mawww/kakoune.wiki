@@ -47,13 +47,13 @@ The highlighting gives useful visual feedback for what your operation actually c
 First add a `search` face. Here, it will emphasis the searched word in bold and italic without changing the foreground or background colors:
 
 ``` kak
-face search +bi
+set-face global search +bi
 ```
 
 Then enable search highlighting. Dynregex is plugged on the content of the search register `/`:
 
 ``` kak
-add-highlighter dynregex '%reg{/}' 0:search
+add-highlighter global/search dynregex '%reg{/}' 0:search
 ```
 
 ## Smart search highlighting
