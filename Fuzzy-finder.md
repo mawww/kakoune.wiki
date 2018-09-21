@@ -4,6 +4,50 @@
 def find -params 1 -shell-candidates %{ find -type f } %{ edit %arg{1} }
 ```
 
+More advanced `:find` command, that supports wildcard expansions and respects Kakoune's `path` option:
+
+```kak
+define-command -docstring "find file recursively searching for it under path" \
+find -params 1 -shell-candidates %{ find -type f } %{ evaluate-commands %sh{
+    for buffer in $kak_buflist; do # check if file exist in buffer list, as gf initially does
+        buffer="${buffer%\'}";  buffer="${buffer#\'}"
+        if [ -z "${buffer##*$1}" ]; then
+            echo "buffer $buffer"
+            exit
+        fi
+    done
+    if [ -e "'$1'" ]; then # check if absolute path given
+        echo "edit -existing '$1'"
+        exit
+    fi
+    for path in $kak_opt_path; do
+        path="${path%\'}"; path="${path#\'}"
+        case $path in # in default path configuration current kak dir goes before current buffer dir
+            "./") path=${kak_buffile%/*};; # swap './' and '%/' since '.%' has fewer scope to search
+            "%/") path=$(pwd);;
+        esac
+        if [ -z "${1##*/*}" ]; then # if path contains '/' treat it as absolute path
+            test=$(eval echo "'$path/$1'")
+            [ -e "$test" ] && file=$test
+        else # search for file recursively
+            file=$(find -L $path -xdev -type f -name $(eval echo $1) | head -n 1)
+        fi
+        if [ ! -z "$file" ]; then
+            echo "edit -existing '$file'"
+            exit
+        fi
+    done
+    echo "echo -markup '{Error}unable to find file ''$1'''"
+}}
+```
+
+This `find` can also be mapped to <kbd>g</kbd><kbd>f</kbd> keeping old behavior with <kbd>g</kbd><kbd>Alt+f</kbd>:
+
+```kak
+map -docstring "file non-recursive" global goto '<a-f>' '<esc>gf'
+map -docstring "file" global goto 'f' '<esc>:find %reg{dot}<ret>'
+```
+
 ## Git
 
 ``` kak
