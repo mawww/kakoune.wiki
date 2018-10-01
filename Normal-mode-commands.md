@@ -40,8 +40,8 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>K</th><td>extend up</td><td>keep selections not matching given regex</td><td/><td></td></tr>
 <tr><th>l</th><td>move right</td><td>select to line end</td><td>force screen redraw</td><td>line end</td></tr>
 <tr><th>L</th><td>extend right</td><td>extend to line end</td><td/><td></td></tr>
-<tr><th>m</th><td>select to matching character</td><td>merge contiguous selections together</td><td/><td></td></tr>
-<tr><th>M</th><td>extend to matching character</td><td/><td/><td></td></tr>
+<tr><th>m</th><td>select to next matching character</td><td>select to previous matching character</td><td/><td></td></tr>
+<tr><th>M</th><td>extend to next matching character</td><td>extend to previous matching character</td><td/><td></td></tr>
 <tr><th>n</th><td>select next current search pattern match</td><td>select previous current search pattern match</td><td/><td></td></tr>
 <tr><th>N</th><td>extend with next current search pattern match</td><td>extend with previous current search pattern match</td><td/><td></td></tr>
 <tr><th>o</th><td>insert on new line below</td><td>add a new empty line below</td><td>jump backward in jump list</td><td></td></tr>
@@ -85,7 +85,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>(</th><td>rotate main selection backward</td><td>rotate selections content backward</td><td/><td></td></tr>
 <tr><th>)</th><td>rotate main selection forward</td><td>rotate selections content forward</td><td/><td></td></tr>
 <tr><th>;</th><td>reduce selections to their cursor</td><td>swap cursors and anchors</td><td/><td></td></tr>
-<tr><th>_</th><td>trim selections</td><td></td><td/><td></td></tr>
+<tr><th>_</th><td>trim selections</td><td>merge contiguous selections together</td><td/><td></td></tr>
 
 <tr><th colspan="5">search</th></tr>
 <tr><th>*</th><td>set search pattern to main selection content</td><td>set search pattern to main selection content, do not detect words</td><td/><td></td></tr>
