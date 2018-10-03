@@ -38,7 +38,7 @@ hello universe   hello galaxy
 ```
 If you do a simple undo (`u`), you will get back to `hello world` and doing a redo (`U`) will teleport you to `hello galaxy`. Using only this 2 commands, you're trapped in the new history branch you created, and they're seem no way to retrieve the `hello universe` state. It it really lost forever?
 
-Fear not, there's a way to teleport to it! As you see in the diagram above, each modification as a unique autoincrement id. This number is independent of your current branch. By pressing `<a-u>` from the `hello world` state, which has number 3, your go the the state number 2 `hello universe`. `<a-U>` goes the opposite direction by incrementing the history id.
+Fear not, there's a way to teleport to it! As you see in the diagram above, each modification has a unique autoincrement id. This number is independent of your current branch. By pressing `<a-u>` from the `hello world` state, which has number 3, your go the the state number 2 `hello universe`. `<a-U>` goes the opposite direction by incrementing the history id.
 
 So to recap the couple `u` and `U` lets you move backward and forward in the last branch while their alternative versions `<a-u>` `<a-U>` follow absolute history id which may be located somewhere else in the history tree.
 
