@@ -9,14 +9,19 @@ map global user a '*%s<ret>' -docstring 'select all'
 [more here](https://github.com/mawww/kakoune/issues/1285)
 
 ```
-def -hidden -params 1 extend-line-down %{
+def -params 1 extend-line-down %{
   exec "<a-:>%arg{1}X"
 }
-def -hidden -params 1 extend-line-up %{
-  exec "<a-:><a-;>%arg{1}K<a-x>"
+def -params 1 extend-line-up %{
+  exec "<a-:><a-;>%arg{1}K<a-;>"
+  try %{
+    exec -draft ';<a-K>\n<ret>'
+    exec X
+  }
+  exec '<a-;><a-X>'
 }
-map global normal x ":extend-line-down %val{count}<ret>"
-map global normal X ":extend-line-up %val{count}<ret>"
+map global normal x ':extend-line-down %val{count}<ret>'
+map global normal X ':extend-line-up %val{count}<ret>'
 ```
 
 Also checkout the [vertical-selection plugin](https://github.com/occivink/kakoune-vertical-selection)
