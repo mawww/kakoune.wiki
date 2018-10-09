@@ -4,7 +4,7 @@
 - [Volatile highlighting](#volatile-highlighting)
 - [Search highlighting](#search-highlighting)
 - [Highlight a column](#highlight-a-column)
-- [FIXME/TODO/XXX keywords in comments](#fixmetodoxxx-keywords-in-comments)
+- [FIXME/TODO/XXX keywords](#fixmetodoxxx-keywords)
 - [Faces](#faces)
 
 
@@ -74,9 +74,8 @@ add-highlighter global/ column '%opt{autowrap_column}' default,red
 
 ...highlights the column named by the `autowrap_column` option with a red background, and will automatically move as the option is updated. The `autowrap_column` option is used by [the autowrap script](https://github.com/mawww/kakoune/blob/master/rc/base/autowrap.kak) what column to wrap to, but even if you don't use autowrap's functionality, it's a good place to record the buffer's wrapping column so other wrapping and formatting hooks can find it.
 
-### FIXME/TODO/XXX keywords in comments
-Source the following script in your `kakrc`: [gdt.kak](https://gist.github.com/lenormf/e8e2b0f512efa3cf4bbf). It will display the word "FIXME"/"TODO"/"XXX" in bold and inverted video whenever it is written in a comment, to highlight bits of code that still need modification.
-
+## FIXME/TODO/XXX keywords
+Source the following script in your `kakrc`: [comnotes.kak](https://github.com/lenormf/kakoune-extra/blob/master/comnotes.kak). It will display the word "FIXME"/"TODO"/"XXX" in bold and reversed.
 
 ## Faces
 
