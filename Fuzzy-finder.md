@@ -88,6 +88,23 @@ def -override -docstring 'invoke fzf to select a buffer' \
 } }
 
 ```
+
+### fzf.kak
+
+There's also a [fzf.kak](https://github.com/andreyorst/fzf.kak) plugin, that includes such features:
+* Supports both x11 and tmux
+* Opening files with `find`, `fd`, `rg`, `ag`
+* Previewing file contents with syntax highlighting, backed by `bat, `coderay`, `highlight`, `rogue`
+* Switching buffers
+* Automatic detection of your VCS to list files. Supports:
+  * Git
+  * GNU Bazaar
+  * Subversion
+  * Mercurial
+* Searching tags with [universal-ctags](https://github.com/universal-ctags/ctags)
+* Filtering tags by `kind`s for all ctags supported languages
+* Searching current buffer contents
+
 ## Rofi
 
 Select an open buffer using [Rofi](https://github.com/DaveDavenport/rofi/)
