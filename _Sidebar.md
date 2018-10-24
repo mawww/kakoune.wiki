@@ -47,3 +47,4 @@
 * [wc](Wc)
 * [Shell Scripting](Shell-scripting)
 * [[Manipulating dates with Chronic]]
+* [[Plugin Managers]]
