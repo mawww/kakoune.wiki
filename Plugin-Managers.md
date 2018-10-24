@@ -11,6 +11,3 @@ Plugin managers for Kakoune, that aimed to make it easier to manage your plugins
   - Post-update shell hooks
   - Configure plugin only if it is installed.
   - Asynchronous
-
-## [kakoune-plug](https://github.com/TeddyDD/kakoune-plug)  
-  does not handle every corner case, but is simple.
