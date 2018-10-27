@@ -136,6 +136,12 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 
 ## Suggestions
 
+`alt + number` offer 10 keys to customize. Example:
+
+```
+map global normal <a-3> ':echo free<ret>'
+```
+
 ```
 # vim old habits
 map global normal D '<a-l>d' -docstring 'delete to end of line'
