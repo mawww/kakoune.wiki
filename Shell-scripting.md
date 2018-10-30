@@ -9,3 +9,8 @@ You'll get a random number, corresponding to the PID of the temp subshell used t
 
 ```
 echo %sh{ echo $PPID }
+```
+
+## Why should `printf` be favored over `echo`?
+
+https://unix.stackexchange.com/questions/65803/why-is-printf-better-than-echo
