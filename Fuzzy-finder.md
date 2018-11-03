@@ -77,15 +77,26 @@ define-command -docstring 'Invoke fzf to open a file' -params 0 fzf-edit %{
 }
 
 # the original version no longer works since kak_buflist is no longer ":" separated.
-# this one works if you don't have single quote in file names.
+# this one works even you have single quote or newline in file names.
 
-def -override -docstring 'invoke fzf to select a buffer' \
-  fzf-buffer %{eval %sh{
-      BUFFER=$(printf %s\\n ${kak_buflist} | sed "s/'//g" |fzf-tmux -d 15)
-      if [ -n "$BUFFER" ]; then
-        echo buffer ${BUFFER}
-      fi
-} }
+define-command -docstring 'Invoke fzf to select a buffer' fzf-buffer %{
+    evaluate-commands %sh{
+        BUFFER=$(
+            (
+                eval "set -- $kak_buflist"
+                while [ $# -gt 0 ]; do
+                    printf "%s\0" "$1"
+                    shift
+                done
+            ) |
+            fzf-tmux -d 15 --read0
+        )
+        BUFFER=${BUFFER/\'/\'\'}
+        if [ -n "$BUFFER" ]; then
+            printf "buffer '%s'" "${BUFFER}"
+        fi
+    }
+}
 
 ```
 
