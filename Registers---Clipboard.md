@@ -37,10 +37,10 @@ Therefore you can add the following mappings:
 `map global user p '<a-!>xsel --output --clipboard<ret>'`
 
 ## How to use it now
-    y/d - yank/delete using internal clipboard AND system clipboard at once
-    p   - paste from internal clipboard
-    ,p  - paste after from system clipboard (, is default for user mode)
-    ,P  - paste before from system clipboard (, is default for user mode)
+* y/d - yank/delete using internal clipboard AND system clipboard at once
+* p   - paste from internal clipboard
+* ,p  - paste after from system clipboard (, is default for user mode)
+* ,P  - paste before from system clipboard (, is default for user mode)
 
 ## Linewise vs characterwise
 
