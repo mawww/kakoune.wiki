@@ -57,38 +57,40 @@ You can add this to your `kakrc`:
 
 ```kak
 define-command -override noexpandtab %{
-    hook -group noexpandtab window NormalKey <gt> %{ try %{
+    remove-hooks global noexpandtab
+    hook -group noexpandtab global NormalKey <gt> %{ try %{
         execute-keys -draft "<a-x>s^\h+<ret><a-@>"
     }}
-    set-option window aligntab true
-    remove-hooks window expandtab
-    remove-hooks window smarttab
+    set-option global aligntab true
+    remove-hooks global expandtab
+    remove-hooks global smarttab
 }
 
 define-command -override expandtab %{
-    hook -group expandtab window InsertChar '\t' %{ execute-keys -draft h@ }
-    hook -group expandtab window InsertKey <backspace> %{ try %{
+    remove-hooks global expandtab
+    hook -group expandtab global InsertChar '\t' %{ execute-keys -draft h@ }
+    hook -group expandtab global InsertKey <backspace> %{ try %{
         execute-keys -draft <a-h><a-k> "^\h+.\z" <ret>I<space><esc><lt>
     }}
-    set-option window aligntab false
-    remove-hooks window noexpandtab
-    remove-hooks window smarttab
+    set-option global aligntab false
+    remove-hooks global noexpandtab
+    remove-hooks global smarttab
 }
 
 define-command -override smarttab %{
-    hook -group smarttab window InsertKey <tab> %{ try %{
+    remove-hooks global smarttab
+    hook -group smarttab global InsertKey <tab> %{ try %{
         execute-keys -draft <a-h><a-k> "^\h*.\z" <ret>
     } catch %{
         execute-keys -draft h@
     }}
-    hook -group smarttab window NormalKey <gt> %{ try %{
+    hook -group smarttab global NormalKey <gt> %{ try %{
         execute-keys -draft "<a-x>s^\h+<ret><a-@>"
     }}
-    set-option window aligntab false
-    remove-hooks window expandtab
-    remove-hooks window noexpandtab
+    set-option global aligntab false
+    remove-hooks global expandtab
+    remove-hooks global noexpandtab
 }
-
 ```
 
 This code adds these three commands to toggle different policy when using <kbd>Tab</kbd> and <kbd>></kbd> keys: 
