@@ -59,7 +59,7 @@ and then put the follow file in your path
 ```
 cat kak_pylint
 #!/bin/sh
-pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn  |
-    awk '{split(,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
+pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn $1 |
+    awk '{split($0,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
 ```
 make it executable: chmod +x kak_pylint
