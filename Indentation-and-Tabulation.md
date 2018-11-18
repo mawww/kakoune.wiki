@@ -57,46 +57,38 @@ You can add this to your `kakrc`:
 
 ```kak
 define-command -override noexpandtab %{
-    hook -group noexpandtab global NormalKey <gt> %{ execute-keys -draft "xs^\h+<ret><a-@>" }
-    set-option global aligntab true
-    unmap global insert <backspace>
-    remove-hooks global expandtab
-    remove-hooks global smarttab
-}
-
-define-command -override -hidden deindent-or-backspace %{
-    try %{
-        execute-keys -draft <a-h><a-k> "^\h+.\z" <ret><lt>
-    } catch %{
-        execute-keys <backspace>
-    }
+    hook -group noexpandtab window NormalKey <gt> %{ try %{
+        execute-keys -draft "<a-x>s^\h+<ret><a-@>"
+    }}
+    set-option window aligntab true
+    remove-hooks window expandtab
+    remove-hooks window smarttab
 }
 
 define-command -override expandtab %{
-    hook -group expandtab global InsertChar '\t' %{
-        execute-keys -draft h@
-    }
-    map global insert <backspace> '<a-;>: deindent-or-backspace<ret>'
-    set-option global aligntab false
-    remove-hooks global noexpandtab
-    remove-hooks global smarttab
+    hook -group expandtab window InsertChar '\t' %{ execute-keys -draft h@ }
+    hook -group expandtab window InsertKey <backspace> %{ try %{
+        execute-keys -draft <a-h><a-k> "^\h+.\z" <ret>I<space><esc><lt>
+    }}
+    set-option window aligntab false
+    remove-hooks window noexpandtab
+    remove-hooks window smarttab
 }
 
 define-command -override smarttab %{
-    hook -group smarttab global InsertKey <tab> %{
-        try %{
-            execute-keys -draft <a-h><a-k> "^\h*.\z" <ret>
-        } catch %{
-            execute-keys -draft h@
-        }
-    }
-    hook -group smarttab global NormalKey <gt> %{
-        execute-keys -draft "xs^\h+<ret><a-@>"
-    }
-    set-option global aligntab false
-    remove-hooks global expandtab
-    remove-hooks global noexpandtab
+    hook -group smarttab window InsertKey <tab> %{ try %{
+        execute-keys -draft <a-h><a-k> "^\h*.\z" <ret>
+    } catch %{
+        execute-keys -draft h@
+    }}
+    hook -group smarttab window NormalKey <gt> %{ try %{
+        execute-keys -draft "<a-x>s^\h+<ret><a-@>"
+    }}
+    set-option window aligntab false
+    remove-hooks window expandtab
+    remove-hooks window noexpandtab
 }
+
 ```
 
 This code adds these three commands to toggle different policy when using <kbd>Tab</kbd> and <kbd>></kbd> keys: 
