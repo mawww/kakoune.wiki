@@ -56,7 +56,7 @@ hook global InsertCompletionHide .* %{
 You can add this to your `kakrc`:
 
 ```kak
-define-command -override noexpandtab %{
+define-command noexpandtab %{
     remove-hooks global noexpandtab
     hook -group noexpandtab global NormalKey <gt> %{ try %{
         execute-keys -draft "<a-x>s^\h+<ret><a-@>"
@@ -66,7 +66,7 @@ define-command -override noexpandtab %{
     remove-hooks global smarttab
 }
 
-define-command -override expandtab %{
+define-command expandtab %{
     remove-hooks global expandtab
     hook -group expandtab global InsertChar '\t' %{ execute-keys -draft h@ }
     hook -group expandtab global InsertKey <backspace> %{ try %{
@@ -77,7 +77,7 @@ define-command -override expandtab %{
     remove-hooks global smarttab
 }
 
-define-command -override smarttab %{
+define-command smarttab %{
     remove-hooks global smarttab
     hook -group smarttab global InsertKey <tab> %{ try %{
         execute-keys -draft <a-h><a-k> "^\h*.\z" <ret>
