@@ -51,6 +51,62 @@ hook global InsertCompletionHide .* %{
 }
 ```
 
+## Smarttab, expandtab and noexpandtab
+
+You can add this to your `kakrc`:
+
+```kak
+define-command -override noexpandtab %{
+    hook -group noexpandtab global NormalKey <gt> %{ execute-keys -draft "xs^\h+<ret><a-@>" }
+    set-option global aligntab true
+    unmap global insert <backspace>
+    remove-hooks global expandtab
+    remove-hooks global smarttab
+}
+
+define-command -override -hidden deindent-or-backspace %{
+    try %{
+        execute-keys -draft <a-h><a-k> "^\h+.\z" <ret><lt>
+    } catch %{
+        execute-keys <backspace>
+    }
+}
+
+define-command -override expandtab %{
+    hook -group expandtab global InsertChar '\t' %{
+        execute-keys -draft h@
+    }
+    map global insert <backspace> '<a-;>: deindent-or-backspace<ret>'
+    set-option global aligntab false
+    remove-hooks global noexpandtab
+    remove-hooks global smarttab
+}
+
+define-command -override smarttab %{
+    hook -group smarttab global InsertKey <tab> %{
+        try %{
+            execute-keys -draft <a-h><a-k> "^\h*.\z" <ret>
+        } catch %{
+            execute-keys -draft h@
+        }
+    }
+    hook -group smarttab global NormalKey <gt> %{
+        execute-keys -draft "xs^\h+<ret><a-@>"
+    }
+    set-option global aligntab false
+    remove-hooks global expandtab
+    remove-hooks global noexpandtab
+}
+```
+
+This code adds these three commands to toggle different policy when using <kbd>Tab</kbd> and <kbd>></kbd> keys: 
+- `noexpandtab` - use `tab` for everything.  
+  <kbd>Tab</kbd> will insert `\t` character, and <kbd>></kbd> will use `\t` character when indenting. Aligning cursors with <kbd>&</kbd> uses `\t` character.
+- `expandtab` - use `space` for everything.  
+  <kbd>Tab</kbd> will insert `%opt{tabstop}` amount of spaces, and <kbd>></kbd> will indent with spaces.
+- `smarttab` - indent with `tab`, align with `space`.  
+  <kbd>Tab</kbd> will insert `\t` character if your cursor is inside indentation area, e.g. before any non-whitespace character, and insert spaces if cursor is after any non-whitespace character. Aligning cursors with <kbd>&</kbd> uses `space`.
+
 ## See also
 
 - [[Wrapping|Wrapping]]
