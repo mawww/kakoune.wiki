@@ -34,7 +34,7 @@ map global cmd e ':e<space>'
 and finally bind a key to trigger this custom mode:
 
 ```
-map global normal <a-,> ':enter-user-mode<space>cmd'
+map global normal <a-,> ':enter-user-mode<space>cmd<ret>'
 ```
 
 ## Alternative way (pre 2018)
