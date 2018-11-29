@@ -4,48 +4,55 @@
 def find -params 1 -shell-candidates %{ find -type f } %{ edit %arg{1} }
 ```
 
-More advanced `:find` command, that supports wildcard expansions and respects Kakoune's `path` option:
+## Recursive file search under `%opt{path}` option
 
 ```kak
-define-command -docstring "find file recursively searching for it under path" \
-find -params 1 -shell-candidates %{ find -type f } %{ evaluate-commands %sh{
-    for buffer in $kak_buflist; do # check if file exist in buffer list, as gf initially does
-        buffer="${buffer%\'}";  buffer="${buffer#\'}"
-        if [ -z "${buffer##*$1}" ]; then
-            echo "buffer $buffer"
+define-command -override -docstring \
+"file-search-rec <filename>: search for file recusively under path option: %opt{path}" \
+file-search-rec -params 1 %{ evaluate-commands %sh{
+    file=$1
+    eval "set -- $kak_buflist"
+    while [ $# -gt 0 ]; do            # Check if buffer with this
+        if [ "$file" = "$1" ]; then   # file already exists. Basically
+            printf "%s\n" "buffer $1" # emulating what edit command does
             exit
         fi
+        shift
     done
-    if [ -e "'$1'" ]; then # check if absolute path given
-        echo "edit -existing '$1'"
-        exit
-    fi
-    for path in $kak_opt_path; do
-        path="${path%\'}"; path="${path#\'}"
-        case $path in # in default path configuration current kak dir goes before current buffer dir
-            "./") path=${kak_buffile%/*};; # swap './' and '%/' since '.%' has fewer scope to search
-            "%/") path=$(pwd);;
+    if [ -e "$file" ]; then                     # Test if file exists under
+        printf "%s\n" "edit -existing %{$file}" # servers' working directory
+        exit                                    # this is last resort until
+    fi                                          # we start recursive searchimg
+
+    # if everthing  above fails - search for file under path
+    eval "set -- $kak_opt_path"
+    while [ $# -gt 0 ]; do
+        case $1 in                        # Since we want to check fewer places
+            ./) path=${kak_buffile%/*} ;; # I've swapped ./ and %/ because
+            %/) path=$PWD ;;              # %/ usually has smaller scope. So
+            *)  path=$1 ;;                # this trick is a speedi-up hack.
         esac
-        if [ -z "${1##*/*}" ]; then # if path contains '/' treat it as absolute path
-            test=$(eval echo "'$path/$1'")
-            [ -e "$test" ] && file=$test
-        else # search for file recursively
-            file=$(find -L $path -xdev -type f -name $(eval echo $1) | head -n 1)
+        if [ -z "${file##*/*}" ]; then # test if filename contains path
+            [ -e "$path/$file" ] && result="$path/$file"
+        else # get first match with find
+            result=$(find -L $path -mount -type f -name "$file" | head -n 1)
         fi
-        if [ ! -z "$file" ]; then
-            echo "edit -existing '$file'"
+        if [ ! -z "$result" ]; then
+            printf "%s\n" "edit -existing %{$result}"
             exit
         fi
+        shift
     done
-    echo "echo -markup '{Error}unable to find file ''$1'''"
+    printf "%s\n" "echo -markup %{{Error}unable to find file '$file'}"
 }}
+
 ```
 
-This `find` can also be mapped to <kbd>g</kbd><kbd>f</kbd> keeping old behavior with <kbd>g</kbd><kbd>Alt+f</kbd>:
+This command can also be mapped to <kbd>g</kbd><kbd>f</kbd> keeping old behavior with <kbd>g</kbd><kbd>Alt+f</kbd>:
 
 ```kak
 map -docstring "file non-recursive" global goto '<a-f>' '<esc>gf'
-map -docstring "file" global goto 'f' '<esc>:find %reg{dot}<ret>'
+map -docstring "file" global goto 'f' '<esc>: file-search-rec %reg{dot}<ret>'
 ```
 
 ## Git
@@ -107,14 +114,15 @@ There's also a [fzf.kak](https://github.com/andreyorst/fzf.kak) plugin, that inc
 * Opening files with `find`, `fd`, `rg`, `ag`
 * Previewing file contents with syntax highlighting, backed by `bat, `coderay`, `highlight`, `rogue`
 * Switching buffers
-* Automatic detection of your VCS to list files. Supports:
+* Automatic detection of your VCS to list project files. Supports:
   * Git
   * GNU Bazaar
   * Subversion
   * Mercurial
 * Searching tags with [universal-ctags](https://github.com/universal-ctags/ctags)
-* Filtering tags by `kind`s for all ctags supported languages
+  * Filtering tags by `kind`s for all ctags supported languages
 * Searching current buffer contents
+* Changing server's working directory
 
 ## Rofi
 
