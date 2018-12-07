@@ -6,10 +6,12 @@ def find -params 1 -shell-candidates %{ find -type f } %{ edit %arg{1} }
 
 ## Recursive file search under `%opt{path}` option
 
+This command replicates Vim behavior when [`path` option contains `**` item](http://vimdoc.sourceforge.net/htmldoc/editing.html#starstar). `find` will search for file recursively, and if several files found it will prompt you a list of files to choose. This is smart function, so it tries to find match as fast as possible before going full recursive.
+
 ```kak
-define-command -override -docstring \
-"file-search-rec <filename>: search for file recusively under path option: %opt{path}" \
-file-search-rec -params 1 %{ evaluate-commands %sh{
+define-command -docstring \
+"find <filename>: search for file recusively under path option: %opt{path}" \
+find -params 1 %{ evaluate-commands %sh{
     file=$1
     eval "set -- $kak_buflist"
     while [ $# -gt 0 ]; do            # Check if buffer with this
@@ -33,26 +35,32 @@ file-search-rec -params 1 %{ evaluate-commands %sh{
             *)  path=$1 ;;                # this trick is a speedi-up hack.
         esac
         if [ -z "${file##*/*}" ]; then # test if filename contains path
-            [ -e "$path/$file" ] && result="$path/$file"
-        else # get first match with find
-            result=$(find -L $path -mount -type f -name "$file" | head -n 1)
-        fi
-        if [ ! -z "$result" ]; then
-            printf "%s\n" "edit -existing %{$result}"
-            exit
+            if [ -e "$path/$file" ]; then
+                printf "%s\n" "edit -existing %{$path/$file}"
+                exit
+            fi
+        else # build list of candidates or automatically select if only one found
+            for candidate in $(find -L $path -mount -type f -name "$file"); do
+                if [ -n "$candidate" ]; then
+                    candidates="$candidates %{$candidate} %{evaluate-commands %{edit -existing %{$candidate}}}"
+                fi
+            done
+            if [ -n "$candidates" ]; then
+                printf "%s\n" "menu -auto-single $candidates"
+                exit
+            fi
         fi
         shift
     done
     printf "%s\n" "echo -markup %{{Error}unable to find file '$file'}"
 }}
-
 ```
 
 This command can also be mapped to <kbd>g</kbd><kbd>f</kbd> keeping old behavior with <kbd>g</kbd><kbd>Alt+f</kbd>:
 
 ```kak
 map -docstring "file non-recursive" global goto '<a-f>' '<esc>gf'
-map -docstring "file" global goto 'f' '<esc>: file-search-rec %reg{dot}<ret>'
+map -docstring "file" global goto 'f' '<esc>: find %val{selection}<ret>'
 ```
 
 ## Git
