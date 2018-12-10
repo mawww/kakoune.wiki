@@ -1,7 +1,7 @@
 Kakoune provides a simple way to bind keys to a personal namespace, the `user` mode which is triggered by the `,` by default.
 
 ```
-map global user e :echo 'foo<ret>'
+map global user e ':echo foo<ret>'
 ```
 
 which means that `foo` will be displayed in the status bar by pressing `,e`.
