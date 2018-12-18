@@ -120,7 +120,7 @@ define-command -docstring 'Invoke fzf to select a buffer' fzf-buffer %{
 There's also a [fzf.kak](https://github.com/andreyorst/fzf.kak) plugin, that includes such features:
 * Supports both x11 and tmux
 * Opening files with `find`, `fd`, `rg`, `ag`
-* Previewing file contents with syntax highlighting, backed by `bat, `coderay`, `highlight`, `rogue`
+* Previewing file contents with syntax highlighting, backed by `bat`, `coderay`, `highlight`, `rogue`
 * Switching buffers
 * Automatic detection of your VCS to list project files. Supports:
   * Git
