@@ -138,12 +138,12 @@ Select an open buffer using [Rofi](https://github.com/DaveDavenport/rofi/)
 
 ```kak
 define-command rofi-buffers \
--docstring 'Select an open buffer using Rofi' %{ %sh{
-    BUFFER=$(printf %s\\n "${kak_buflist}" | tr : '\n' | rofi -dmenu)
+-docstring 'Select an open buffer using Rofi' %{ evaluate-commands %sh{
+    BUFFER=$(printf "%s\n" "${kak_buflist}" | tr " " "\n" | rofi -dmenu | tr -d \')
     if [ -n "$BUFFER" ]; then
-    	echo "eval -client '$kak_client' 'buffer ${BUFFER}'" | kak -p ${kak_session}
+        printf "%s\n" "buffer ${BUFFER}"
     fi
-} }  
+} }
 ```
 
 Using Ag + Rofi to select files in your project directory.
