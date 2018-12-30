@@ -150,7 +150,7 @@ Using Ag + Rofi to select files in your project directory.
 
 ```kak
 define-command rofi-files \
--docstring 'Select files in project using Ag and Rofi' %{ %sh{
+-docstring 'Select files in project using Ag and Rofi' %{nop %sh{
     FILE=$(ag -g "" | rofi -dmenu)
     if [ -n "$FILE" ]; then
         printf 'eval -client %%{%s} edit %%{%s}\n' "${kak_client}" "${FILE}" | kak -p "${kak_session}"
