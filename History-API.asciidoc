@@ -16,56 +16,110 @@ Goals
 3. Enable for "undojoin"-like functionality: easily amend the current history
    node.
 4. Be easy to parse from POSIX shell.
+5. Allow for plugins to implement Vim's `:earlier`.
 
 Nice to have:
 1. Use one variable, allowing history to be replaced with `set-option`.
 2. Have the format be compact, to avoid environment variable limits.
 3. Able to support cursor positions or timestamps for each node in the future.
 
-Data Items
-----------
-
-.HistoryNode
-1. Parent
-2. Redo Child
-3. Undo group (a vector of modifications)
-
-.Modification
-1. Insert/Erase
-2. Buffer coordinate
-3. Text
-
 Format
 ------
 
-The data is represented in ( entity, attribute, value ) triplets.  "Entity"
-values are the ids of history items being described.  "Attributes" are
-the single-character identifiers `r` for redo child, `m` for modification, and
-`p` for parent.  Additonal attributes such as selections or timestamps can be
-added at a later time.
-
- 0 r 1                   # node 1 is the redo child for node 0
- 0 m '+|1.2|hello world' # node 0 has a modification adding "hello world" at 1.2
- 0 m '-|2.7|foo'         # node 0 has a modification removing "foo" at 2.7
- 1 p 0                   # node 1 has parent 0
- 1 r 2                   # node 2 is the redo child for node 1
- 1 m '+|2.2|bar'         # node 1 has a modification adding "bar" at 2.2
- 1 a _                   # 1 is the active history_id
- 2 p 1
+ <history_id>
+ <parent0> <timepoint0> <redo_child0> <modification0.0> <modification0.1> <modification0.2>...
+ <parent1> <timepoint1> <redo_child1> <modification1.0> <modification1.1>... 
  ...
 
-While possible to further normalize the data by introducing modification ids
-and describing modifications with ( entity, attribute, value ) triplets, I
-figure this inflates the size of the data unnecesarily: the structure of
-modifications seems more fixed than the structure of history nodes, and since
-it is only three fields without special cases needing more or fewer attributes
-(like our history root), let's not pay the penalty for extensibility.
+*history_id* (integer)::
+    The index of the active history node.  When setting history data, we need
+    to know which node is supposed to refer to the current buffer contents for
+    purpose of validation, so we need it to be part of the data we are
+    setting.
 
-Modifications are represented as `op|coord|text` strings.  `text` is at the
-end so it can contain arbitrary text, including pipe symbols, and still be
-easily parsed by shell, like so:
+*parent<n>* (integer)::
+    Index of the parent of node <n>.  The parent of node 0 is `-1`.
 
- op="${change%%|*}"
- change="${change#*|}"
- coord="${change%%|*}"
- text="${change#*|}"
+*timepoint<n>* (ISO-8601 timestamp)::
+    The time the history node was first committed.
+
+*redo_child<n>* (integer)::
+    Index of the node to which we will move if the user types `U`.  Leaf nodes
+    should have `-1`.
+
+*modification<n>.<m>* (modification)::
+    The <m>th modification for node <n>.
+
+    Modifications are represented as `op|coord|text` strings.  `text` is at the
+    end so it can contain arbitrary text, including pipe symbols, and still be
+    easily parsed by shell.
+
+For example:
+
+ -1 1 2018-12-31T11:15:56Z '+|1.2|hello world' '-|2.7|foo'
+ 0 2 2018-12-31T11:16:12Z '+|2.2|bar'
+ 1 -1 2018-12-31T11:16:46Z '+|7.16|x'
+
+(Quotes are the quotes which might be added by shell expansion, not part of
+the format itself.)
+
+Since each history node consists of a variable number of items, processors
+will need to detect the start of the next record by checking if the current
+item is a well-formed integer.  We can parse the data in POSIX sh like so:
+
+ eval set -- "$kak_history"
+ node=-1
+ while [ $# -gt 0 ]; do
+   node=$(( node + 1 ))
+   parent=$1
+   shift
+   timepoint=$1
+   shift
+   redo_child=$1
+   shift
+   while [ $# -gt 0 ]; do
+     case "$1" in
+      [-+]\|*)
+        op="${1%%|*}"
+        tmp="${1#*|}"
+        coord="${tmp%%|*}"
+        text="${tmp#*|}"
+        # Process the modification
+        shift
+        ;;
+      *[!0-9]*)
+        shift # Ignore something unknown
+        ;;
+      *)
+        break # Start next record
+        ;;
+     esac
+   done
+ done
+
+Extending
+---------
+
+Since modifications are tagged with `+` or `-` in their first field, we can
+add more tags.  In the documentation, we warn existing processors to ignore
+unknown tags.
+
+Validating
+----------
+
+1. The history ID must refer to a valid node.
+2. The parent of node 0 must be `-1`.
+3. The graph must be acyclic with respect to parent pointers.
+4. The graph must be fully connected; every node must be reachable from the
+   root.
+5. Every `redo_child` of an internal node must point to an immediate child
+   node.
+6. Every `redo_child` of a leaf node must be `-1`.
+7. Working backward from the supplied history ID and the current buffer
+   contents to the root, all modifications which are insertions should be
+   deletable and all deletions should be insertable.  This means that the
+   coordinate for each exists and the supplied text for insertions is present
+   at that coordinate.
+8. Given the constructed buffer contents for node 0 created in step 6, it
+   should be possible to reach all leaves by applying the insertions or
+   deletions in every node.
