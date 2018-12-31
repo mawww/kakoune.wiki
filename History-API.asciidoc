@@ -7,6 +7,13 @@ This refers to the following issues:
 * https://github.com/mawww/kakoune/issues/2021[Persistent Undo]
 * https://github.com/mawww/kakoune/issues/745[Have an interface for the history tree, document it]
 
+Changes
+-------
+
+* Re-removed history_id.  Since we will need a separate command to set the history data, it can
+  take the new history_id followed by the history node data, so this does not need to be part of
+  the history node data.
+
 Goals
 -----
 
@@ -27,16 +34,9 @@ Nice to have:
 Format
 ------
 
- <history_id>
  <parent0> <timepoint0> <redo_child0> <modification0.0> <modification0.1> <modification0.2>...
  <parent1> <timepoint1> <redo_child1> <modification1.0> <modification1.1>... 
  ...
-
-*history_id* (integer)::
-    The index of the active history node.  When setting history data, we need
-    to know which node is supposed to refer to the current buffer contents for
-    purpose of validation, so we need it to be part of the data we are
-    setting.
 
 *parent<n>* (integer)::
     Index of the parent of node <n>.  The parent of node 0 is `-1`.
@@ -57,7 +57,6 @@ Format
 
 For example:
 
- 1
  -1 1 2018-12-31T11:15:56Z 
  0 2 2018-12-31T11:16:12Z '+|1.2|hello world' '-|2.7|foo'
  1 -1 2018-12-31T11:16:46Z '+|2.2|bar'
@@ -73,8 +72,6 @@ item is a well-formed integer.  We can parse the data in POSIX sh like so:
 [source,sh]
 ----
 eval set -- "$kak_history"
-history_id=$1
-shift
 node=-1
 while [ $# -gt 0 ]; do
   node=$(( node + 1 ))
@@ -115,7 +112,6 @@ unknown tags.
 Validating
 ----------
 
-1. The history ID must refer to a valid node.
 1. The parent of node 0 must be `-1`.
 1. Node 0 must not have any modifications.
 1. The graph must be acyclic with respect to parent pointers.
