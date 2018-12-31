@@ -58,9 +58,10 @@ Format
 For example:
 
  1
- -1 1 2018-12-31T11:15:56Z '+|1.2|hello world' '-|2.7|foo'
- 0 2 2018-12-31T11:16:12Z '+|2.2|bar'
- 1 -1 2018-12-31T11:16:46Z '+|7.16|x'
+ -1 1 2018-12-31T11:15:56Z 
+ 0 2 2018-12-31T11:16:12Z '+|1.2|hello world' '-|2.7|foo'
+ 1 -1 2018-12-31T11:16:46Z '+|2.2|bar'
+ 1 -1 2018-12-31T11:17:03Z '+|7.16|x'
 
 (Quotes are the quotes which might be added by shell expansion, not part of
 the format itself.)
