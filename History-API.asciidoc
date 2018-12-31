@@ -19,6 +19,7 @@ Goals
 5. Allow for plugins to implement Vim's `:earlier`.
 
 Nice to have:
+
 1. Use one variable, allowing history to be replaced with `set-option`.
 2. Have the format be compact, to avoid environment variable limits.
 3. Able to support cursor positions or timestamps for each node in the future.
