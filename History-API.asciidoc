@@ -126,7 +126,8 @@ Validating
    deletable and all deletions should be insertable.  This means that the
    coordinate for each exists and the supplied text for insertions is present
    at that coordinate.
-1. Given the constructed buffer contents for node 0 created in step 6, it
+1. Given the constructed buffer contents for node 0 created in the previous
+   step, it
    should be possible to reach all leaves by applying the insertions or
    deletions in every node.
 
