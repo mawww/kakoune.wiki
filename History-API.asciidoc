@@ -112,18 +112,19 @@ Validating
 
 1. The history ID must refer to a valid node.
 1. The parent of node 0 must be `-1`.
-2. The graph must be acyclic with respect to parent pointers.
-3. The graph must be fully connected; every node must be reachable from the
+1. Node 0 must not have any modifications.
+1. The graph must be acyclic with respect to parent pointers.
+1. The graph must be fully connected; every node must be reachable from the
    root.
-4. Every `redo_child` of an internal node must point to an immediate child
+1. Every `redo_child` of an internal node must point to an immediate child
    node.
-5. Every `redo_child` of a leaf node must be `-1`.
-6. Working backward from the supplied history ID and the current buffer
+1. Every `redo_child` of a leaf node must be `-1`.
+1. Working backward from the supplied history ID and the current buffer
    contents to the root, all modifications which are insertions should be
    deletable and all deletions should be insertable.  This means that the
    coordinate for each exists and the supplied text for insertions is present
    at that coordinate.
-7. Given the constructed buffer contents for node 0 created in step 6, it
+1. Given the constructed buffer contents for node 0 created in step 6, it
    should be possible to reach all leaves by applying the insertions or
    deletions in every node.
 
