@@ -72,6 +72,8 @@ item is a well-formed integer.  We can parse the data in POSIX sh like so:
 [source,sh]
 ----
 eval set -- "$kak_history"
+history_id=$1
+shift
 node=-1
 while [ $# -gt 0 ]; do
   node=$(( node + 1 ))
