@@ -41,7 +41,7 @@ Format
 *parent<n>* (integer)::
     Index of the parent of node <n>.  The parent of node 0 is `-1`.
 
-*timepoint<n>* (ISO-8601 timestamp)::
+*timepoint<n>* (ISO-8601 timestamp in UTC)::
     The time the history node was first committed.
 
 *redo_child<n>* (integer)::
