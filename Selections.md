@@ -61,14 +61,14 @@ def camelcase %{
 # foo-bar → foo_bar
 # foo bar → foo_bar
 def snakecase %{
-  exec '<a-:><a-\;>s-|[a-z][A-Z]<ret>\;a<space><esc>s[-\s]+<ret>c_<esc><a-i>w`'
+  exec '<a-:><a-;>s-|[a-z][A-Z]<ret>;a<space><esc>s[-\s]+<ret>c_<esc><a-i>w`'
 }
 
 # fooBar → foo-bar
 # foo_bar → foo-bar
 # foo bar → foo-bar
 def kebabcase %{
-  exec '<a-:><a-\;>s_|[a-z][A-Z]<ret>\;a<space><esc>s[_\s]+<ret>c-<esc><a-i>w`'
+  exec '<a-:><a-;>s_|[a-z][A-Z]<ret>;a<space><esc>s[_\s]+<ret>c-<esc><a-i>w`'
 }
 ```
 
