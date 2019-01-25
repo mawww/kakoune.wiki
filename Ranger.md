@@ -44,7 +44,7 @@ To reduce typing even more in this workflow, you can use the following kakoune c
 
 ```
 def suspend -params 1 %{ %sh{
-  /usr/bin/kill -SIGTSTP $PPID
+  /usr/bin/kill -SIGTSTP $kak_client_pid
   echo "$1"
 }}
 ```
@@ -57,7 +57,7 @@ What it does, is the same as manually typing `<ctrl-z>` (the first line), gettin
 ```
 def suspend -params 2 %{ %sh{
   nohup sh -c "sleep 0.2; xdotool type '$1'; xdotool key Return" > /dev/null 2>&1 &
-  /usr/bin/kill -SIGTSTP $PPID
+  /usr/bin/kill -SIGTSTP $kak_client_pid
   echo "$2"
 }}
 
