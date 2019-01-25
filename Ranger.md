@@ -69,5 +69,5 @@ map global user r ':suspend "ranger --choosefiles=/tmp/ranger-files &&fg;history
 For those using OSX's window manager, you can change the `nohup` line above to the following:
 
 ```
-  nohup sh -c "sleep 0.1; osascript -e 'tell application \"System Events\" to keystroke \"$1 &&fg\\n\" '" > /dev/null 2>&1 &
+  nohup sh -c "sleep 0.1; osascript -e 'tell application \"System Events\" to keystroke \"$1\\n\" '" > /dev/null 2>&1 &
 ```
