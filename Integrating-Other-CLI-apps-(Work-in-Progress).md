@@ -1,6 +1,8 @@
+Below a screen cast demonstrating a workflow all in one pane.  This is an alternative to existing integrations shipped with kakoune (like ranger), that open tools is separate panes.  This workflow translates very well to using multiple kakoune clients, as you're merely toggling the external tool in whichever client you have focused.
+
 [![asciicast](https://asciinema.org/a/224896.svg)](https://asciinema.org/a/224896)
 
-Presented below is a generalized command `suspend-and-resume` that allows you to background the currently focused kakoune client, launch a cli process of your choosing, and have kakoune resume automatically on exit of said process (optionally doing any follow up work afterwards):
+Below is the generalized command `suspend-and-resume` that makes this possible.  It backgrounds the currently focused kakoune client, launchs a cli process of your choosing, and has kakoune resume automatically on exit of said process (optionally doing any follow up work afterwards):
 
 ```
 def suspend-and-resume \
@@ -48,6 +50,7 @@ This adds a user mode specific to tig, enabling quick access to blame, status, a
 
 ```
 def tig-blame -override -docstring 'Open blame in tig for current file and line' %{
+    # Note here we aren't passing any command on resume of kakoune
     suspend-and-resume "tig blame +%val{cursor_line} %val{buffile}" 
 }
 
