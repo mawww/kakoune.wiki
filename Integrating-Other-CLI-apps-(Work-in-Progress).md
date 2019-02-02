@@ -4,6 +4,8 @@ This usage works well when only one kakoune client is running but becomes cumber
 
 Presented below is a generalized command that allows you to background the currently focused kakoune client, launch a cli process of your choosing, and have kakoune resume automatically on exit of said process (optionally doing any follow up work afterwards):
 
+[![asciicast](https://asciinema.org/a/224896.svg)](https://asciinema.org/a/224896)
+
 ```
 def suspend-and-resume \
     -params 1..2 \
