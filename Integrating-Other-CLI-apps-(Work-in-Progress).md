@@ -54,11 +54,11 @@ def tig-blame -override -docstring 'Open blame in tig for current file and line'
 }
 
 declare-user-mode tig
-map global tig b ':<space>tig-blame<ret>' -docstring 'show blame (with tig)'
-map global tig s ':<space>suspend-and-resume "tig status"<ret>' -docstring 'show git status (with tig)'
-map global tig m ':<space>suspend-and-resume "tig"<ret>' -docstring 'show main view (with tig)'
+map global tig b ': tig-blame<ret>' -docstring 'show blame (with tig)'
+map global tig s ': suspend-and-resume "tig status"<ret>' -docstring 'show git status (with tig)'
+map global tig m ': suspend-and-resume "tig"<ret>' -docstring 'show main view (with tig)'
 
-map global user t ':<space>enter-user-mode tig<ret>' -docstring 'tig commands'
+map global user t ': enter-user-mode tig<ret>' -docstring 'tig commands'
 ```
 
 ## ranger
@@ -79,5 +79,7 @@ def toggle-ranger %{
         "ranger --choosefiles=/tmp/ranger-files-%val{client_pid}" \
         "for-each-line edit /tmp/ranger-files-%val{client_pid}"
 }
+
+map global user r ': toggle-ranger<ret>' -docstring 'select files in ranger'
 ```
 
