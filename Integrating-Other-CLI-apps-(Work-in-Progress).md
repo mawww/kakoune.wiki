@@ -42,5 +42,42 @@ def suspend-and-resume \
     fi
 ```
 
+# Example Integrations
 
+## tig
+
+This adds a user mode specific to tig, enabling quick access to blame, status, and main views (many more are possible).
+
+```
+def tig-blame -override -docstring 'Open blame in tig for current file and line' %{
+    suspend-and-resume "tig blame +%val{cursor_line} %val{buffile}" 
+}
+
+declare-user-mode tig
+map global tig b ':<space>tig-blame<ret>' -docstring 'show blame (with tig)'
+map global tig s ':<space>suspend-and-resume "tig status"<ret>' -docstring 'show git status (with tig)'
+map global tig m ':<space>suspend-and-resume "tig"<ret>' -docstring 'show main view (with tig)'
+
+map global user t ':<space>enter-user-mode tig<ret>' -docstring 'tig commands'
+```
+
+## ranger
+
+```
+def for-each-line \
+    -docstring "for-each-line <command> <path to file>: run command with the value of each line in the file" \
+    -params 2 \
+    %{ evaluate-commands %sh{
+
+    while read f; do
+        printf "$1 $f\n"
+    done < "$2"
+}}
+
+def toggle-ranger %{
+    suspend-and-resume \
+        "ranger --choosefiles=/tmp/ranger-files-%val{client_pid}" \
+        "for-each-line edit /tmp/ranger-files-%val{client_pid}"
+}
+```
 
