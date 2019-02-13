@@ -48,3 +48,4 @@
 * [Shell Scripting](Shell-scripting)
 * [[Manipulating dates with Chronic]]
 * [[Plugin Managers]]
+* [[Integrating Other CLI apps]]
