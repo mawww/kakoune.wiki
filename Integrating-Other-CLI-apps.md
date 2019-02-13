@@ -43,6 +43,8 @@ def suspend-and-resume \
 }}
 ```
 
+One important caveat for this workflow is that your kakoune client needs to be running within an interactive shell process (otherwise backgrounding/foregrounding the kakoune process can't work).  Kakoune's existing terminal integrations launch skip the interactive shell when making a new pane/window/tab, and therefore won't be compatible with this technique.
+
 # Example Integrations with `suspend-and-resume`
 
 ## tig
@@ -84,4 +86,3 @@ def toggle-ranger %{
 
 map global user r ': toggle-ranger<ret>' -docstring 'select files in ranger'
 ```
-
