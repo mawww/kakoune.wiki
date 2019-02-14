@@ -64,7 +64,7 @@ I like bananas but I prefer chocolate
 - select the word `bananas`
 - save this selection to the default mark register (^) with `Z`
 - select the word `chocolate`
-- append the previous selection from the default mark register with `<a-z>`
+- append the previous selection from the default mark register with `<a-z> a`
 - rotate the selections content with `<a-)>` forward or `<a-(>` backward
 
 Note that this approach is not limited to only 2 selections.
