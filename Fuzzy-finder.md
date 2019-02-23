@@ -1,7 +1,7 @@
 ## Find
 
 ``` kak
-def find -params 1 -shell-candidates %{ find -type f } %{ edit %arg{1} }
+def find -params 1 -shell-script-candidates %{ find -type f } %{ edit %arg{1} }
 ```
 
 ## Recursive file search under `%opt{path}` option
@@ -66,7 +66,7 @@ map -docstring "file" global goto 'f' '<esc>: find %val{selection}<ret>'
 ## Git
 
 ``` kak
-def git-edit -params 1 -shell-candidates %{ git ls-files } %{ edit %arg{1} }
+def git-edit -params 1 -shell-script-candidates %{ git ls-files } %{ edit %arg{1} }
 ```
 
 ## FZF
