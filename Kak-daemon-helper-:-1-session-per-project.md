@@ -1,4 +1,4 @@
-As stated in the documentation one can run kakoune in deamon mode using the following command:
+As stated in the documentation one can run kakoune in daemon mode using the following command:
 
 ```sh
 kak -d -s <session-name>
@@ -16,7 +16,7 @@ and to connect to the socket of an existing session:
 kak -c <session-name>
 ```
 
-personally I like to create a separate deamon process for each code repository / project I'm working on so I created the following binstub that can be placed in your $PATH (or turned into a shell function). The behaviour is pretty straightforward.
+personally I like to create a separate daemon process for each code repository / project I'm working on so I created the following binstub that can be placed in your $PATH (or turned into a shell function). The behaviour is pretty straightforward.
 
 ```sh
 #!/bin/bash 
