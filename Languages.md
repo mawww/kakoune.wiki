@@ -7,7 +7,7 @@ This encompass such common operations as highlighting, indenting, tagging, build
 - *Name*: points to the source file of the related kak script.
 - *Alt File*: the script creates an `alt` command to switch between related buffers, for example switching between `.c` and `.h` files in **C**.
 - *lintcmd*: the language can be [linted](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak) by this command external tool
-- *formatcmd*: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc):
+- *formatcmd*: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/tools/formatter.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc):
 
 ```kak
 hook global WinSetOption filetype=rust %{
