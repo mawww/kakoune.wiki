@@ -135,7 +135,7 @@ use the new command `gc` followed by a move or a text-object to add comments.
 
 #### kakoune usage
 
-use the [builtin commands](https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak) `comment-block` and `comment-line`.
+use the [builtin commands](https://github.com/mawww/kakoune/blob/master/rc/tools/comment.kak) `comment-block` and `comment-line`.
 
 
 ## syntastic
