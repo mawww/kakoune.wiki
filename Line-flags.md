@@ -2,12 +2,12 @@ Line flags are information optionally displayed in new columns on the left of th
 
 Line numbers belong to this category of UI gutter widgets. To enable them in your `kakrc`:
 
-```kak 
+```kak
 add-highlighter global/ number-lines
 ```
 
-Line flags can also provide valuable contextual data ; when using [git-tools.kak](https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak) and triggering the `git blame` command, the name and date of the last commit of each lines will be displayed in an extra column on the left.
-When using [lint.kak](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak), errors (in red) and warnings (in yellow) indicators will also be added to another extra column on the left.
+Line flags can also provide valuable contextual data ; when using [git-tools.kak](https://github.com/mawww/kakoune/blob/master/rc/tools/git.kak) and triggering the `git blame` command, the name and date of the last commit of each lines will be displayed in an extra column on the left.
+When using [lint.kak](https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak), errors (in red) and warnings (in yellow) indicators will also be added to another extra column on the left.
 
 Good news is, you can also create your own line flags. Let's have a look at the following snippet:
 
@@ -21,6 +21,7 @@ define-command display-flags %{
 ```
 
 Here's what's going on line by line:
+
 - `define-command display-flags`: we encapsulate our logic in a new command to call it manually later `:display-flags`.
 - `declare-option line-specs my_flags`: we declare a new empty option called `my_flags` of type `line-specs`. This type forces us to respect a specific format explained below.
 - `set-face MyFlags white,blue`: we create a new face with a white foreground and blue background. It means that the whole new column will be styled like this. Each line can then refine its style individually. A less intrusive choice could be `set-face MyFlags default`
@@ -34,5 +35,3 @@ Previous to this [commit](https://github.com/mawww/kakoune/commit/c4db46b58b3bd4
 ### Examples
 
 This feature is used in [kakoune-palette](https://github.com/Delapouite/kakoune-palette)
-
-
