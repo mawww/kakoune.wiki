@@ -10,7 +10,7 @@ See [the highlighter documentation](https://github.com/mawww/kakoune/blob/master
 
 ## Automatically break lines at a fixed width
 
-The [autowrap script](https://github.com/mawww/kakoune/blob/master/rc/base/autowrap.kak) included with Kakoune will automatically insert newline characters as you type. To turn it on, use the `autowrap-enable` command:
+The [autowrap script](https://github.com/mawww/kakoune/blob/master/rc/tools/autowrap.kak) included with Kakoune will automatically insert newline characters as you type. To turn it on, use the `autowrap-enable` command:
 
 ```kak
 hook global WinSetOption filetype=mail %{
@@ -34,7 +34,7 @@ Note that this wraps to the value of the `autowrap_column` option, so you can mi
 ## See also
 
 - [[Indentation and Tabulation|Indentation-and-Tabulation]]
-- [rc/formatter.kak](https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak)
-- [fold command](https://en.wikipedia.org/wiki/Fold_(Unix))
-- [fmt command](https://en.wikipedia.org/wiki/Fmt_(Unix))
+- [rc/formatter.kak](https://github.com/mawww/kakoune/blob/master/rc/tools/formatter.kak)
+- [fold command](<https://en.wikipedia.org/wiki/Fold_(Unix)>)
+- [fmt command](<https://en.wikipedia.org/wiki/Fmt_(Unix)>)
 - [par command](http://www.nicemice.net/par/)
