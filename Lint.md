@@ -1,10 +1,10 @@
-A [**lint.kak**](https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak) rc script is provided by default in kakoune.
+A [**lint.kak**](https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak) rc script is provided by default in kakoune.
 
 Its goal is to run an external linter program asynchronously and to display useful feedback:
 
 - In a new `*lint-output*` buffer it will list the current diagnostic.
-- In the *gutter column* it will add red or yellow flags on each line needing your attention.
-- Inline infoboxes will display messages about the issue where it's relevant. 
+- In the _gutter column_ it will add red or yellow flags on each line needing your attention.
+- Inline infoboxes will display messages about the issue where it's relevant.
 
 The `lint.kak` script offers the following commands:
 
@@ -48,18 +48,23 @@ in this case we're setting [eslint](http://eslint.org/) as our `lintcmd`. In ord
 that can be digested by kakoune, we need to specify a [custom formatter](https://github.com/Delapouite/eslint-formatter-kakoune).
 
 # Pylint
+
 To use pylint, add follow code in kakrc
+
 ```
 hook global WinSetOption filetype=python %{
     set global lintcmd kak_pylint
     lint-enable
 }
 ```
+
 and then put the follow file in your path
+
 ```
 cat kak_pylint
 #!/bin/sh
 pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn $1 |
     awk '{split($0,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
 ```
+
 make it executable: chmod +x kak_pylint
