@@ -5,6 +5,7 @@ Welcome to the kakoune wiki!
 It offers extra knowledge complementing common topics covered in the [README](https://github.com/mawww/kakoune/blob/master/README.asciidoc) and in the [official kakoune doc](https://github.com/mawww/kakoune/tree/master/doc). So be sure to read those documents beforehand.
 
 If you need more help, don't hesitate to ask on:
+
 - [freenode IRC `#kakoune`](https://webchat.freenode.net/?channels=kakoune)
 - [discuss (forum / mailing list)](https://discuss.kakoune.com/)
 - https://www.reddit.com/r/kakoune/
@@ -67,7 +68,7 @@ Tips to customize the way kakoune looks in the terminal
 
 ## Supported tools in `rc` dir
 
-For the meaning the content of the *Clients* column below, see [[use kakoune as an IDE|IDE]]
+For the meaning the content of the _Clients_ column below, see [[use kakoune as an IDE|IDE]]
 
 <table><thead><tr>
 <th>Name</th>
@@ -78,7 +79,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr></thead><tbody>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/comment.kak">comment</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/comment.kak">comment</a></td>
 <td>comment-block, comment-line</td>
 <td></td>
 <td></td>
@@ -86,7 +87,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/clang.kak">clang</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/clang.kak">clang</a></td>
 <td>clang-parse, clang-complete, clang-enable-autocomplete, clang-enable-diagnostics, clang-diagnostics-next</td>
 <td></td>
 <td><a href="https://clang.llvm.org/">https://clang.llvm.org</a></td>
@@ -102,7 +103,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/doc.kak">doc</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/doc.kak">doc</a></td>
 <td>doc</td>
 <td>docsclient</td>
 <td></td>
@@ -110,7 +111,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/editorconfig.kak">editorconfig</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/editorconfig.kak">editorconfig</a></td>
 <td>editorconfig-load</td>
 <td></td>
 <td><a href="http://editorconfig.org">http://editorconfig.org</a></td>
@@ -118,7 +119,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/formatter.kak">format</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/formatter.kak">format</a></td>
 <td>format</td>
 <td></td>
 <td></td>
@@ -126,7 +127,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/git-tools.kak">git</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/git-tools.kak">git</a></td>
 <td>git</td>
 <td>docsclient</td>
 <td><a href="https://git-scm.com">https://git-scm.com</a></td>
@@ -134,7 +135,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/go-tools.kak">go</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/go/go-tools.kak">go</a></td>
 <td>go-complete, go-enable-autocomplete, go-disable-autocomplete, go-doc-info, go-print-signature, go-jump, go-share-selection</td>
 <td>jumpclient</td>
 <td><a href="https://github.com/nsf/gocode">https://github.com/nsf/gocode</a></td>
@@ -142,7 +143,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/grep.kak">grep</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/grep.kak">grep</a></td>
 <td>grep, grep-previous-match, grep-next-match</td>
 <td>jumpclient, toolsclient</td>
 <td></td>
@@ -150,7 +151,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/iterm.kak">iterm</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/windowing/iterm.kak">iterm</a></td>
 <td>iterm-new-vertical, iterm-new-horizontal, iterm-new-tab, iterm-new-window, iterm-focus</td>
 <td></td>
 <td><a href="https://www.iterm2.com">https://www.iterm2.com</a></td>
@@ -158,7 +159,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/jedi.kak">jedi</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/python/jedi.kak">jedi</a></td>
 <td>jedi-complete, jedi-enable-autocomplete, jedi-disable-autocomplete</td>
 <td></td>
 <td><a href="https://github.com/davidhalter/jedi">https://github.com/davidhalter/jedi</a></td>
@@ -174,7 +175,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/make.kak">make</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/make.kak">make</a></td>
 <td>make, make-prev, make-next</td>
 <td>jumpclient, toolsclient</td>
 <td></td>
@@ -182,7 +183,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/core/man.kak">man</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/man.kak">man</a></td>
 <td>man</td>
 <td>docsclient</td>
 <td></td>
@@ -190,7 +191,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/racer.kak">racer</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/rust/racer.kak">racer</a></td>
 <td>racer-complete, racer-enable-autocomplete, racer-disable-autocomplete</td>
 <td></td>
 <td><a href="https://github.com/racer-rust/racer">https://github.com/racer-rust/racer</a></td>
@@ -198,7 +199,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/ranger.kak">ranger</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/ranger.kak">ranger</a></td>
 <td>ranger</td>
 <td></td>
 <td><a href="https://github.com/ranger/ranger">https://github.com/ranger/ranger</a></td>
