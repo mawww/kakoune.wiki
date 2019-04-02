@@ -7,7 +7,6 @@
 - [FIXME/TODO/XXX keywords](#fixmetodoxxx-keywords)
 - [Faces](#faces)
 
-
 ## Highlighters
 
 Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/pages/highlighters.asciidoc) file.
@@ -31,7 +30,6 @@ addhl ranges foo                     # use this option as the parameter
 set buffer foo '2:3.1,3.10|blue'     # update the option to trigger changes
 ```
 
-
 ## Volatile highlighting
 
 ### Extensions
@@ -46,13 +44,13 @@ The highlighting gives useful visual feedback for what your operation actually c
 
 First add a `search` face. Here, it will emphasis the searched word in bold and italic without changing the foreground or background colors:
 
-``` kak
+```kak
 set-face global search +bi
 ```
 
 Then enable search highlighting. Dynregex is plugged on the content of the search register `/`:
 
-``` kak
+```kak
 add-highlighter global/search dynregex '%reg{/}' 0:search
 ```
 
@@ -72,9 +70,10 @@ If you want a visual hint about code that exceeds a given width, try the `column
 add-highlighter global/ column '%opt{autowrap_column}' default,red
 ```
 
-...highlights the column named by the `autowrap_column` option with a red background, and will automatically move as the option is updated. The `autowrap_column` option is used by [the autowrap script](https://github.com/mawww/kakoune/blob/master/rc/base/autowrap.kak) what column to wrap to, but even if you don't use autowrap's functionality, it's a good place to record the buffer's wrapping column so other wrapping and formatting hooks can find it.
+...highlights the column named by the `autowrap_column` option with a red background, and will automatically move as the option is updated. The `autowrap_column` option is used by [the autowrap script](https://github.com/mawww/kakoune/blob/master/rc/tools/autowrap.kak) what column to wrap to, but even if you don't use autowrap's functionality, it's a good place to record the buffer's wrapping column so other wrapping and formatting hooks can find it.
 
 ## FIXME/TODO/XXX keywords
+
 Source the following script in your `kakrc`: [comnotes.kak](https://github.com/lenormf/kakoune-extra/blob/master/comnotes.kak). It will display the word "FIXME"/"TODO"/"XXX" in bold and reversed.
 
 ## Faces
