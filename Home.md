@@ -94,7 +94,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/ctags.kak">ctags</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/ctags.kak">ctags</a></td>
 <td>tag, tag-complete, ctags-funcinfo, ctags-enable-autoinfo, ctags-generate, update-tags</td>
 <td></td>
 <td><a href="https://ctags.io">https://ctags.io</a></td>
@@ -166,7 +166,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/lint.kak">lint</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak">lint</a></td>
 <td>lint, lint-enable, lint-disable, lint-prev, lint-next</td>
 <td></td>
 <td></td>
@@ -206,7 +206,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/spell.kak">spell</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/spell.kak">spell</a></td>
 <td>spell, spell-next, spell-replace</td>
 <td></td>
 <td></td>
@@ -214,7 +214,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/tmux.kak">tmux</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/windowing/tmux.kak">tmux</a></td>
 <td>tmux-new-vertical, tmux-new-horizontal, tmux-new-window, tmux-focus</td>
 <td></td>
 <td><a href="https://github.com/tmux/tmux">https://github.com/tmux/tmux</a></td>
@@ -222,7 +222,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/tmux-repl.kak">tmux-repl</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/windowing/repl/tmux.kak">tmux-repl</a></td>
 <td>tmux-repl-vertical, tmux-repl-horizontal, tmux-repl-window</td>
 <td></td>
 <td></td>
@@ -230,7 +230,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/base/x11.kak">x11</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/windowing/x11.kak">x11</a></td>
 <td>x11-new, x11-focus</td>
 <td></td>
 <td></td>
@@ -238,7 +238,7 @@ For the meaning the content of the *Clients* column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/extra/x11-repl.kak">x11-repl</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/windowing/repl/x11.kak">x11-repl</a></td>
 <td>x11-repl, x11-send-text</td>
 <td></td>
 <td></td>
