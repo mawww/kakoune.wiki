@@ -68,3 +68,14 @@ pylint --msg-template='{path}:{line:}:{column}: {category}: {msg}' -rn -sn $1 |
 ```
 
 make it executable: chmod +x kak_pylint
+
+# PHP
+
+```
+#lint https://github.com/mawww/kakoune/issues/2828
+hook global WinSetOption filetype=php %{
+    set window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
+    set window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
+    lint-enable
+}
+```
