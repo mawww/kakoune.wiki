@@ -4,6 +4,12 @@
 map global user a '*%s<ret>' -docstring 'select all'
 ```
 
+#### Explanation
+
+- `*` puts the content of the main selection in the search register `/`
+- `%` selects the whole buffer
+- `s` opens a prompt waiting for a regex which will be used to make sub-selections. If nothing is entered and the prompt is validated with `<ret>`, the content of the search register is used by default.
+
 ### How to make `x` select lines downward and `X` select lines upward?
 
 [more here](https://github.com/mawww/kakoune/issues/1285)
