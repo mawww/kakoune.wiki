@@ -18,8 +18,12 @@ map global normal <c-a> ':inc %val{count} +<ret>'
 map global normal <c-x> ':inc %val{count} -<ret>'
 ```
 
+See plugin https://gitlab.com/Screwtapello/kakoune-inc-dec
+
 ## Creating a quick math prompt
 
 ```
 map global normal = ':prompt math: %{exec "a%val{text}<lt>esc>|bc<lt>ret>"}<ret>'
 ```
+
+See plugin https://github.com/alexherbo2/bc.kak
