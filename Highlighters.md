@@ -25,9 +25,9 @@ addhl column 6 PrimaryCursor # all chars in column 6 will be the same face than 
 #### ranges
 
 ```
-decl range-specs foo '1:3.1,3.4|red' # declare an option called foo, of type range-specs
-addhl ranges foo                     # use this option as the parameter
-set buffer foo '2:3.1,3.10|blue'     # update the option to trigger changes
+declare-option range-specs foo                          # declare an option called foo, of type range-specs
+add-highlighter window/ ranges foo                      # use this option as the parameter
+set-option buffer foo %val{timestamp} '2:3.1,3.10|blue' # update the option to trigger changes
 ```
 
 ## Volatile highlighting
