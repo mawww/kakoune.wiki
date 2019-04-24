@@ -79,3 +79,16 @@ hook global WinSetOption filetype=php %{
     lint-enable
 }
 ```
+
+# JavaScript eslint
+
+The formatcmd only works with the formatter patch in https://github.com/mawww/kakoune/pull/2336 . The lintcmd on the other hand I've only tested vanilla. `npm i -g eslint-formatter-kakoune`
+
+```kak
+hook global WinSetOption filetype=javascript %{
+    set window lintcmd 'run() { cat "$1" | eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
+    set window formatcmd '(eslint -c .eslintrc.js --fix "$format_file_in" || true) >/dev/null 2>&1; cat "$format_file_in" > "$format_file_out"'
+    alias window fix format2 # the patched version, renamed to `format2`.
+    lint-enable
+}
+```
