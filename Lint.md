@@ -32,7 +32,7 @@ The output returned by this command is expected to comply with the following for
     str lintcmd
 ```
 
-as stated above, you need to set the `lintcmd` option with a linter that output a certain log format.
+as stated above, you need to set the `lintcmd` option with a linter that output a certain log format *on stdout*. If messages are printed on *stderr*, they won't get read by kakoune.
 
 You can use different linters for each different languages. For instance with JavaScript, you can put
 the following snippet in your `kakrc`:
