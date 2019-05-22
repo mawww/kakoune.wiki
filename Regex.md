@@ -7,8 +7,7 @@ In kakoune, many prompts or commands require a regex:
 - not keep `<a-K>`
 - …
 
-As stated in the README, the regex syntax supported is the Perl syntax currently provided
-by Boost: [Perl Regular Expression Syntax](http://www.boost.org/doc/libs/release/libs/regex/doc/html/boost_regex/syntax/perl_syntax.html).
+The regex engine used by kakoune is a custom one, based on an ECMAScript standard. More info [in the documentation](https://github.com/mawww/kakoune/blob/master/doc/pages/regex.asciidoc)
 
 This page lists common patterns you may need to better express your intent.
 
