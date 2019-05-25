@@ -92,3 +92,14 @@ hook global WinSetOption filetype=javascript %{
     lint-enable
 }
 ```
+
+# Ruby Rubocop
+
+When using Ruby version management, it might be convenient to set link to [rubocop](https://github.com/rubocop-hq/rubocop) in `/usr/local/bin/` like so `sudo ln -s path/to/rubocop /usr/local/bin/rubocop`. If using [rvm](https://rvm.io/), use `wrappers` folder to locate rubocop binary: `~/.rvm/gems/ruby-x.x.x/wrappers/rubocop`
+
+```kak
+hook global WinSetOption filetype=ruby %{
+    set-option window lintcmd 'run() { cat "$1" | /usr/local/bin/rubocop -s "$kak_buffile"; } && run '
+    set-option window formatcmd '/usr/local/bin/rubocop -a "$kak_buffile"'
+}
+```
