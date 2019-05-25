@@ -101,5 +101,6 @@ When using Ruby version management, it might be convenient to set link to [ruboc
 hook global WinSetOption filetype=ruby %{
     set-option window lintcmd 'run() { cat "$1" | /usr/local/bin/rubocop -s "$kak_buffile"; } && run '
     set-option window formatcmd '/usr/local/bin/rubocop -a "$kak_buffile"'
+    lint-enable
 }
 ```
