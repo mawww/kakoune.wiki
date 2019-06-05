@@ -87,7 +87,8 @@ The formatcmd only works with the formatter patch in https://github.com/mawww/ka
 ```kak
 hook global WinSetOption filetype=javascript %{
     set window lintcmd 'run() { cat "$1" | eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
-    set window formatcmd '(eslint -c .eslintrc.js --fix "$format_file_in" || true) >/dev/null 2>&1; cat "$format_file_in" > "$format_file_out"'
+    # using npx to run local eslint over global
+    set window formatcmd 'npx eslint --fix "$format_file_in" -c .eslintrc* || true && cat "$format_file_in" > "$format_file_out"'
     alias window fix format2 # the patched version, renamed to `format2`.
     lint-enable
 }
