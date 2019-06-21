@@ -4,6 +4,8 @@ If your kak panes are from the same session (either created through `:new` or ex
 # Using the System Clipboard
 You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/index.php/Clipboard) like `xsel`, `xclip` or `pbcopy`/`pbpaste` ([macOS](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/man1/pbcopy.1.html)). See [xsel vs xclip](https://askubuntu.com/questions/705620/xclip-vs-xsel#705658).
 
+On OS X, you can also use [osxsnarf](https://github.com/eraserhd/osxsnarf).  This is a bit more complicated, but has the advantage that you can forward your clipboard access to other (not necessarily OS X) machines.  In this case, the commands are `9 9p write snarf/snarf` and `9 9p read snarf/snarf`.
+
 ## To yank (copy)
 `<a-|> xsel --input --clipboard <ret>`
 
@@ -45,3 +47,4 @@ Therefore you can add the following mappings:
 If the content of the register you're about to paste ends with a new line char `\n`, the `p` command effect will be transformed from a `InputMode::Append` to `InsertMode::InsertAtNextLineBegin` meanwhile a `P` command effect will be transformed from a `InputMode::Insert` to `InsertMode::InsertAtLineBegin`.
 
 There's no easy way to avoid this behavior. So use the `_` trim command before yanking a line you need to be pasted on the same line than your target.
+
