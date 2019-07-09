@@ -1,6 +1,6 @@
 You can put the following line in your kakrc:
 ```
-hook global BufCreate .* %{editorconfig-load}
+hook global WinCreate .* %{editorconfig-load}
 ```
 That will set options from editor config for every file you open in Kakoune.
 
