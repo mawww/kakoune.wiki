@@ -156,3 +156,6 @@ hook global WinSetOption filetype=rust %{
 - [typescript](https://github.com/atomrc/kakoune-typescript)
 - [crystal](https://gitlab.com/notramo/crystal.kak)
 - [elvish](https://gitlab.com/notramo/elvish.kak)
+- [Context Free Art (CFDG)](https://github.com/TeddyDD/kakoune-cfdg)
+- [Mint](https://github.com/TeddyDD/kakoune-mint)
+- [Pixilang](https://github.com/TeddyDD/kakoune-pixilang)
