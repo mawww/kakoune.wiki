@@ -99,6 +99,9 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/moon.kak">MoonScript</a></th>
 <td>✔</td><td></td><td></td></tr>
 
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/nim.kak">Nim</a></th>
+<td></td><td></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ocaml.kak">Ocaml</a></th>
 <td></td><td><a href="https://github.com/OCamlPro/ocp-indent">ocp-indent</a></td><td></td></tr>
 
