@@ -105,6 +105,22 @@ They let you register commands to be executed when certain events arise.
 
 To temporarily disable hooks for a given command, press `\` key in normal mode. A [no-hooks] flag will appear in the status line.
 
+## Whichwrap
+Vim default [whichwrap](https://vim.fandom.com/wiki/Automatically_wrap_left_and_right) does not exist in Kakoune but is easily programmable with hooks on the move command:
+```
+hook global NormalKey h %{
+    try %{
+        execute-keys <a-k>$<ret> l
+    }
+}
+
+hook global NormalKey l %{
+    try %{
+        execute-keys <a-k>^<ret>h
+    }
+}
+```
+
 ## Marks
 
 The `z` key is used to deal with marks (it's used for folding commands in vim). In kakoune marks are tightly related to `registers`, i.e. when you want to set the `a` mark the current selections coordinates are stored in the `a` register.
