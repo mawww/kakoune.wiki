@@ -44,6 +44,6 @@ So to recap the couple `u` and `U` lets you move backward and forward in the las
 
 ## UI and scripting
 
-You can know your position in the tree by looking at the status bar after pressing `<a-u>` or `<a-U>`. The message `moved to change #3 (11)` indicates that your currently on the history node `3` on a total of `11`.
+You can know your position in the tree by looking at the status bar after pressing `<a-u>` or `<a-U>`. The message `moved to change #3 (11)` indicates that you are currently on the history node `3` on a total of `11`.
 
 While scripting you have access to the `$kak_history_id`
