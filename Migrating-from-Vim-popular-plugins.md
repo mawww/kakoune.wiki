@@ -100,7 +100,7 @@ By adding this plugin, every time you yank something, like a text-object, it wil
 
 #### kakoune usage
 
-This is in kakoune's DNA to always highlight the current selections, so there's no surprise. It always match your expectations.
+It is in kakoune's DNA to always highlight the current selections, so there's no surprise. It always matches your expectations.
 
 ## vim-textobj-entire
 
