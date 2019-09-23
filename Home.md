@@ -33,6 +33,7 @@ If you need more help, don't hesitate to ask on:
 - [[Indentation & Tabulation|Indentation-and-Tabulation]] — tabs vs spaces
 - [[Wrapping|Wrapping]] — stop at 80chars
 - [[Selections|Selections]] — derived text manipulation primitives
+- [[Selections Combinations|Selections-Combinations]] — discover `<a-z>` and `<a-Z>`
 - [[Regex|Regex]] — expressions used in prompt, for searching, splitting, filtering…
 - [[Undo tree|Undo-tree]] — navigate through history
 - [[Increment and Decrement|Increment-and-Decrement]]
