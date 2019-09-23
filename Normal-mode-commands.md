@@ -22,7 +22,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>B</th><td>extend to previous word start</td><td>extend to previous WORD start</td><td/><td></td></tr>
 <tr><th>c</th><td>change selected text</td><td>change selected text without yanking</td><td/><td>window center</td></tr>
 <tr><th>C</th><td>copy selection on next lines</td><td>copy selection on previous lines</td><td/><td></td></tr>
-<tr><th>d</th><td>erase selected text</td><td>erase selected text without yanking</td>scroll one half page down<td/><td></td></tr>
+<tr><th>d</th><td>erase selected text</td><td>erase selected text without yanking</td><td>scroll one half page down</td><td></td></tr>
 <tr><th>D</th><td></td><td/><td/><td></td></tr>
 <tr><th>e</th><td>select to next word end</td><td>select to next WORD end</td><td/><td>buffer end</td></tr>
 <tr><th>E</th><td>extend to next word end</td><td>extend to next WORD end</td><td/><td></td></tr>
@@ -56,7 +56,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>S</th><td>split selected text on regex matches</td><td>select first and last characters of each selections</td><td/><td></td></tr>
 <tr><th>t</th><td>select to next character</td><td>select to previous character</td><td/><td>window top</td></tr>
 <tr><th>T</th><td>extend to next character</td><td>extend to previous character</td><td/><td></td></tr>
-<tr><th>u</th><td>undo</td><td>move backward in history</td>scroll one half page up<td/><td></td></tr>
+<tr><th>u</th><td>undo</td><td>move backward in history</td><td>scroll one half page up</td><td></td></tr>
 <tr><th>U</th><td>redo</td><td>move forward in history</td><td/><td></td></tr>
 <tr><th>v</th><td>manipulate view</td><td/><td/><td></td></tr>
 <tr><th>V</th><td>lock view mode</td><td/><td/><td></td></tr>
