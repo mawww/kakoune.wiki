@@ -98,6 +98,16 @@ stop when you see the selection is good), or 5 hits on w to select the
 5th word from current cursor (similarly, just stop when the word
 selected it the one you want).
 
+## Smarttab, expandtab and noexpandtab
+
+You can use [smarttab.kak](https://github.com/andreyorst/smarttab.kak) plugin. It provides these commands to toggle different policies when using <kbd>Tab</kbd> and <kbd>></kbd> keys: 
+- `noexpandtab` - use `tab` for everything.  
+  <kbd>Tab</kbd> will insert `\t` character, and <kbd>></kbd> will use `\t` character when indenting. Aligning cursors with <kbd>&</kbd> uses `\t` character.
+- `expandtab` - use `space` for everything.  
+  <kbd>Tab</kbd> will insert `%opt{tabstop}` amount of spaces, and <kbd>></kbd> will indent with spaces.
+- `smarttab` - indent with `tab`, align with `space`.  
+  <kbd>Tab</kbd> will insert `\t` character if your cursor is inside indentation area, e.g. before any non-whitespace character, and insert spaces if cursor is after any non-whitespace character. Aligning cursors with <kbd>&</kbd> uses `space`.
+
 ## Autocmd
 
 Vim's `autocmd`s equivalent in Kakoune terms are [hooks](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc).
