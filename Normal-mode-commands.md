@@ -66,15 +66,15 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>X</th><td>extend line</td><td>crop selections to whole lines</td><td/><td></td></tr>
 <tr><th>y</th><td>yank selected text</td><td/><td/><td></td></tr>
 <tr><th>Y</th><td></td><td/><td/><td></td></tr>
-<tr><th>z</th><td>restore selections</td><td>combine selections from register</td><td/><td></td></tr>
-<tr><th>Z</th><td>save selections</td><td>combine selections to register</td><td/><td></td></tr>
+<tr><th>z</th><td>restore selections</td><td>[[combine selections from register|Selections-Combinations]]</td><td/><td></td></tr>
+<tr><th>Z</th><td>save selections</td><td>[[combine selections to register|Selections-Combinations]]</td><td/><td></td></tr>
 
 <tr><th colspan="5">external shell commands</th></tr>
 <tr><th>!</th><td>insert command output</td><td>append command output</td><td/><td></td></tr>
 <tr><th>$</th><td>pipe each selection through shell command and keep the ones whose command succeed</td><td/><td/><td></td></tr>
 <tr><th>|</th><td>pipe each selection through filter and replace with output</td><td>pipe each selection through command and ignore output</td><td/><td></td></tr>
 
-<tr><th colspan="5">align / indent</th></tr>
+<tr><th colspan="5">[[align / indent|Indentation-and-Tabulation]]</th></tr>
 <tr><th>&amp;</th><td>align cursors</td><td>copy indentation</td><td/><td></td></tr>
 <tr><th>@</th><td>convert tabs to spaces</td><td>convert spaces to tabs</td><td/><td></td></tr>
 <tr><th>&lt;</th><td>deindent</td><td>deindent, not including incomplete indent</td><td/><td></td></tr>
@@ -131,6 +131,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
 <tr><th>Return</th><td></td><td/><td/><td></td></tr>
+<tr><th>Tab</th><td>often interpreted as ctrl+i</td><td/><td/><td></td></tr>
 
 </tbody></table>
 
