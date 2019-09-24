@@ -64,3 +64,4 @@ You can use [smarttab.kak](https://github.com/andreyorst/smarttab.kak) plugin. I
 ## See also
 
 - [[Wrapping|Wrapping]]
+- [Audoedit](https://github.com/mawww/kakoune/blob/master/doc/autoedit.asciidoc)
