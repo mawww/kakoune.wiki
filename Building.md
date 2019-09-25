@@ -24,7 +24,8 @@ env LD_LIBRARY_PATH=$LIBRARY_PATH ./kak
 
 ### Building using a gcc container
 On my debian stretch VM I am unable to install gcc v7. This uses an official docker image for gcc to build the binary then install it on the host.
-```dir=/usr/local/lib/kakoune
+```sh
+dir=/usr/local/lib/kakoune
 docker run --rm -v /tmp:/out gcc:7.3 bash -c \
     "set -x \
     && git clone https://github.com/mawww/kakoune.git \
