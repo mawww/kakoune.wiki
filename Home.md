@@ -81,7 +81,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/comment.kak">comment</a></td>
-<td>comment-block, comment-line</td>
+<td>comment-block, comment-line, align-selections-left</td>
 <td></td>
 <td></td>
 <td></td>
