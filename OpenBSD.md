@@ -10,9 +10,8 @@ CXX=clang++ gmake
 After building Kakoune you can install it as root:
 
 ```
-su
 cd kakoune/src
-gmake install
+doas gmake install
 ```
 
 ## Depenpencies
@@ -29,3 +28,15 @@ exec @ARGV;
 ```
 
 Make this script executable using `chmod +x "$HOME/bin/setsid"` and make sure `$HOME/bin` is included in your `$PATH`.
+
+# Debugging
+```
+# Build with debugging symbols:
+CXX=clang++ gmake debug=yes
+doas gmake install
+
+# Start Kakoune as usual and prepare the problem you'll debug.
+# Make sure you have the `gdb` package installed. It provides `egdb`.
+# Then find the PID of the Kakoune process and start gdb with it:
+doas egdb /usr/local/bin/kak 2514
+```
