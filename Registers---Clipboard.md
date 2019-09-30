@@ -37,10 +37,10 @@ Therefore you can add the following mappings:
 `map global user p '<a-!>xsel --output --clipboard<ret>'`
 
 ## How to use it now
-* y/d - yank/delete using internal clipboard AND system clipboard at once
-* p   - paste from internal clipboard
-* <,p> - paste after from system clipboard (, is default for user mode)
-* <,P> - paste before from system clipboard (, is default for user mode)
+* `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
+* `p`   - paste from internal clipboard
+* `,p` - paste after from system clipboard (, is default for user mode)
+* `,P` - paste before from system clipboard (, is default for user mode)
 
 ## Linewise vs characterwise
 
@@ -48,3 +48,6 @@ If the content of the register you're about to paste ends with a new line char `
 
 There's no easy way to avoid this behavior. So use the `_` trim command before yanking a line you need to be pasted on the same line than your target.
 
+## Plugins
+
+- https://github.com/lePerdu/kakboard
