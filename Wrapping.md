@@ -34,7 +34,7 @@ Note that this wraps to the value of the `autowrap_column` option, so you can mi
 ## See also
 
 - [[Indentation and Tabulation|Indentation-and-Tabulation]]
-- [rc/formatter.kak](https://github.com/mawww/kakoune/blob/master/rc/tools/formatter.kak)
+- [rc/format.kak](https://github.com/mawww/kakoune/blob/master/rc/tools/format.kak)
 - [fold command](<https://en.wikipedia.org/wiki/Fold_(Unix)>)
 - [fmt command](<https://en.wikipedia.org/wiki/Fmt_(Unix)>)
 - [par command](http://www.nicemice.net/par/)
