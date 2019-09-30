@@ -1,4 +1,4 @@
-GNU Readline is a library that prints a prompt and waits for you to type something and press Enter. It's most famously used by `bash` for command-line editing, but is also used by many other programs like [the PostgreSQL command-line client](https://www.postgresql.org/docs/current/static/install-requirements.html) and [the Python interactive interpreter](https://docs.python.org/3/library/readline.html). Readline (as you might expect, being a GNU project) defaults to and extensively supports [Emacs](https://www.gnu.org/software/emacs/) style keybindings, but also supports very extensive configuration for custom keybindings.
+[GNU Readline](https://en.wikipedia.org/wiki/GNU_Readline) is a library that prints a prompt and waits for you to type something and press Enter. It's most famously used by `bash` for command-line editing, but is also used by many other programs like [the PostgreSQL command-line client](https://www.postgresql.org/docs/current/static/install-requirements.html) and [the Python interactive interpreter](https://docs.python.org/3/library/readline.html). Readline (as you might expect, being a GNU project) defaults to and extensively supports [Emacs](https://www.gnu.org/software/emacs/) style keybindings, but also supports very extensive configuration for custom keybindings.
 
 **Note:** If you want to use Real Kakoune to edit a command-line, you can bind a key to `edit-and-execute-command` (`<c-x><c-e>` in Emacs mode, not bound by default in Vi mode) which opens the current command in `$EDITOR`. For `bash` specifically, there's also the `fc` command.
 
@@ -86,13 +86,13 @@ set keymap vi
 "P": "\C-a\C-xhp"
 ```
 
-# Known problems
+## Known problems
 
 - We emulate Kakoune's selection system on top of Readline's Emacs-style regions. However, Emacs' convention is that the character under the cursor is *not* part of the region, while Kakoune says that the character under the cursor *is* part of the selection. There's probably no good way around that.
 - Readline's standard vi keybindings map `f`, `t`, `F` and `T` all to the same command, `vi-char-search`, which presumably decides what to do based on what key it was bound to. Surprisingly, Kakoune-style `F` and `T` bindings work, but `<a-f>` and `<a-t>` bindings do not.
 - Readline does not highlight the "region", what Kakoune would call the "selection", making this even harder to use than the bugginess would suggest.
 
-# See what mode you are in
+## See what mode you are in
 
 ```
 set show-mode-in-prompt on
@@ -100,3 +100,7 @@ set vi-ins-mode-string \1\e[6 q\2
 set vi-cmd-mode-string \1\e[2 q\2
 ```
 From https://stackoverflow.com/a/42107711/165544
+
+## Plugins
+
+- https://github.com/chambln/kakoune-readline
