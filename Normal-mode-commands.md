@@ -1,7 +1,7 @@
 A list of key and commands for normal mode. Meant to supplement the
  [keymap](https://raw.githubusercontent.com/mawww/kakoune/master/doc/pages/keymap.asciidoc) and [keys doc](https://github.com/mawww/kakoune/raw/master/doc/pages/keys.asciidoc) - especially for people using alternate keyboard layouts.
 
-_By default, the Alt-key doesn’t work in Mac OSX-Terminal. Today I found a simple solution for this problem:
+_By default, the Alt-key doesn’t work in macOS Terminal. Today I found a simple solution for this problem:
 Terminal > Preferences > Settings > Keyboard
 Just check ‘Use option as meta key’ at the bottom and you’re good to go_
 
