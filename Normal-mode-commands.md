@@ -4,9 +4,9 @@ A list of key and commands for normal mode. Meant to supplement the
 _By default, the Alt-key doesn’t work in macOS Terminal. Today I found a simple solution for this problem:
 Terminal > Preferences > Settings > Keyboard
 Just check ‘Use option as meta key’ at the bottom and you’re good to go_
+- [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
 _For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
-- [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
 
 The following keys are free for you to customize: `0`, `D`, `Y`, `'`, `#`, `^`, `-`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
 
