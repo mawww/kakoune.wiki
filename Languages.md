@@ -47,6 +47,9 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elm.kak">elm</a></th>
 <td></td><td><a href="https://github.com/avh4/elm-format">elm-format</a></td><td></td></tr>
 
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/fish.kak">fish</a></th>
+<td></td><td><a href="https://fishshell.com/docs/current/commands.html#fish_indent">fish_indent</a></td><td></td></tr>
+
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/go.kak">Go</a></th>
 <td></td><td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td>
 <td><a href="https://github.com/golang/lint">golint</a></td></tr>
