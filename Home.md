@@ -57,6 +57,7 @@ Tips to customize the way kakoune looks in the terminal
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [[Registers & Clipboard|Registers---Clipboard]] — cut, copy, paste with system
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
+- [[macOS tips|macOS-tips]] — specific to the Apple OS
 - [[Windows tips|Windows-tips]] — specific to the Microsoft OS
 - [[Fuzzy finders|Fuzzy-finder]] — FZF, FASD…
 - [[JSON-RPC UI|JSON-RPC]] — build custom UI
