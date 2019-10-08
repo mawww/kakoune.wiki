@@ -1,15 +1,6 @@
 A list of key and commands for normal mode. Meant to supplement the
  [keymap](https://raw.githubusercontent.com/mawww/kakoune/master/doc/pages/keymap.asciidoc) and [keys doc](https://github.com/mawww/kakoune/raw/master/doc/pages/keys.asciidoc) - especially for people using alternate keyboard layouts.
 
-_By default, the Alt-key doesn’t work in macOS Terminal. Today I found a simple solution for this problem:
-Terminal > Preferences > Settings > Keyboard
-Just check ‘Use option as meta key’ at the bottom and you’re good to go_
-- [Remi Bergma](http://blog.remibergsma.com/2012/01/30/alt-key-aan-de-praat-in-osx-terminal/)
-
-_For iTerm2, you can set the option key as meta by going to iTerm > Preferences > Profile > (Active Profile) > Keys and you can see at the bottom of the pane there are radio choices for the options keys. Use `+Esc` to properly bind as the Alt-key._
-
-_For kitty, see https://sw.kovidgoyal.net/kitty/conf.html#opt-kitty.macos_option_as_alt._
-
 The following keys are free for you to customize: `0`, `D`, `Y`, `'`, `#`, `^`, `-`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
 
 Beware of keys *homonyms* like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
