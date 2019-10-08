@@ -2,7 +2,7 @@ Make use of `$kak_{session,client}` to open files in a client.
 
 The implications are not obvious, but you will be able to open files in the client from where you opened a shell or terminal, using the `:shell` and `:terminal` commands.
 
-[![Kakoune – Open files in specific client (YouTube)](https://img.youtube.com/vi/v_Ffno9wiJ4/0.jpg)](https://youtu.be/v_Ffno9wiJ4)
+[![Kakoune – Open files in specific client](https://img.youtube.com/vi_webp/v_Ffno9wiJ4/maxresdefault.webp)](https://youtu.be/v_Ffno9wiJ4)
 
 See [Kakoune – Open files in specific client (YouTube)](https://youtu.be/v_Ffno9wiJ4).
 
