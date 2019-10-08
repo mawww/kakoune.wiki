@@ -7,7 +7,7 @@ This encompass such common operations as highlighting, indenting, tagging, build
 - _Name_: points to the source file of the related kak script.
 - _Alt File_: the script creates an `alt` command to switch between related buffers, for example switching between `.c` and `.h` files in **C**.
 - _lintcmd_: the language can be [linted](https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak) by this command external tool.
-- _formatcmd_: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/tools/formatter.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc) (note that this hook is [added upstream](https://github.com/mawww/kakoune/commit/ac4ad861ab4ab70369cff6a774ae85e953cf9f69)):
+- _formatcmd_: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/tools/format.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc) (note that this hook is [added upstream](https://github.com/mawww/kakoune/commit/ac4ad861ab4ab70369cff6a774ae85e953cf9f69)):
 
 ```kak
 hook global WinSetOption filetype=rust %{
@@ -26,7 +26,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C & C++</a></th>
-<td>✔</td><td><a href="http://astyle.sourceforge.net/">astyle</a></td><td></td></tr>
+<td>✔</td><td><a href="http://astyle.sourceforge.net/">astyle</a> | <a href="https://www.gnu.org/software/indent/">GNU indent</a></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/clojure.kak">Clojure</a></th>
 <td></td><td></td><td></td></tr>
