@@ -36,6 +36,10 @@ Therefore you can add the following mappings:
 ### Paste after
 `map global user p '<a-!>xsel --output --clipboard<ret>'`
 
+You can replace `xsel --output --clipboard` with:
+- `wl-paste -n` for Wayland's equivalent
+- `pbpaste` for macOS equivalent
+
 ## How to use it now
 * `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
 * `p`   - paste from internal clipboard
