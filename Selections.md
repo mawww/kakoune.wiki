@@ -77,6 +77,7 @@ def kebabcase %{
   exec '<a-:><a-;>s_|[a-z][A-Z]<ret>;a<space><esc>s[_\s]+<ret>c-<esc><a-i>w`'
 }
 ```
+See https://gitlab.com/FlyingWombat/case.kak
 
 ### How to keep selections which have more than 10 chars?
 
@@ -108,7 +109,7 @@ def selection-hull %{
 }
 ```
 
-# How to prepend lines with their number?
+## How to prepend lines with their number?
 
 To go from
 ```
