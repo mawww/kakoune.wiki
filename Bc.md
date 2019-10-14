@@ -1,3 +1,5 @@
+**bc** stands for "basic calculator"
+
 https://en.wikipedia.org/wiki/Bc_(programming_language)
 
 ## Incrementing / decrementing numbers
