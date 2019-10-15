@@ -1,6 +1,7 @@
 Line flags are information optionally displayed in new columns on the left of the screen.
 
-Line numbers belong to this category of UI gutter widgets. To enable them in your `kakrc`:
+Line numbers belong to this category of UI gutter widgets. They are defined as special type of
+[[highlighters|Highlighters]], so to enable them in your `kakrc`:
 
 ```kak
 add-highlighter global/ number-lines
