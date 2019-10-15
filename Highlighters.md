@@ -78,7 +78,7 @@ Source the following script in your `kakrc`: [comnotes.kak](https://github.com/l
 
 ## Faces
 
-Faces can be taken from the `colorscheme` files, which is what is usually done, or directly from the the list of [default faces](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc#L101):
+Faces can be taken from the `colorscheme` files, which is what is usually done, or directly from the the list of [default faces](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc#L155):
 
 **Name, Foreground, Background**
 
@@ -87,6 +87,8 @@ Faces can be taken from the `colorscheme` files, which is what is usually done, 
 - SecondarySelection, Black, Blue,
 - PrimaryCursor, Black, White,
 - SecondaryCursor, Black, White,
+- PrimaryCursorEol, Black, Cyan,
+- SecondaryCursorEol, Black, Cyan,
 - LineNumbers, Default, Default,
 - LineNumberCursor, Default, Default, Reverse,
 - MenuForeground, White, Blue,
