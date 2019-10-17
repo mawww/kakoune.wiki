@@ -134,7 +134,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 
 <tr>
 <td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/format.kak">format</a></td>
-<td>format</td>
+<td>format, format-buffer, format-selections</td>
 <td></td>
 <td></td>
 <td></td>
