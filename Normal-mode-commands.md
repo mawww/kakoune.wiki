@@ -77,7 +77,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>%</th><td>select whole buffer</td><td/><td/><td></td></tr>
 <tr><th>(</th><td>rotate main selection backward</td><td>rotate selections content backward</td><td/><td></td></tr>
 <tr><th>)</th><td>rotate main selection forward</td><td>rotate selections content forward</td><td/><td></td></tr>
-<tr><th>;</th><td>reduce selections to their cursor</td><td>swap cursors and anchors</td><td/><td></td></tr>
+<tr><th>;<br>semicolon</th><td>reduce selections to their cursor</td><td>swap cursors and anchors</td><td/><td></td></tr>
 <tr><th>_</th><td>trim selections</td><td>merge contiguous selections together</td><td/><td></td></tr>
 
 <tr><th colspan="5">search</th></tr>
