@@ -1,4 +1,4 @@
-# Auto closing tags
+# Auto closing tags upon entering '</'
 
 Based on https://github.com/JJK96/kakoune-config/blob/master/autoload/html.kak
 
@@ -11,7 +11,7 @@ define-command -hidden html-auto-close-tag %{
             # Get tag
             execute-keys Z[
             execute-keys -with-maps t
-            execute-keys lt<gt>"ay
+            execute-keys e"ay
             # Paste tag
             execute-keys zh"a<a-p>
             # Close tag
