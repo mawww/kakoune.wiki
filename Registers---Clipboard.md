@@ -6,6 +6,10 @@ You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/ind
 
 On OS X, you can also use [osxsnarf](https://github.com/eraserhd/osxsnarf).  This is a bit more complicated, but has the advantage that you can forward your clipboard access to other (not necessarily OS X) machines.  In this case, the commands are `9 9p write snarf/snarf` and `9 9p read snarf/snarf`.
 
+On Windows, you can use `clip.exe` (in the path by default) to save to system clipboard, e.g. when using WSL. Unfortunately it does not provide the functionality to read from the clipboard.
+
+You can also sync with the paste buffer in tmux with `save-buffer` and `show-buffer` commands, as shown below.
+
 ## To yank (copy)
 `<a-|> xsel --input --clipboard <ret>`
 
@@ -20,8 +24,18 @@ hook global NormalKey y|d|c %{ nop %sh{
 You can replace `xsel --input --clipboard` with:
 - `wl-copy > /dev/null 2>&1 &` for Wayland's equivalent
 - `pbcopy` for macOS equivalent
+- `clip.exe` for Windows
 
 Notice that [xclip will not work using this example](https://github.com/mawww/kakoune/issues/2325).
+
+For tmux, you can use:
+```
+hook global NormalKey y|d|c %{ nop %sh{
+  if [ -n $TMUX ]; then
+    tmux set-buffer "$kak_main_reg_dquote"
+  fi
+}}
+```
 
 ## To paste
 `! xsel --output --clipboard <ret>`
@@ -39,6 +53,7 @@ Therefore you can add the following mappings:
 You can replace `xsel --output --clipboard` with:
 - `wl-paste -n` for Wayland's equivalent
 - `pbpaste` for macOS equivalent
+- `tmux show-buffer` for tmux
 
 ## How to use it now
 * `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
