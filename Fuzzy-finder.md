@@ -1,8 +1,10 @@
 ## Find
 
+You can define the following command to act as a simple fuzzy file picker from the command line:
 ``` kak
 def find -params 1 -shell-script-candidates %{ find -type f } %{ edit %arg{1} }
 ```
+Then `:find ` on the command line will find fuzzy matches to the first argument as you type.
 
 ## Recursive file search under `%opt{path}` option
 
