@@ -91,6 +91,7 @@ Faces can be taken from the `colorscheme` files, which is what is usually done, 
 | SecondaryCursorEol | Black      | Cyan       |           |
 | LineNumbers        | Default    | Default    |           |
 | LineNumberCursor   | Default    | Default    | Reverse   |
+| LineNumbersWrapped | Default    | Default    | Italic    |
 | MenuForeground     | White      | Blue       |           |
 | MenuBackground     | Blue       | White      |           |
 | MenuInfo           | Cyan       | Default    |           |
@@ -105,4 +106,4 @@ Faces can be taken from the `colorscheme` files, which is what is usually done, 
 | MatchingChar       | Default    | Default    | Bold      |
 | BufferPadding      | Blue       | Default    |           |
 | Whitespace         | Default    | Default    |           |
-| WrapMarker         | Blue       | Default    |           |
+| WrapMarker         | Blue       | Default    | FinalFg   |
