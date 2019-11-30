@@ -82,15 +82,29 @@ hook global WinSetOption filetype=php %{
 
 # JavaScript eslint
 
-The formatcmd only works with the formatter patch in https://github.com/mawww/kakoune/pull/2336 . The lintcmd on the other hand I've only tested vanilla. `npm i -g eslint-formatter-kakoune`
+`npm i -g eslint-formatter-kakoune`
 
 ```kak
 hook global WinSetOption filetype=javascript %{
     set window lintcmd 'run() { cat "$1" | npx eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
     # using npx to run local eslint over global
-    set window formatcmd 'npx eslint --fix "$format_file_in" -c .eslintrc* || true && cat "$format_file_in" > "$format_file_out"'
+    # formatting with prettier `npm i prettier --save-dev`
+    set window formatcmd 'npx prettier --stdin-filepath=${kak_buffile}'
+
     alias window fix format2 # the patched version, renamed to `format2`.
     lint-enable
+}
+# formatting with eslint:
+define-command eslint-fix %{
+	evaluate-commands -draft -no-hooks -save-regs '|' %sh{
+		path_file_tmp=$(mktemp kak-formatter-XXXXXX)
+		printf %s\\n "write -sync \"${path_file_tmp}\"
+		nop %sh{ npx eslint --fix \"${path_file_tmp}\" }
+
+		execute-keys '%|cat<space>$path_file_tmp<ret>'
+		nop %sh{rm -f "${path_file_tmp}"}
+		"
+	}
 }
 ```
 
