@@ -24,6 +24,7 @@ If you need more help, don't hesitate to ask on:
 
 - [[Normal mode commands|Normal-mode-commands]] — cheat sheet of all keys used in normal mode (also with `alt`, `ctrl`)
 - [[Avoid the escape key|Avoid-the-escape-key]] — leave insert mode quickly
+- [[Ambiguous Keys]] - how to deal with `<c-i>` versus `<tab>` in the terminal
 - [[Implementing user mode (Leader key)|Implementing-user-mode]] — organize personal mappings
 - [Kakoune explain](https://delapouite.github.io/kakoune-explain) — translate kakoune keys sequence to plain english
 - [Kakoune TV](https://delapouite.github.io/kakoune-tv/) — screencasts with keys explanations
