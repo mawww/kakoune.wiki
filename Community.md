@@ -16,7 +16,7 @@ So here's a list of kak files written by community members to help you as a star
 - [search results for kakoune in github label](https://github.com/search?q=topic%3Akakoune&type=Repositories)
 - [mawww kakrc](https://github.com/mawww/config/blob/master/kakrc)
 - [lenormf kakoune-extra](https://github.com/lenormf/kakoune-extra)
-- [alexherbo2 kakrc](https://github.com/alexherbo2/dotfiles/tree/master/kak)
+- [alexherbo2 kakrc](https://github.com/alexherbo2/configuration/blob/master/config/kak/kakrc)
 - [rlofc kakrc](https://github.com/rlofc/dotfiles/tree/master/kak)
 - [casimir kakoune-extra](https://github.com/casimir/kakoune-extra)
 - [danr kakrc](https://github.com/danr/dotfiles/blob/master/config/kak)
