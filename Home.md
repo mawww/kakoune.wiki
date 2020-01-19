@@ -39,6 +39,10 @@ If you need more help, don't hesitate to ask on:
 - [[Undo tree|Undo-tree]] — navigate through history
 - [[Increment and Decrement|Increment-and-Decrement]]
 
+## Configuring
+
+- [[Setting Plugin Options]] - Some plugins' options can't just be set directly in `kakrc`
+
 ## User Interface
 
 Tips to customize the way kakoune looks in the terminal
