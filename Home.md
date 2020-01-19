@@ -41,6 +41,7 @@ If you need more help, don't hesitate to ask on:
 
 ## Configuring
 
+- [[Running commands at startup]] - How to use the `kakrc` file and `autoload` directory
 - [[Setting Plugin Options]] - Some plugins' options can't just be set directly in `kakrc`
 
 ## User Interface
