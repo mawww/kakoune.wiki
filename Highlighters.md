@@ -11,6 +11,8 @@
 
 Syntax highlighting is supported through highlighters. You may add your own Syntax definitions in the <code>rc</code> directory. There is a syntax highlighting section in the [highlighters.asciidoc](https://github.com/mawww/kakoune/blob/master/doc/pages/highlighters.asciidoc) file.
 
+There is a good overview of highlighters in Kakaoune [here](https://zork.net/~st/jottings/Intro_to_Kakoune_highlighters.html).
+
 ### Examples
 
 #### column, line
