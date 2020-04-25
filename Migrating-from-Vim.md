@@ -77,6 +77,11 @@ to emulate `:g` or `:v`, use `%` to select the whole buffer, `alt-s` to
 get one selection by line, and then `alt-k` or `alt-K` in order to keep
 only the selections matching (or not matching) the entered regex.
 
+`;` become <a-.> 
+`<a-.>` is used to repeat the last movement. It work with all the `f` `t` selection, but also with the `<a-i>` and `<a-a>` command.
+Type `:doc keys` in kakoune for more infos.
+
+
 ## Your <code>kakrc</code>
 
 Just like vim, you can keep an rc-file with your settings. It should
