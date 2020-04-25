@@ -127,7 +127,7 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ruby.kak">Ruby</a></th>
-<td>✔</td><td><a href="http://batsov.com/rubocop/">rubocop</a></td><td></td></tr>
+<td>✔</td><td><a href="http://batsov.com/rubocop/">rubocop</a></td><td><a href="http://batsov.com/rubocop/">rubocop</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">Rust</a></th>
 <td></td><td><a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a></td><td></td></tr>
