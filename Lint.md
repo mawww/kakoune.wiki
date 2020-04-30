@@ -9,26 +9,35 @@ Its goal is to run an external linter program asynchronously and to display usef
 The `lint.kak` script offers the following commands:
 
 ```
-# the heavy lifting is done here
-def lint -docstring 'Parse the current buffer with a linter'
+# main linting functions
+def lint-buffer -docstring "Check the current buffer with a linter"
+def lint-selections -docstring "Check each selection with a linter"
+alias global lint lint-buffer
 
 # switches
 def lint-enable -docstring "Activate automatic diagnostics of the code"
 def lint-disable -docstring "Disable automatic diagnostics of the code"
 
 # navigation commands
-def lint-next -docstring "Jump to the next line that contains an error"
-def lint-prev -docstring "Jump to the previous line that contains an error"
+def lint-next-message -docstring "Jump to the next line that contains a lint message"
+def lint-prev-message -docstring "Jump to the previous line that contains a lint message"
 ```
 
-In order to make the lint operations work, you must tell kakoune how to run your external linter:
+In order to make the lint operations work, you must tell kakoune how to run your external linter by setting `lintcmd` option:
 
 ```
-decl -docstring %{
-shell command to which the path of a copy of the current buffer will be passed
-The output returned by this command is expected to comply with the following format:
- {filename}:{line}:{column}: {kind}: {message}
-} \
+declare-option \
+    -docstring %{
+        The shell command used by lint-buffer and lint-selections.
+
+        It will be given the path to a file containing the text to be
+        linted, and must produce output in the format:
+
+            {filename}:{line}:{column}: {kind}: {message}
+
+        If the 'kind' field contains 'error', the message is treated
+        as an error, otherwise it is assumed to be a warning.
+    } \
     str lintcmd
 ```
 
