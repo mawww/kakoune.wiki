@@ -49,25 +49,15 @@ that can be digested by kakoune, we need to specify a [custom formatter](https:/
 
 # Pylint
 
-To use pylint, add follow code in kakrc
+To use pylint, add the following snippet in your `kakrc`:
 
 ```
 hook global WinSetOption filetype=python %{
-    set global lintcmd kak_pylint
+    set window lintcmd %{ run() { pylint --msg-template='{path}:{line}:{column}: {category}: {msg_id}: {msg} ({symbol})' "$1" | awk -F: 'BEGIN { OFS=":" } { if (NF == 6) { $3 += 1; print } }'; } && run }
     lint-enable
 }
 ```
-
-and then put the follow file in your path
-
-```
-cat kak_pylint
-#!/bin/sh
-pylint --msg-template='{path}:{line:}:{column}:{category}:{msg}' -rn -sn $1 |
-    awk '{split($0,a,":"); printf( "%s:%s:%s: %s: %s\n",a[1],a[2],a[3]+1,a[4],a[5])}'
-```
-
-make it executable: chmod +x kak_pylint
+where we needed to modify `pylint` output format to use 1-based columns and emit an error category that is parseable by `lint.kak`.
 
 # PHP
 
