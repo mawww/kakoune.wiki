@@ -190,6 +190,11 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/yaml.kak">YAML</a></th>
 <td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td></td><td></td></tr>
 
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/zig.kak">Zig</a></th>
+<td></td><td><a href="https://github.com/ziglang/zig">zig fmt</a><br>
+<code>zig fmt --stdin</code>
+</td></tr>
+
 </tbody></table>
 
 ## Languages supported by the community:
