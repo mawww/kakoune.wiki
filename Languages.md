@@ -160,7 +160,13 @@ hook global WinSetOption filetype=rust %{
 </tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">Rust</a></th>
-<td></td><td><a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a></td><td></td></tr>
+<td></td>
+<td>
+<a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a><br>
+<code>rustfmt</code>
+</td>
+<td></td>
+</tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/sass.kak">SASS</a>
 & <a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/scss.kak">SCSS</a></th>
