@@ -25,8 +25,19 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/asciidoc.kak">AsciiDoc</a></th>
 <td></td><td></td><td></td></tr>
 
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C & C++</a></th>
-<td>✔</td><td><a href="http://astyle.sourceforge.net/">astyle</a> | <a href="https://www.gnu.org/software/indent/">GNU indent</a></td><td></td></tr>
+<tr>
+<th rowspan="2"><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C</a></th>
+<td rowspan="2">✔</td>
+<td><a href="http://astyle.sourceforge.net/">astyle</a></td>
+<td rowspan="2"><a href="http://cppcheck.sourceforge.net/">cppcheck</a><br><code>cppcheck --language=c --enable=warning,style,information --template='{file}:{line}:{column}: {severity}: {message}' --suppress='*:*.h' --suppress='*:*.hh' 2>&1</code></td>
+</tr>
+<tr>
+<td><a href="https://www.gnu.org/software/indent/">GNU indent</a></td>
+</tr>
+
+<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C++</a></th>
+<td>✔</td><td><a href="http://astyle.sourceforge.net/">astyle</a></td>
+<td><a href="http://cppcheck.sourceforge.net/">cppcheck</a><br><code>cppcheck --language=c++ --enable=warning,style,information --template='{file}:{line}:{column}: {severity}: {message}' --suppress='*:*.h' --suppress='*:*.hh' 2>&1</code></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/clojure.kak">Clojure</a></th>
 <td></td><td></td><td></td></tr>
@@ -39,7 +50,11 @@ hook global WinSetOption filetype=rust %{
 <td></td><td><a href="https://github.com/prettier/prettier">prettier</a></td><td><a href="https://stylelint.io">stylelint</a></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/d.kak">D</a></th>
-<td></td><td><a href="https://github.com/dlang-community/dfmt">dfmt</a></td><td></td></tr>
+<td></td>
+<td><a href="https://github.com/dlang-community/dfmt">dfmt</a><br>
+<code>dfmt</code></td>
+<td><a href="https://github.com/dlang-community/D-Scanner">D-Scanner</a><br>
+<code>dscanner -S --errorFormat '{filepath}:{line}:{column}: {type}: {message}'</code></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elixir.kak">elixir</a></th>
 <td></td><td></td><td></td></tr>
@@ -114,9 +129,15 @@ hook global WinSetOption filetype=rust %{
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/php.kak">PHP</a></th>
 <td></td><td></td><td></td></tr>
 
-<tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/python.kak">Python</a></th>
-<td></td><td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a><br><a href="https://github.com/ambv/black">black</a></td><td></td></tr>
-
+<tr><th rowspan="2"><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/python.kak">Python</a></th>
+<td rowspan="2"></td>
+<td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a></td>
+<td rowspan="2"><a href="http://flake8.pycqa.org">flake8</a><br>
+<code>flake8 --filename='*' --format='%%(path)s:%%(row)d:%%(col)d: error: %%(text)s' --ignore=E121,E123,E126,E226,E24,E704,W503,W504,E501,E221,E127,E128,E129,F405</code></td></tr>
+</tr>
+<tr>
+<td><a href="https://github.com/ambv/black">black</a></td>
+</tr>
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/pony.kak">Pony</a></th>
 <td></td><td></td><td></td></tr>
 
@@ -127,7 +148,16 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ruby.kak">Ruby</a></th>
-<td>✔</td><td><a href="http://batsov.com/rubocop/">rubocop</a></td><td><a href="http://batsov.com/rubocop/">rubocop</a></td></tr>
+<td>✔</td>
+<td>
+<a href="http://batsov.com/rubocop/">rubocop</a><br>
+<code>rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'</code>
+</td>
+<td>
+<a href="http://batsov.com/rubocop/">rubocop</a><br>
+<code>rubocop -l --format emacs</code>
+</td>
+</tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">Rust</a></th>
 <td></td><td><a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a></td><td></td></tr>
@@ -140,7 +170,10 @@ hook global WinSetOption filetype=rust %{
 <td></td><td></td><td></td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/sh.kak">Shell</a></th>
-<td></td><td></td><td><a href="https://www.shellcheck.net/">shellcheck</a></td></tr>
+<td></td><td></td>
+<td><a href="https://www.shellcheck.net/">shellcheck</a><br>
+<code>shellcheck -fgcc -Cnever</code>
+</td></tr>
 
 <tr><th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/swift.kak">Swift</a></th>
 <td></td><td></td><td></td></tr>
