@@ -27,6 +27,11 @@ Then it's up to [tmux](https://github.com/mawww/config/blob/bd58ee3f0314be856184
 It can at times be useful to override / extend your configuration based on the local directory, this can be done easily by just adding the following to your kakrc file
 
 ``` kak
+# Source a local project kak config if it exists
+# Make sure it is set as a kak filetype
+hook global BufCreate (.*/)?(\.kakrc\.local) %{
+    set-option buffer filetype kak
+}
 try %{ source .kakrc.local }
 ```
 and then adding a .kakrc.local file to the place you launch kakoune from for a given project.
