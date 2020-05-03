@@ -93,7 +93,8 @@ hook global WinSetOption filetype=javascript %{
     alias window fix format2 # the patched version, renamed to `format2`.
     lint-enable
 }
-# formatting with eslint:
+
+# Formatting with eslint:
 define-command eslint-fix %{
 	evaluate-commands -draft -no-hooks -save-regs '|' %sh{
 		path_file_tmp=$(mktemp kak-formatter-XXXXXX)
@@ -104,6 +105,33 @@ define-command eslint-fix %{
 		nop %sh{rm -f "${path_file_tmp}"}
 		"
 	}
+}
+```
+
+The above formatting command copies the contents of the buffer into a temporary file outside your project directory which may lead to wrong settings for `eslint`. If you have [jq](https://github.com/stedolan/jq) available in your shell (or another JSON processor), you can do the following instead. It pipes the buffer into `eslint` on `stdin` and replaces it with the fixed output from `eslint`:
+
+```kak
+define-command eslint-fix %{
+    evaluate-commands -draft -no-hooks -save-regs '|' %{
+        # Select all to format
+        execute-keys '%'
+
+        # eslint does a fix-dry-run with a json formatter which results in a JSON output to stdout that includes the fixed file.
+        # jq then extracts the fixed file output from the JSON. -j returns the raw output without any escaping.
+        set-register '|' %{
+            %sh{
+                echo "$kak_selection" | \
+                npx eslint --format json \
+                           --fix-dry-run \
+                           --stdin \
+                           --stdin-filename "$kak_buffile" | \
+                jq -j ".[].output"
+            }
+        }
+
+        # Replace all with content from register:
+        execute-keys '|<ret>'
+    }
 }
 ```
 
