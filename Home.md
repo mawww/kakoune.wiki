@@ -147,7 +147,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 </tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/git-tools.kak">git</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/git.kak">git</a></td>
 <td>git</td>
 <td>docsclient</td>
 <td><a href="https://git-scm.com">https://git-scm.com</a></td>
