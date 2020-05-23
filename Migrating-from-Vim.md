@@ -72,14 +72,34 @@ bound to non alphabetic chars had to change.
 * `0` and `$` became `alt-h` and `alt-l` (selects from cursor to begin/end
   of line) or `gh` and `gl` (move cursor and anchor to begin/end of line).
 
-`:[gv]/re/cmd`
-to emulate `:g` or `:v`, use `%` to select the whole buffer, `alt-s` to
-get one selection by line, and then `alt-k` or `alt-K` in order to keep
-only the selections matching (or not matching) the entered regex.
+Edit lines matching a regex:
+ * vim: `:g/re/cmd`
+ * kak: `%<a-s><a-k>re<ret>cmd`
 
-`;` become `<a-.>`   
-`<a-.>` is used to repeat the last movement. It work with all the `f` `t` selection, but also with the `<a-i>` and `<a-a>` command.
-Type `:doc keys` in kakoune for more infos.
+Explanation: to emulate `:g`, use `%` to select the whole
+buffer, `alt-s` to split the selection into lines, then `alt-k` to
+keep selections matching a regex (or `alt-K` to drop selections,
+if you're trying to emulate `:v`)
+
+Repeat the last movement:
+ * vim: `;`
+ * kak: `<a-.>`
+
+Explanation: `<a-.>` is used to repeat the last movement. It work
+with all the `f` `t` selection, but also with the `<a-i>` and `<a-a>`
+command. Type `:doc keys` in kakoune for more infos.
+
+Switch from Insert to Normal mode for one command:
+ * vim: `<c-o>` (in Insert mode)
+ * kak: `<a-;>` (in Insert mode)
+
+Explanation: Like Vim, Kakoune has a command that will switch to Normal mode
+for a single command, then switch back. Unlike Vim, if this Normal mode
+enters a new Insert mode (like `i` or `o`), it will be *nested*: when you hit
+`<esc>` to leave, you'll wind up in the original Insert mode you started in,
+and you'll have to hit `<esc>` again to get back to Normal mode. Normally
+this is what you want (especially for scripting and mappings), but if you
+use it interactively you may get a surprise.
 
 
 ## Your <code>kakrc</code>
