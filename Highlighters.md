@@ -107,5 +107,5 @@ Faces can be taken from the `colorscheme` files, which is what is usually done, 
 | Prompt             | Yellow     | Default    |           |
 | MatchingChar       | Default    | Default    | Bold      |
 | BufferPadding      | Blue       | Default    |           |
-| Whitespace         | Default    | Default    |           |
-| WrapMarker         | Blue       | Default    | FinalFg   |
+| Whitespace         | Default    | Default    | FinalFg   |
+| WrapMarker         | Blue       | Default    |           |
