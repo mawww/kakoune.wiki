@@ -120,12 +120,21 @@ define-command eslint-fix %{
         # jq then extracts the fixed file output from the JSON. -j returns the raw output without any escaping.
         set-register '|' %{
             %sh{
+                format_out="$(mktemp)"
                 echo "$kak_selection" | \
                 npx eslint --format json \
                            --fix-dry-run \
                            --stdin \
                            --stdin-filename "$kak_buffile" | \
-                jq -j ".[].output"
+                jq -j ".[].output" > "$format_out"
+
+                if [ $? -eq 0 ] && [ $(wc -c < "$format_out") -gt 4 ]; then
+                    cat "$format_out"
+                else
+                    printf 'eval -client %s %%{ fail formatter returned an error %s }\n' "$kak_client" "$?" | kak -p "$kak_session"
+                    echo "$kak_selection"
+                fi
+                rm -f "$format_out"
             }
         }
 
