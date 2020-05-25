@@ -111,7 +111,10 @@ define-command eslint-fix %{
 The above formatting command copies the contents of the buffer into a temporary file outside your project directory which may lead to wrong settings for `eslint`. If you have [jq](https://github.com/stedolan/jq) available in your shell (or another JSON processor), you can do the following instead. It pipes the buffer into `eslint` on `stdin` and replaces it with the fixed output from `eslint`:
 
 ```kak
-define-command eslint-fix %{
+define-command format-eslint -docstring %{
+    Formats the current buffer using eslint.
+    Respects your local project setup in eslintrc.
+} %{
     evaluate-commands -draft -no-hooks -save-regs '|' %{
         # Select all to format
         execute-keys '%'
@@ -119,23 +122,20 @@ define-command eslint-fix %{
         # eslint does a fix-dry-run with a json formatter which results in a JSON output to stdout that includes the fixed file.
         # jq then extracts the fixed file output from the JSON. -j returns the raw output without any escaping.
         set-register '|' %{
-            %sh{
-                format_out="$(mktemp)"
-                echo "$kak_selection" | \
-                npx eslint --format json \
-                           --fix-dry-run \
-                           --stdin \
-                           --stdin-filename "$kak_buffile" | \
-                jq -j ".[].output" > "$format_out"
-
-                if [ $? -eq 0 ] && [ $(wc -c < "$format_out") -gt 4 ]; then
-                    cat "$format_out"
-                else
-                    printf 'eval -client %s %%{ fail formatter returned an error %s }\n' "$kak_client" "$?" | kak -p "$kak_session"
-                    echo "$kak_selection"
-                fi
-                rm -f "$format_out"
-            }
+            format_out="$(mktemp)"
+            cat | \
+            npx eslint --format json \
+                       --fix-dry-run \
+                       --stdin \
+                       --stdin-filename "$kak_buffile" | \
+            jq -j ".[].output" > "$format_out"
+            if [ $? -eq 0 ] && [ $(wc -c < "$format_out") -gt 4 ]; then
+                cat "$format_out"
+            else
+                printf 'eval -client %s %%{ fail eslint formatter returned an error %s }\n' "$kak_client" "$?" | kak -p "$kak_session"
+                printf "%s" "$kak_quoted_selection"
+            fi
+            rm -f "$format_out"
         }
 
         # Replace all with content from register:
