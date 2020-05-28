@@ -83,6 +83,14 @@ def lint-prev-message -docstring "Jump to the previous line that contains a lint
 
 ## AsciiDoc
 
+#### http://proselint.com/[proselint]
+
+```kak
+hook global WinSetOption filetype=asciidoc %{
+    set-option window lintcmd "proselint"
+}
+```
+
 ## C
 
 #### http://cppcheck.sourceforge.net/[cppcheck]
@@ -235,6 +243,14 @@ define-command format-eslint -docstring %{
 ## Makefile
 
 ## Markdown
+
+#### http://proselint.com/[proselint]
+
+```kak
+hook global WinSetOption filetype=asciidoc %{
+    set-option window lintcmd "proselint"
+}
+```
 
 ## MoonScript
 
