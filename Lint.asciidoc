@@ -1,4 +1,12 @@
-A [**lint.kak**](https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak) rc script is provided by default in kakoune.
+:toc: left
+:toc-title:
+:toclevels: 4
+
+# Linting
+
+## Description
+
+A https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak[lint.kak] rc script is provided by default in kakoune.
 
 Its goal is to run an external linter program asynchronously and to display useful feedback:
 
@@ -53,10 +61,14 @@ hook global WinSetOption filetype=javascript %{
 }
 ```
 
-in this case we're setting [eslint](http://eslint.org/) as our `lintcmd`. In order for eslint to output something
-that can be digested by kakoune, we need to specify a [custom formatter](https://github.com/Delapouite/eslint-formatter-kakoune).
+in this case we're setting http://eslint.org/[eslint] as our `lintcmd`. In order for eslint to output something
+that can be digested by kakoune, we need to specify a https://github.com/Delapouite/eslint-formatter-kakoune[custom formatter].
 
-# Pylint
+## Languages
+
+### Python
+
+#### Pylint
 
 To use pylint, add the following snippet in your `kakrc`:
 
@@ -68,7 +80,9 @@ hook global WinSetOption filetype=python %{
 ```
 where we needed to modify `pylint` output format to use 1-based columns and emit an error category that is parseable by `lint.kak`.
 
-# PHP
+### PHP
+
+#### PHPcs
 
 ```
 #lint https://github.com/mawww/kakoune/issues/2828
@@ -79,7 +93,9 @@ hook global WinSetOption filetype=php %{
 }
 ```
 
-# JavaScript eslint
+### JavaScript
+
+#### eslint
 
 `npm i -g eslint-formatter-kakoune`
 
@@ -108,7 +124,7 @@ define-command eslint-fix %{
 }
 ```
 
-The above formatting command copies the contents of the buffer into a temporary file outside your project directory which may lead to wrong settings for `eslint`. If you have [jq](https://github.com/stedolan/jq) available in your shell (or another JSON processor), you can do the following instead. It pipes the buffer into `eslint` on `stdin` and replaces it with the fixed output from `eslint`:
+The above formatting command copies the contents of the buffer into a temporary file outside your project directory which may lead to wrong settings for `eslint`. If you have https://github.com/stedolan/jq[jq] available in your shell (or another JSON processor), you can do the following instead. It pipes the buffer into `eslint` on `stdin` and replaces it with the fixed output from `eslint`:
 
 ```kak
 define-command format-eslint -docstring %{
@@ -144,9 +160,11 @@ define-command format-eslint -docstring %{
 }
 ```
 
-# Ruby Rubocop
+### Ruby
 
-When using Ruby version management, it might be convenient to set link to [rubocop](https://github.com/rubocop-hq/rubocop) in `/usr/local/bin/` like so `sudo ln -s path/to/rubocop /usr/local/bin/rubocop`. If using [rvm](https://rvm.io/), use `wrappers` folder to locate rubocop binary: `~/.rvm/gems/ruby-x.x.x/wrappers/rubocop`
+#### Rubocop
+
+When using Ruby version management, it might be convenient to set link to https://github.com/rubocop-hq/rubocop[rubocop] in `/usr/local/bin/` like so `sudo ln -s path/to/rubocop /usr/local/bin/rubocop`. If using https://rvm.io/[rvm], use `wrappers` folder to locate rubocop binary: `~/.rvm/gems/ruby-x.x.x/wrappers/rubocop`
 
 ```kak
 hook global WinSetOption filetype=ruby %{
