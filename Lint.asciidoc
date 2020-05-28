@@ -1,20 +1,70 @@
 :toc: left
 :toc-title:
-:toclevels: 4
+:toclevels: 2
 
 # Linting
 
-## Description
+A https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak[lint.kak]
+rc script is provided by default in Kakoune.
 
-A https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak[lint.kak] rc script is provided by default in kakoune.
+Its goal is to run an external *linter* program asynchronously and parse
+its output, to:
 
-Its goal is to run an external linter program asynchronously and to display useful feedback:
+- List code diagnostics (warning, errors, other) in a new `\*lint-output*`
+  buffer
+- Add colored flags in the _gutter column_ for each line that requires
+  your attention
+- Display diagnostic messages and notes in inline information popups on
+  the relevant lines
 
-- In a new `*lint-output*` buffer it will list the current diagnostic.
-- In the _gutter column_ it will add red or yellow flags on each line needing your attention.
-- Inline infoboxes will display messages about the issue where it's relevant.
+In order to make the lint operations work, you must:
 
-The `lint.kak` script offers the following commands:
+- Instruct Kakoune how to run your external linter by setting the `lintcmd`
+  option (c.f. below)
+- Enable on-screen diagnostics with `:lint-enable`
+
+Kakoune expects a linter to output diagnostics in a certain format
+*on stdout*. If messages are printed on *stderr*, they won't
+be read by the editor. The expected output format is documented in
+https://github.com/mawww/kakoune/blob/master/rc/tools/lint.kak#L3-L11[lint.kak]:
+
+```kak
+declare-option \
+    -docstring %{
+        The shell command used by lint-buffer and lint-selections.
+
+        It will be given the path to a file containing the text to be
+        linted, and must produce output in the format:
+
+            {filename}:{line}:{column}: {kind}: {message}
+
+        If the 'kind' field contains 'error', the message is treated
+        as an error, otherwise it is assumed to be a warning.
+    } \
+    str lintcmd
+```
+
+You can set a different linter for any specific languages, using hooks. For
+example, for JavaScript, you can append the following snippet to your
+`kakrc`:
+
+```kak
+hook global WinSetOption filetype=javascript %{
+    set-option window lintcmd 'eslint -f ~/eslint-kakoune.js'
+    lint-enable
+}
+```
+
+in the above, we're setting http://eslint.org/[eslint] as our
+`lintcmd` command. In order for `eslint` to output diagnostics
+that can be understood by kakoune, we wrap the utility using a
+https://github.com/Delapouite/eslint-formatter-kakoune[custom formatter].
+
+The following sections document values for the `lintcmd` option that work
+with different linters. **Do not forget** to call `lint-enable` from your
+configuration to enable on-screen diagnostics.
+
+The `lint.kak` script also offers the following commands:
 
 ```
 # main linting functions
@@ -31,53 +81,90 @@ def lint-next-message -docstring "Jump to the next line that contains a lint mes
 def lint-prev-message -docstring "Jump to the previous line that contains a lint message"
 ```
 
-In order to make the lint operations work, you must tell kakoune how to run your external linter by setting `lintcmd` option:
+## C
 
-```
-declare-option \
-    -docstring %{
-        The shell command used by lint-buffer and lint-selections.
+#### http://cppcheck.sourceforge.net/[cppcheck]
 
-        It will be given the path to a file containing the text to be
-        linted, and must produce output in the format:
-
-            {filename}:{line}:{column}: {kind}: {message}
-
-        If the 'kind' field contains 'error', the message is treated
-        as an error, otherwise it is assumed to be a warning.
-    } \
-    str lintcmd
-```
-
-as stated above, you need to set the `lintcmd` option with a linter that output a certain log format *on stdout*. If messages are printed on *stderr*, they won't get read by kakoune.
-
-You can use different linters for each different languages. For instance with JavaScript, you can put
-the following snippet in your `kakrc`:
-
-```
-hook global WinSetOption filetype=javascript %{
-  set window lintcmd 'eslint -f ~/eslint-kakoune.js'
-  lint-enable
+```kak
+hook global WinSetOption filetype=c %{
+    set-option window lintcmd "cppcheck --language=c --enable=warning,style,information --template='{file}:{line}:{column}: {severity}: {message}' --suppress='*:*.h' 2>&1"
 }
 ```
 
-in this case we're setting http://eslint.org/[eslint] as our `lintcmd`. In order for eslint to output something
-that can be digested by kakoune, we need to specify a https://github.com/Delapouite/eslint-formatter-kakoune[custom formatter].
+## C++
 
-## Languages
+#### http://cppcheck.sourceforge.net/[cppcheck]
 
-### JavaScript
+```kak
+hook global WinSetOption filetype=cpp %{
+    set-option window lintcmd "cppcheck --language=c++ --enable=warning,style,information --template='{file}:{line}:{column}: {severity}: {message}' --suppress='*:*.h' --suppress='*:*.hh' 2>&1"
+}
+```
 
-#### eslint
+## Clojure
+
+## CoffeeScript
+
+#### https://github.com/clutchski/coffeelint[coffeelint]
+
+## CSS
+
+#### https://stylelint.io/[stylelint]
+
+```kak
+hook global WinSetOption filetype=css %{
+    set-option window lintcmd "stylelint --fix --stdin-filename='%val{buffile}'"
+}
+```
+
+## D
+
+#### https://github.com/dlang-community/D-Scanner[D-Scanner]
+
+```kak
+hook global WinSetOption filetype=d %{
+    set-option window lintcmd "dscanner -S --errorFormat '{filepath}:{line}:{column}: {type}: {message}'"
+}
+```
+
+## Elixir
+
+## Elm
+
+## Fish
+
+## Go
+
+#### https://github.com/golang/lint[golint]
+
+## HAML
+
+## HTML
+
+## Handlebars
+
+## Haskell
+
+#### https://github.com/ndmitchell/hlint[hlint]
+
+## INI
+
+## Java
+
+#### https://github.com/checkstyle/checkstyle[checkstyle]
+
+## JavaScript
+
+#### https://eslint.org/[eslint]
 
 `npm i -g eslint-formatter-kakoune`
 
 ```kak
 hook global WinSetOption filetype=javascript %{
-    set window lintcmd 'run() { cat "$1" | npx eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
+    set-option window lintcmd 'run() { cat "$1" | npx eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
     # using npx to run local eslint over global
     # formatting with prettier `npm i prettier --save-dev`
-    set window formatcmd 'npx prettier --stdin-filepath=${kak_buffile}'
+    set-option window formatcmd 'npx prettier --stdin-filepath=${kak_buffile}'
 
     alias window fix format2 # the patched version, renamed to `format2`.
     lint-enable
@@ -133,44 +220,98 @@ define-command format-eslint -docstring %{
 }
 ```
 
+## JSON
 
-### PHP
+## Julia
+
+## Latex
+
+## Lua
+
+## LISP
+
+## Makefile
+
+## Markdown
+
+## MoonScript
+
+## Nim
+
+## Ocaml
+
+## Perl
+
+## PHP
 
 #### PHPcs
 
 ```
-#lint https://github.com/mawww/kakoune/issues/2828
 hook global WinSetOption filetype=php %{
-    set window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
-    set window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
-    lint-enable
+    set-option window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
+    set-option window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
 }
 ```
 
-### Python
+## Python
 
-#### Pylint
+#### https://www.pylint.org/[pylint]
 
-To use pylint, add the following snippet in your `kakrc`:
-
-```
+```kak
 hook global WinSetOption filetype=python %{
-    set window lintcmd %{ run() { pylint --msg-template='{path}:{line}:{column}: {category}: {msg_id}: {msg} ({symbol})' "$1" | awk -F: 'BEGIN { OFS=":" } { if (NF == 6) { $3 += 1; print } }'; } && run }
-    lint-enable
+    set-option window lintcmd %{ run() { pylint --msg-template='{path}:{line}:{column}: {category}: {msg_id}: {msg} ({symbol})' "$1" | awk -F: 'BEGIN { OFS=":" } { if (NF == 6) { $3 += 1; print } }'; } && run }
 }
 ```
+
 where we needed to modify `pylint` output format to use 1-based columns and emit an error category that is parseable by `lint.kak`.
 
-### Ruby
+#### http://flake8.pycqa.org/[flake8]
 
-#### Rubocop
+```kak
+hook global WinSetOption filetype=python %{
+    set-option window lintcmd "flake8 --filename='*' --format='%%(path)s:%%(row)d:%%(col)d: error: %%(text)s' --ignore=E121,E123,E126,E226,E24,E704,W503,W504,E501,E221,E127,E128,E129,F405"
+}
+```
+
+## Pony
+
+## Pug
+
+## Ragel
+
+## Ruby
+
+#### http://batsov.com/rubocop/[rubocop]
 
 When using Ruby version management, it might be convenient to set link to https://github.com/rubocop-hq/rubocop[rubocop] in `/usr/local/bin/` like so `sudo ln -s path/to/rubocop /usr/local/bin/rubocop`. If using https://rvm.io/[rvm], use `wrappers` folder to locate rubocop binary: `~/.rvm/gems/ruby-x.x.x/wrappers/rubocop`
 
 ```kak
 hook global WinSetOption filetype=ruby %{
-    set-option window lintcmd 'run() { cat "$1" | /usr/local/bin/rubocop -s "$kak_buffile"; } && run '
-    set-option window formatcmd '/usr/local/bin/rubocop -a "$kak_buffile"'
-    lint-enable
+    set-option window lintcmd 'rubocop -l --format emacs'
 }
 ```
+
+## Rust
+
+## SASS
+
+## Scala
+
+## Shell
+
+#### https://www.shellcheck.net/[shellcheck]
+
+```kak
+hook global WinSetOption filetype=sh %{
+    set-option window lintcmd "shellcheck -fgcc -Cnever"
+}
+```
+
+## Swift
+
+## TUP
+
+## YAML
+
+## Zig
+
