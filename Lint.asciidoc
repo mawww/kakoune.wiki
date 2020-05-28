@@ -66,33 +66,6 @@ that can be digested by kakoune, we need to specify a https://github.com/Delapou
 
 ## Languages
 
-### Python
-
-#### Pylint
-
-To use pylint, add the following snippet in your `kakrc`:
-
-```
-hook global WinSetOption filetype=python %{
-    set window lintcmd %{ run() { pylint --msg-template='{path}:{line}:{column}: {category}: {msg_id}: {msg} ({symbol})' "$1" | awk -F: 'BEGIN { OFS=":" } { if (NF == 6) { $3 += 1; print } }'; } && run }
-    lint-enable
-}
-```
-where we needed to modify `pylint` output format to use 1-based columns and emit an error category that is parseable by `lint.kak`.
-
-### PHP
-
-#### PHPcs
-
-```
-#lint https://github.com/mawww/kakoune/issues/2828
-hook global WinSetOption filetype=php %{
-    set window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
-    set window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
-    lint-enable
-}
-```
-
 ### JavaScript
 
 #### eslint
@@ -159,6 +132,34 @@ define-command format-eslint -docstring %{
     }
 }
 ```
+
+
+### PHP
+
+#### PHPcs
+
+```
+#lint https://github.com/mawww/kakoune/issues/2828
+hook global WinSetOption filetype=php %{
+    set window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
+    set window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
+    lint-enable
+}
+```
+
+### Python
+
+#### Pylint
+
+To use pylint, add the following snippet in your `kakrc`:
+
+```
+hook global WinSetOption filetype=python %{
+    set window lintcmd %{ run() { pylint --msg-template='{path}:{line}:{column}: {category}: {msg_id}: {msg} ({symbol})' "$1" | awk -F: 'BEGIN { OFS=":" } { if (NF == 6) { $3 += 1; print } }'; } && run }
+    lint-enable
+}
+```
+where we needed to modify `pylint` output format to use 1-based columns and emit an error category that is parseable by `lint.kak`.
 
 ### Ruby
 
