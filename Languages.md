@@ -2,7 +2,7 @@ The programming languages listed on this page have built-in support in kakoune t
 
 This encompass such common operations as highlighting, indenting, tagging, building, debugging…
 
-For a list of linters that may be used alongside the support languages, refer to the [[Lint|Lint]] page.
+For a list of linters and formatters that may be used alongside the support languages, refer to the [[Lint|Lint]] and [[Format|Format]] pages, respectively.
 
 #### Columns in the following table:
 
