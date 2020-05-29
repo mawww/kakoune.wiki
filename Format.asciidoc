@@ -127,6 +127,14 @@ hook global BufSetOption filetype=json %{
 
 ## Markdown
 
+#### https://github.com/shurcooL/markdownfmt[markdownfmt]
+
+```kak
+hook global BufSetOption filetype=markdown %{
+  set buffer formatcmd 'markdownfmt'
+}
+```
+
 ## MoonScript
 
 ## Nim
