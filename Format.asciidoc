@@ -23,11 +23,29 @@ Here are other points to consider, in relation with other built-in commands:
 
 #### http://astyle.sourceforge.net/[astyle]
 
+```kak
+hook global BufSetOption filetype=c %{
+  set buffer formatcmd 'astyle'
+}
+```
+
 #### https://www.gnu.org/software/indent/[indent]
+
+```kak
+hook global BufSetOption filetype=c %{
+  set buffer formatcmd 'indent'
+}
+```
 
 ## C++
 
 #### http://astyle.sourceforge.net/[astyle]
+
+```kak
+hook global BufSetOption filetype=cpp %{
+  set buffer formatcmd 'astyle'
+}
+```
 
 ## Clojure
 
@@ -42,8 +60,8 @@ Here are other points to consider, in relation with other built-in commands:
 #### https://github.com/dlang-community/dfmt[dfmt]
 
 ```kak
-hook global WinSetOption filetype=d %{
-  set window formatcmd 'dfmt'
+hook global BufSetOption filetype=d %{
+  set buffer formatcmd 'dfmt'
 }
 ```
 
@@ -60,6 +78,12 @@ hook global WinSetOption filetype=d %{
 ## Go
 
 #### https://golang.org/cmd/gofmt/[gofmt]
+
+```kak
+hook global BufSetOption filetype=go %{
+  set buffer formatcmd 'gofmt'
+}
+```
 
 ## HAML
 
@@ -84,6 +108,12 @@ hook global WinSetOption filetype=d %{
 #### https://github.com/prettier/prettier[prettier]
 
 #### https://stedolan.github.io/jq/[jq]
+
+```kak
+hook global BufSetOption filetype=json %{
+  set buffer formatcmd 'jq .'
+}
+```
 
 ## Julia
 
@@ -115,6 +145,12 @@ hook global WinSetOption filetype=d %{
 
 #### https://pypi.python.org/pypi/autopep8[autopep8]
 
+```kak
+hook global BufSetOption filetype=python %{
+  set buffer formatcmd 'autopep8'
+}
+```
+
 #### https://github.com/ambv/black[black]
 
 ## Pony
@@ -128,8 +164,8 @@ hook global WinSetOption filetype=d %{
 #### http://batsov.com/rubocop/[rubocop]
 
 ```kak
-hook global WinSetOption filetype=ruby %{
-  set window formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+hook global BufSetOption filetype=ruby %{
+  set buffer formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
 }
 ```
 
@@ -138,8 +174,8 @@ hook global WinSetOption filetype=ruby %{
 #### https://github.com/rust-lang-nursery/rustfmt[rustfmt]
 
 ```kak
-hook global WinSetOption filetype=rust %{
-  set window formatcmd 'rustfmt'
+hook global BufSetOption filetype=rust %{
+  set buffer formatcmd 'rustfmt'
 }
 ```
 
@@ -164,7 +200,7 @@ hook global WinSetOption filetype=rust %{
 #### https://github.com/ziglang/zig[zig]
 
 ```kak
-hook global WinSetOption filetype=zig %{
-  set window formatcmd 'zig fmt --stdin'
+hook global BufSetOption filetype=zig %{
+  set buffer formatcmd 'zig fmt --stdin'
 }
 ```
