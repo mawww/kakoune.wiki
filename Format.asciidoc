@@ -21,7 +21,13 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## C
 
+#### http://astyle.sourceforge.net/[astyle]
+
+#### https://www.gnu.org/software/indent/[indent]
+
 ## C++
+
+#### http://astyle.sourceforge.net/[astyle]
 
 ## Clojure
 
@@ -29,19 +35,37 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## CSS
 
+#### https://github.com/prettier/prettier[prettier]
+
 ## D
+
+#### https://github.com/dlang-community/dfmt[dfmt]
+
+```kak
+hook global WinSetOption filetype=d %{
+  set window formatcmd 'dfmt'
+}
+```
 
 ## Elixir
 
 ## Elm
 
+#### https://github.com/avh4/elm-format[elm-format]
+
 ## Fish
 
+#### https://fishshell.com/docs/current/commands.html#fish_indent[fish_indent]
+
 ## Go
+
+#### https://golang.org/cmd/gofmt/[gofmt]
 
 ## HAML
 
 ## HTML
+
+#### https://github.com/reshape/reshape[reshape]
 
 ## Handlebars
 
@@ -53,7 +77,13 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## JavaScript
 
+#### https://github.com/prettier/prettier[prettier]
+
 ## JSON
+
+#### https://github.com/prettier/prettier[prettier]
+
+#### https://stedolan.github.io/jq/[jq]
 
 ## Julia
 
@@ -73,11 +103,19 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## Ocaml
 
+#### https://github.com/OCamlPro/ocp-indent[ocp-indent]
+
 ## Perl
+
+#### http://perltidy.sourceforge.net/[perltidy]
 
 ## PHP
 
 ## Python
+
+#### https://pypi.python.org/pypi/autopep8[autopep8]
+
+#### https://github.com/ambv/black[black]
 
 ## Pony
 
@@ -87,9 +125,27 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## Ruby
 
+#### http://batsov.com/rubocop/[rubocop]
+
+```kak
+hook global WinSetOption filetype=ruby %{
+  set window formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+}
+```
+
 ## Rust
 
+#### https://github.com/rust-lang-nursery/rustfmt[rustfmt]
+
+```kak
+hook global WinSetOption filetype=rust %{
+  set window formatcmd 'rustfmt'
+}
+```
+
 ## SASS
+
+#### https://github.com/prettier/prettier[prettier]
 
 ## Scala
 
@@ -101,4 +157,14 @@ Here are other points to consider, in relation with other built-in commands:
 
 ## YAML
 
+#### https://github.com/prettier/prettier[prettier]
+
 ## Zig
+
+#### https://github.com/ziglang/zig[zig]
+
+```kak
+hook global WinSetOption filetype=zig %{
+  set window formatcmd 'zig fmt --stdin'
+}
+```
