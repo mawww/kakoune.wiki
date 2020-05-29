@@ -23,7 +23,7 @@ For a list of linters that may be used alongside the support languages, refer to
     <tbody>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/asciidoc.kak">AsciiDoc</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
@@ -41,109 +41,109 @@ For a list of linters that may be used alongside the support languages, refer to
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/clojure.kak">Clojure</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Clojure">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/coffee.kak">CoffeeScript</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#CoffeeScript">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/css.kak">CSS</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#CSS">yes</a></td>
             <td><a href="../Format#CSS">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/d.kak">D</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#D">yes</a></td>
             <td><a href="../Format#D">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elixir.kak">elixir</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elm.kak">elm</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Elm">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/fish.kak">fish</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Fish">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/go.kak">Go</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Go">yes</a></td>
             <td><a href="../Format#Go">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/haml.kak">HAML</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/html.kak">HTML</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#HTML">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/hbs.kak">Handlebars</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/haskell.kak">Haskell</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Haskell">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ini.kak">INI</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/java.kak">Java</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Java">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/javascript.kak">JavaScript</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#JavaScript">yes</a></td>
             <td><a href="../Format#JavaScript">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/json.kak">JSON</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#JSON">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/julia.kak">Julia</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/latex.kak">Latex</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
@@ -155,19 +155,19 @@ For a list of linters that may be used alongside the support languages, refer to
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/lisp.kak">LISP</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/makefile.kak">Makefile</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/markdown.kak">Markdown</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
@@ -179,49 +179,49 @@ For a list of linters that may be used alongside the support languages, refer to
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/nim.kak">Nim</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ocaml.kak">Ocaml</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Ocaml">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/perl.kak">Perl</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Perl">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/php.kak">PHP</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#PHP">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/python.kak">Python</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Python">yes</a></td>
             <td><a href="../Format#Python">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/pony.kak">Pony</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/pug.kak">Pug</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ragel.kak">Ragel</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
@@ -233,49 +233,49 @@ For a list of linters that may be used alongside the support languages, refer to
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">Rust</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Rust">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/sass.kak">SASS</a> &amp; <a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/scss.kak">SCSS</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#SASS-SCSS">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/scala.kak">Scala</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/sh.kak">Shell</a></th>
-            <td></td>
+            <td>×</td>
             <td><a href="../Lint#Shell">yes</a></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/swift.kak">Swift</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/tupfile.kak">TUP</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/yaml.kak">YAML</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#YAML">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/zig.kak">Zig</a></th>
-            <td></td>
+            <td>×</td>
             <td></td>
             <td><a href="../Format#Zig">yes</a></td>
         </tr>
