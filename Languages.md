@@ -9,13 +9,7 @@ For a list of linters that may be used alongside the support languages, refer to
 - _Name_: points to the source file of the related kak script.
 - _Alt File_: the script creates an `alt` command to switch between related buffers, for example switching between `.c` and `.h` files in **C**.
 - _Linting_: linting is available through third-party programs, documented on the given link
-- _formatcmd_: the language can be [formatted](https://github.com/mawww/kakoune/blob/master/rc/tools/format.kak) through this external command, but you need to plug in explicitly in your `kakrc`. Example with `rust` using a [hook](https://github.com/mawww/kakoune/blob/master/doc/pages/hooks.asciidoc):
-
-```kak
-hook global WinSetOption filetype=rust %{
-  set window formatcmd 'rustfmt'
-}
-```
+- _Formatting_: automatic formatting is available through third-party programs, documented on the given link
 
 <table>
     <thead>
@@ -23,7 +17,7 @@ hook global WinSetOption filetype=rust %{
             <th>Name</th>
             <th>Alt File</th>
             <th>Linting</th>
-            <th>formatcmd</th>
+            <th>Formatting</th>
         </tr>
     </thead>
     <tbody>
@@ -34,19 +28,16 @@ hook global WinSetOption filetype=rust %{
             <td></td>
         </tr>
         <tr>
-            <th rowspan="2"><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C</a></th>
-            <td rowspan="2">✔</td>
-            <td rowspan="2"><a href="../Lint#C">yes</a></td>
-            <td><a href="http://astyle.sourceforge.net/">astyle</a></td>
-        </tr>
-        <tr>
-            <td><a href="https://www.gnu.org/software/indent/">GNU indent</a></td>
+            <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C</a></th>
+            <td>✔</td>
+            <td><a href="../Lint#C">yes</a></td>
+            <td><a href="../Format#C">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/c-family.kak">C++</a></th>
             <td>✔</td>
             <td><a href="../Lint#C-1">yes</a></td>
-            <td><a href="http://astyle.sourceforge.net/">astyle</a></td>
+            <td><a href="../Format#c-1">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/clojure.kak">Clojure</a></th>
@@ -64,13 +55,13 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/css.kak">CSS</a></th>
             <td></td>
             <td><a href="../Lint#CSS">yes</a></td>
-            <td><a href="https://github.com/prettier/prettier">prettier</a></td>
+            <td><a href="../Format#CSS">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/d.kak">D</a></th>
             <td></td>
             <td><a href="../Lint#D">yes</a></td>
-            <td><a href="https://github.com/dlang-community/dfmt">dfmt</a><br /> <code>dfmt</code></td>
+            <td><a href="../Format#D">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elixir.kak">elixir</a></th>
@@ -82,19 +73,19 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/elm.kak">elm</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/avh4/elm-format">elm-format</a></td>
+            <td><a href="../Format#Elm">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/fish.kak">fish</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://fishshell.com/docs/current/commands.html#fish_indent">fish_indent</a></td>
+            <td><a href="../Format#Fish">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/go.kak">Go</a></th>
             <td></td>
             <td><a href="../Lint#Go">yes</a></td>
-            <td><a href="https://golang.org/cmd/gofmt/">gofmt</a></td>
+            <td><a href="../Format#Go">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/haml.kak">HAML</a></th>
@@ -106,7 +97,7 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/html.kak">HTML</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/reshape/reshape">reshape</a></td>
+            <td><a href="../Format#HTML">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/hbs.kak">Handlebars</a></th>
@@ -136,13 +127,13 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/javascript.kak">JavaScript</a></th>
             <td></td>
             <td><a href="../Lint#JavaScript">yes</a></td>
-            <td><a href="https://github.com/prettier/prettier">prettier</a></td>
+            <td><a href="../Format#JavaScript">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/json.kak">JSON</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://stedolan.github.io/jq/">jq</a><br /><a href="https://github.com/prettier/prettier">prettier</a></td>
+            <td><a href="../Format#JSON">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/julia.kak">Julia</a></th>
@@ -196,13 +187,13 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ocaml.kak">Ocaml</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/OCamlPro/ocp-indent">ocp-indent</a></td>
+            <td><a href="../Format#Ocaml">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/perl.kak">Perl</a></th>
             <td></td>
             <td></td>
-            <td><a href="http://perltidy.sourceforge.net/">perltidy</a></td>
+            <td><a href="../Format#Perl">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/php.kak">PHP</a></th>
@@ -211,13 +202,10 @@ hook global WinSetOption filetype=rust %{
             <td></td>
         </tr>
         <tr>
-            <th rowspan="2"><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/python.kak">Python</a></th>
-            <td rowspan="2"></td>
-            <td rowspan="2"><a href="../Lint#Python">yes</a></td>
-            <td><a href="https://pypi.python.org/pypi/autopep8">autopep8</a></td>
-        </tr>
-        <tr>
-            <td><a href="https://github.com/ambv/black">black</a></td>
+            <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/python.kak">Python</a></th>
+            <td></td>
+            <td><a href="../Lint#Python">yes</a></td>
+            <td><a href="../Format#Python">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/pony.kak">Pony</a></th>
@@ -241,19 +229,19 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/ruby.kak">Ruby</a></th>
             <td>✔</td>
             <td><a href="../Lint#Ruby">yes</a></td>
-            <td> <a href="http://batsov.com/rubocop/">rubocop</a><br /> <code>rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'</code> </td>
+            <td><a href="../Format#Ruby">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">Rust</a></th>
             <td></td>
             <td></td>
-            <td> <a href="https://github.com/rust-lang-nursery/rustfmt">rustfmt</a><br /> <code>rustfmt</code> </td>
+            <td><a href="../Format#Rust">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/sass.kak">SASS</a> &amp; <a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/scss.kak">SCSS</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/prettier/prettier">prettier</a></td>
+            <td><a href="../Format#SASS-SCSS">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/scala.kak">Scala</a></th>
@@ -283,13 +271,13 @@ hook global WinSetOption filetype=rust %{
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/yaml.kak">YAML</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/prettier/prettier">prettier</a></td>
+            <td><a href="../Format#YAML">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/zig.kak">Zig</a></th>
             <td></td>
             <td></td>
-            <td><a href="https://github.com/ziglang/zig">zig fmt</a><br /> <code>zig fmt --stdin</code></td>
+            <td><a href="../Format#Zig">yes</a></td>
         </tr>
     </tbody>
 </table>
