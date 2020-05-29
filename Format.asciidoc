@@ -115,6 +115,14 @@ hook global BufSetOption filetype=json %{
 }
 ```
 
+#### https://docs.python.org/3/library/json.html#module-json.tool[python]
+
+```kak
+hook global BufSetOption filetype=json %{
+    set-option buffer formatcmd 'python3 -m json.tool'
+}
+```
+
 ## Julia
 
 ## Latex
