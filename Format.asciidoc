@@ -25,7 +25,7 @@ Here are other points to consider, in relation with other built-in commands:
 
 ```kak
 hook global BufSetOption filetype=c %{
-  set buffer formatcmd 'astyle'
+    set-option buffer formatcmd 'astyle'
 }
 ```
 
@@ -33,7 +33,7 @@ hook global BufSetOption filetype=c %{
 
 ```kak
 hook global BufSetOption filetype=c %{
-  set buffer formatcmd 'indent'
+    set-option buffer formatcmd 'indent'
 }
 ```
 
@@ -43,7 +43,7 @@ hook global BufSetOption filetype=c %{
 
 ```kak
 hook global BufSetOption filetype=cpp %{
-  set buffer formatcmd 'astyle'
+    set-option buffer formatcmd 'astyle'
 }
 ```
 
@@ -61,7 +61,7 @@ hook global BufSetOption filetype=cpp %{
 
 ```kak
 hook global BufSetOption filetype=d %{
-  set buffer formatcmd 'dfmt'
+    set-option buffer formatcmd 'dfmt'
 }
 ```
 
@@ -81,7 +81,7 @@ hook global BufSetOption filetype=d %{
 
 ```kak
 hook global BufSetOption filetype=go %{
-  set buffer formatcmd 'gofmt'
+    set-option buffer formatcmd 'gofmt'
 }
 ```
 
@@ -111,7 +111,7 @@ hook global BufSetOption filetype=go %{
 
 ```kak
 hook global BufSetOption filetype=json %{
-  set buffer formatcmd 'jq .'
+    set-option buffer formatcmd 'jq .'
 }
 ```
 
@@ -131,7 +131,7 @@ hook global BufSetOption filetype=json %{
 
 ```kak
 hook global BufSetOption filetype=markdown %{
-  set buffer formatcmd 'markdownfmt'
+    set-option buffer formatcmd 'markdownfmt'
 }
 ```
 
@@ -155,7 +155,7 @@ hook global BufSetOption filetype=markdown %{
 
 ```kak
 hook global BufSetOption filetype=python %{
-  set buffer formatcmd 'autopep8'
+    set-option buffer formatcmd 'autopep8'
 }
 ```
 
@@ -173,7 +173,7 @@ hook global BufSetOption filetype=python %{
 
 ```kak
 hook global BufSetOption filetype=ruby %{
-  set buffer formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+    set-option buffer formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
 }
 ```
 
@@ -183,7 +183,7 @@ hook global BufSetOption filetype=ruby %{
 
 ```kak
 hook global BufSetOption filetype=rust %{
-  set buffer formatcmd 'rustfmt'
+    set-option buffer formatcmd 'rustfmt'
 }
 ```
 
@@ -209,6 +209,6 @@ hook global BufSetOption filetype=rust %{
 
 ```kak
 hook global BufSetOption filetype=zig %{
-  set buffer formatcmd 'zig fmt --stdin'
+    set-option buffer formatcmd 'zig fmt --stdin'
 }
 ```
