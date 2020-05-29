@@ -51,7 +51,7 @@ hook global WinSetOption filetype=rust %{
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/clojure.kak">Clojure</a></th>
             <td></td>
-            <td></td>
+            <td><a href="../Lint#Clojure">yes</a></td>
             <td></td>
         </tr>
         <tr>
