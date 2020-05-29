@@ -55,10 +55,14 @@ hook global WinSetOption filetype=javascript %{
 }
 ```
 
-in the above, we're setting http://eslint.org/[eslint] as our
+In the above code, we set http://eslint.org/[eslint] as our
 `lintcmd` command. In order for `eslint` to output diagnostics
 that can be understood by kakoune, we wrap the utility using a
 https://github.com/Delapouite/eslint-formatter-kakoune[custom formatter].
+
+Make also sure that eventual formatting capabilities of the linter are disabled.
+The purpose of a linting tool within the context of the `:lint` command is to
+focus on reporting errors and warnings, it is therefore not expected to modify the buffer.
 
 The following sections document values for the `lintcmd` option that work
 with different linters. **Do not forget** to call `lint-enable` from your
