@@ -113,6 +113,16 @@ hook global WinSetOption filetype=cpp %{
 
 ## Clojure
 
+#### https://github.com/candid82/joker[joker]
+
+Using this linter requires the https://github.com/w33tmaricich/clj-kakoune-joker[clj-kakoune-joker] wrapper.
+
+```kak
+hook global WinSetOption filetype=clojure %{
+    set-option window lintcmd "clj-kj.sh"
+}
+```
+
 ## CoffeeScript
 
 #### https://github.com/clutchski/coffeelint[coffeelint]
