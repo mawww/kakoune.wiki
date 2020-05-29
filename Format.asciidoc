@@ -111,7 +111,7 @@ hook global BufSetOption filetype=go %{
 
 ```kak
 hook global BufSetOption filetype=json %{
-    set-option buffer formatcmd 'jq .'
+    set-option buffer formatcmd "jq --indent %opt{tabstop} ."
 }
 ```
 
