@@ -18,3 +18,90 @@ There are few things to consider:
 - if possible, the formatting rules should be in sync with the ones used by link:../EditorConfig[EditorConfig]
 - a link:../Lint[linter] should focus only on errors and warnings, so rules about formatting should be disabled
 - some https://github.com/ul/kak-lsp[LSP] servers provide a format command but it's often not very configurable
+
+
+## AsciiDoc
+
+## C
+
+## C++
+
+## Clojure
+
+## CoffeeScript
+
+## CSS
+
+## D
+
+## Elixir
+
+## Elm
+
+## Fish
+
+## Go
+
+## HAML
+
+## HTML
+
+## Handlebars
+
+## Haskell
+
+## INI
+
+## Java
+
+## JavaScript
+
+## JSON
+
+## Julia
+
+## Latex
+
+## Lua
+
+## LISP
+
+## Makefile
+
+## Markdown
+
+## MoonScript
+
+## Nim
+
+## Ocaml
+
+## Perl
+
+## PHP
+
+## Python
+
+## Pony
+
+## Pug
+
+## Ragel
+
+## Ruby
+
+## Rust
+
+## SASS
+
+## Scala
+
+## Shell
+
+## Swift
+
+## TUP
+
+## YAML
+
+## Zig
