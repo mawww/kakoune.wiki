@@ -143,7 +143,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 <td>format, format-buffer, format-selections</td>
 <td></td>
 <td></td>
-<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Format">format…</a></td>
 </tr>
 
 <tr>
