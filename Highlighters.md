@@ -23,6 +23,7 @@ addhl column 4 red           # all chars in column 4 will be have a red color
 addhl column 5 red,blue+b    # all chars in column 5 will be red on blue and in bold
 addhl column 6 PrimaryCursor # all chars in column 6 will be the same face than `PrimaryCursor` (see below)
 ```
+https://github.com/insipx/kak-crosshairs provides automatic highlighting of current Line/Column
 
 #### ranges
 
