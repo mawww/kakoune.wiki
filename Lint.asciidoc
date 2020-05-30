@@ -17,11 +17,8 @@ its output, to:
 - Display diagnostic messages and notes in inline information popups on
   the relevant lines
 
-In order to make the lint operations work, you must:
-
-- Instruct Kakoune how to run your external linter by setting the `lintcmd`
-  option (c.f. below)
-- Enable on-screen diagnostics with `:lint-enable`
+In order to make the lint operations work, you must instruct Kakoune
+how to run your external linter by setting the `lintcmd`  option.
 
 Kakoune expects a linter to output diagnostics in a certain format
 *on stdout*. If messages are printed on *stderr*, they won't
@@ -51,7 +48,6 @@ example, for JavaScript, you can append the following snippet to your
 ```kak
 hook global WinSetOption filetype=javascript %{
     set-option window lintcmd 'eslint -f ~/eslint-kakoune.js'
-    lint-enable
 }
 ```
 
@@ -65,8 +61,7 @@ The purpose of a linting tool within the context of the `:lint` command is to
 focus on reporting errors and warnings, it is therefore not expected to modify the buffer.
 
 The following sections document values for the `lintcmd` option that work
-with different linters. **Do not forget** to call `lint-enable` from your
-configuration to enable on-screen diagnostics.
+with different linters.
 
 The `lint.kak` script also offers the following commands:
 
