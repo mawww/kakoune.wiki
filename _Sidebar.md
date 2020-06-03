@@ -20,6 +20,7 @@
 * [Indentation & Tabulation](Indentation-and-Tabulation)
 * [Wrapping](Wrapping)
 * [Selections](Selections)
+* [Selections Combinations](Selections-combinations)
 * [Regex](Regex)
 * [Undo tree](Undo-tree)
 
