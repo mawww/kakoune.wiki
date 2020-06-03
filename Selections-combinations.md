@@ -132,7 +132,7 @@ Third line with more text
 ```
 ## What happens if more than 2 selections are involved?
 
-Kakoune can combine selections lists only if they have the **same length**. An error message is displayed otherwise. The combining operators are then applied **pairwise**. It means that the first selection from the selections list saved in the register will be paired with the first one from the current selections list, then the same operation is applied for the second selection in the lists etc…
+Kakoune can combine selections lists only if they have the **same length** (except when appending lists). An error message is displayed otherwise. The combining operators are then applied **pairwise**. It means that the first selection from the selections list saved in the register will be paired with the first one from the current selections list, then the same operation is applied for the second selection in the lists etc…
 
 Let's illustrate with the following buffer:
 
