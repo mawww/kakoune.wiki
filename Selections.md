@@ -10,6 +10,8 @@ map global user a '*%s<ret>' -docstring 'select all'
 - `%` selects the whole buffer
 - `s` opens a prompt waiting for a regex which will be used to make sub-selections. If nothing is entered and the prompt is validated with `<ret>`, the content of the search register is used by default.
 
+## Movements
+
 ### How to make `x` select lines downward and `X` select lines upward?
 
 [more here](https://github.com/mawww/kakoune/issues/1285)
@@ -34,7 +36,7 @@ Also checkout the [vertical-selection plugin](https://github.com/occivink/kakoun
 
 ### How to make word keys discern camelCase or snake_case parts? 
 
-so when you want to select the word - you select it like textobject, [more here](https://github.com/mawww/kakoune/issues/1285)
+so when you want to select the word - you select it like a text-object, [more here](https://github.com/mawww/kakoune/issues/1285)
 
 ```
 def -hidden select-prev-word-part %{
@@ -52,6 +54,9 @@ def -hidden extend-next-word-part %{
 map global normal w :select-next-word-part<ret>
 map global normal W :extend-next-word-part<ret>
 ```
+See: https://github.com/delapouite/kakoune-hump
+
+## Mapping (transforming the content of each selection)
 
 ### How to convert between common case conventions?
 
@@ -79,35 +84,10 @@ def kebabcase %{
 ```
 See https://gitlab.com/FlyingWombat/case.kak
 
-### How to keep selections which have more than 10 chars?
-
-First solution using the *keep regex* primitive `<a-k>`:
-
-`<a-k>.{10,}`
-
-Second solution using the `$` primitive.
-In this particular case it's longer to type but it's more generic and powerful since you can construct predicates based on any value:
-
-`$[ ${#kak_selection} -gt 10 ]<ret>`
-
-Here we use a combination of the shell test command `[` and the `#` operator in the var expansion.
-
 ### How to sort lines?
 
 Pipe your selection into [sort](https://en.wikipedia.org/wiki/Sort_(Unix)): `|sort<ret>`
 You can also deduplicate with the `uniq` command or reverse the letters of a word with `rev` using similar strategies.
-
-### How to select the smallest single selection containing every selection
-
-```
-def selection-hull %{
-  eval -save-regs 'abc' %{
-    exec '"aZ' '<space>"bZ' '"az<a-space>"cZ'
-    eval -itersel %{ exec '"b<a-Z>u' }
-    exec '"bz'
-  }
-}
-```
 
 ### How to prepend lines with their number?
 
@@ -126,6 +106,49 @@ to
 ```
 
 Make one selection per line (with `<a-s>` for instance), enter insert mode with `I` to move cursors at the beginning of each line and insert the content of the *index register* with `<c-r>#`.
+
+## Filtering (reducing the number of multiple selections)
+
+### How to keep selections which have more than 10 chars?
+
+First solution using the *keep regex* primitive `<a-k>`:
+
+```
+<a-k>.{10,}
+```
+
+Second solution using the `$` primitive.
+In this particular case it's longer to type but it's more generic and powerful since you can construct predicates based on any value:
+
+```
+$[ ${#kak_selection} -gt 10 ]<ret>
+```
+
+Here we use a combination of the [shell test command `[`](https://en.wikipedia.org/wiki/Test_(Unix)) and the [`#` operator in the var expansion](https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html).
+
+### How to keep selection based on their index?
+
+The following snippet keeps only "even" selections. So if you have 6 selections, it only keeps selection 2, 4 and 6 :
+
+```
+$[ $((kak_main_reg_hash % 2)) -eq 0 ]<ret>
+```
+
+Here we use a combination of the [shell test command `[`](https://en.wikipedia.org/wiki/Test_(Unix)) and the [`(())` shell arithmetic command](https://www.gnu.org/software/bash/manual/html_node/Shell-Arithmetic.html).
+
+### How to select the smallest single selection containing every selection?
+
+```
+def selection-hull %{
+  eval -save-regs 'abc' %{
+    exec '"aZ' '<space>"bZ' '"az<a-space>"cZ'
+    eval -itersel %{ exec '"b<a-Z>u' }
+    exec '"bz'
+  }
+}
+```
+
+
 
 ## See Also
 
