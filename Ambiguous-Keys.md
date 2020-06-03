@@ -14,3 +14,9 @@ If you really want to map `<c-m>` instead of `<ret>` (because `<c-m>` has some m
     hook global normal RawKey <ret>       %{ execute-keys -with-maps <c-m>; execute-keys -with-maps <c-j> }
     hook global normal RawKey <tab>       %{ execute-keys -with-maps <c-i> }
     hook global normal RawKey <backspace> %{ execute-keys -with-maps <c-h> }
+
+## Relevant discussions
+
+* https://github.com/mawww/kakoune/issues/1012
+* https://github.com/mawww/kakoune/issues/2209
+* https://github.com/mawww/kakoune/issues/2554
