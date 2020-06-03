@@ -39,8 +39,8 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>N</th><td>extend with next current search pattern match</td><td>extend with previous current search pattern match</td><td/><td></td></tr>
 <tr><th>o</th><td>insert on new line below</td><td>add a new empty line below</td><td>jump backward in jump list</td><td></td></tr>
 <tr><th>O</th><td>insert on new line above</td><td>add a new empty line above</td><td/><td></td></tr>
-<tr><th>p</th><td>paste after selected text</td><td>paste every yanked selection after selected text</td><td/><td></td></tr>
-<tr><th>P</th><td>paste before selected text</td><td>paste every yanked selection before selected text</td><td/><td></td></tr>
+<tr><th>p</th><td>[[paste after selected text|Registers---Clipboard]]</td><td>paste every yanked selection after selected text</td><td/><td></td></tr>
+<tr><th>P</th><td>[[paste before selected text|Registers---Clipboard]]</td><td>paste every yanked selection before selected text</td><td/><td></td></tr>
 <tr><th>q</th><td>replay recorded macro</td><td/><td/><td></td></tr>
 <tr><th>Q</th><td>start or end macro recording</td><td/><td/><td></td></tr>
 <tr><th>r</th><td>replace with character</td><td/><td/><td></td></tr>
@@ -57,7 +57,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>W</th><td>extend to next word start</td><td>extend to next WORD start</td><td/><td></td></tr>
 <tr><th>x</th><td>select line</td><td>extend selections to whole lines</td><td/><td></td></tr>
 <tr><th>X</th><td>extend line</td><td>crop selections to whole lines</td><td/><td></td></tr>
-<tr><th>y</th><td>yank selected text</td><td/><td/><td></td></tr>
+<tr><th>y</th><td>[[yank (copy) selected text|Registers---Clipboard]]</td><td/><td/><td></td></tr>
 <tr><th>Y</th><td></td><td/><td/><td></td></tr>
 <tr><th>z</th><td>restore selections</td><td>[[combine selections from register|Selections-Combinations]]</td><td/><td></td></tr>
 <tr><th>Z</th><td>save selections</td><td>[[combine selections to register|Selections-Combinations]]</td><td/><td></td></tr>
