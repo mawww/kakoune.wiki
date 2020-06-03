@@ -109,7 +109,7 @@ def selection-hull %{
 }
 ```
 
-## How to prepend lines with their number?
+### How to prepend lines with their number?
 
 To go from
 ```
@@ -127,7 +127,11 @@ to
 
 Make one selection per line (with `<a-s>` for instance), enter insert mode with `I` to move cursors at the beginning of each line and insert the content of the *index register* with `<c-r>#`.
 
-### Plugins dealing with selections : 
+## See Also
+
+- [[Selections-combinations]]: how to use `<a-z>` and `<a-Z>`
+
+## Plugins dealing with selections : 
 
 - [vertical-selection](https://github.com/occivink/kakoune-vertical-selection) copy the current selection up and downwards to all lines matching the current selection.
 - [phantom-selection](https://github.com/occivink/kakoune-phantom-selection) interactively iterate over the current selections one by one.
