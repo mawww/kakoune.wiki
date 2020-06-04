@@ -64,5 +64,6 @@ You can use [smarttab.kak](https://github.com/andreyorst/smarttab.kak) plugin. I
 ## See also
 
 - [[Wrapping|Wrapping]]
+- [[EditorConfig]]
 - [Audoedit](https://github.com/mawww/kakoune/blob/master/doc/autoedit.asciidoc)
 - [lineindent.kak](https://github.com/lenormf/kakoune-extra/blob/master/lineindent.asciidoc)
