@@ -1,5 +1,5 @@
-# Sharing clipboards between tmux panes
-If your kak panes are from the same session (either created through `:new` or explicitly by running in client mode `kak -c <session>`), registers are shared, so copy paste should work directly, without needing to use the system clipboard.
+# Sharing clipboards between kakoune clients (e.g. tmux panes)
+If your kak clients are connected to the same session (either created through `:new` inside supported [windowing managers](https://github.com/mawww/kakoune/wiki#rcwindowing) or explicitly by running in client mode `kak -c <session>`), registers are shared, so copy paste should work directly, without needing to use the system clipboard.
 
 # Using the System Clipboard
 You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/index.php/Clipboard) like `xsel`, `xclip` or `pbcopy`/`pbpaste` ([macOS](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/man1/pbcopy.1.html)). See [xsel vs xclip](https://askubuntu.com/questions/705620/xclip-vs-xsel#705658).
@@ -36,6 +36,10 @@ hook global NormalKey y|d|c %{ nop %sh{
   fi
 }}
 ```
+
+### Yank using terminal escape sequences (OSC 52)
+
+Some terminals and tmux also allow setting the system clipboard (or tmux buffer) by sending a special escape sequence to the terminal. This also allows forwarding through SSH sessions if you are running kakoune on a remote server. See [this post](https://discuss.kakoune.com/t/clipboard-integration-using-osc-52) for setup instructions.
 
 ## To paste
 `! xsel --output --clipboard <ret>`
