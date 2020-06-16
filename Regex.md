@@ -27,6 +27,12 @@ It is possible to make case insensitive regex by prefixing the expression with `
 
 Use the *Quote* flags, by surrounding your query with `\Q` and `\E`. Everything in between will be treated literally.
 
+### Remove non-ASCII characters from a buffer
+
+```
+%s[^\x00-\x7F]<ret>d
+```
+
 ## See also
 
 - http://regexr.com/
