@@ -59,7 +59,6 @@ Tips to customize the way kakoune looks in the terminal
 - [[Languages|Languages]] — support for `C`, `C++`, `Java`, `Python`…
 - [[IDE|IDE]] — organize multiple windows
 - [[Bar|Bar]] – use lemonbar / polybar to display extra info like the buffer list
-- [Open files in specific client](https://github.com/mawww/kakoune/wiki/Open-files-in-specific-client)
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [[Registers & Clipboard|Registers---Clipboard]] — cut, copy, paste with system
 - [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
