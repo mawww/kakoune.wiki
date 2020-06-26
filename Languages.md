@@ -169,7 +169,7 @@ For a list of linters and formatters that may be used alongside the support lang
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/markdown.kak">Markdown</a></th>
             <td>×</td>
             <td></td>
-            <td><a href="Format#C">yes</a></td>
+            <td><a href="Format#Markdown">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/moon.kak">MoonScript</a></th>
