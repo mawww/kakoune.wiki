@@ -65,6 +65,12 @@ You can replace `xsel --output --clipboard` with:
 * `,p` - paste after from system clipboard (, is default for user mode)
 * `,P` - paste before from system clipboard (, is default for user mode)
 
+## Paste with mouse middle click
+
+```
+hook global RawKey <mouse:press:middle:.*> exec !xclip<space>-o<ret
+```
+
 ## Linewise vs characterwise
 
 If the content of the register you're about to paste ends with a new line char `\n`, the `p` command effect will be transformed from a `InputMode::Append` to `InsertMode::InsertAtNextLineBegin` meanwhile a `P` command effect will be transformed from a `InputMode::Insert` to `InsertMode::InsertAtLineBegin`.
