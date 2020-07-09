@@ -10,6 +10,10 @@ On Windows, you can use `clip.exe` (in the path by default) to save to system cl
 
 You can also sync with the paste buffer in tmux with `save-buffer` and `show-buffer` commands, as shown below.
 
+## Paste raw text without indentation
+
+Use <kbd>\\</kbd> before the edit mode (E.g. `\i`) to prevent hooks from interfering with indentation while pasting.
+
 ## To yank (copy)
 `<a-|> xsel --input --clipboard <ret>`
 
