@@ -143,6 +143,14 @@ hook global BufSetOption filetype=markdown %{
 }
 ```
 
+#### https://pandoc.org/[Pandoc]
+
+```kak
+hook global BufSetOption filetype=markdown %{
+    set-option buffer formatcmd 'pandoc -f commonmark -t commonmark'
+}
+```
+
 ## MoonScript
 
 ## Nim
