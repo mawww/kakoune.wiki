@@ -120,7 +120,7 @@ hook global BufSetOption filetype=javascript %{
 #### https://github.com/prettier/prettier[prettier]
 
 ```kak
-hook global BufSetOption filetype=javascript %{
+hook global BufSetOption filetype=json %{
     set-option buffer formatcmd "prettier --stdin-filepath=%val{buffile}"
 }
 ```
