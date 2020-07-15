@@ -55,6 +55,12 @@ hook global BufSetOption filetype=cpp %{
 
 #### https://github.com/prettier/prettier[prettier]
 
+```kak
+hook global BufSetOption filetype=css %{
+    set-option buffer formatcmd "prettier --stdin-filepath=%val{buffile}"
+}
+```
+
 ## D
 
 #### https://github.com/dlang-community/dfmt[dfmt]
