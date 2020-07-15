@@ -71,6 +71,12 @@ hook global BufSetOption filetype=d %{
 
 #### https://github.com/avh4/elm-format[elm-format]
 
+```kak
+hook global BufSetOption filetype=elm %{
+    set-option buffer formatcmd 'elm-format --stdin'
+}
+```
+
 ## Fish
 
 #### https://fishshell.com/docs/current/commands.html#fish_indent[fish_indent]
