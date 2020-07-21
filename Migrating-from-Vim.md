@@ -101,6 +101,9 @@ and you'll have to hit `<esc>` again to get back to Normal mode. Normally
 this is what you want (especially for scripting and mappings), but if you
 use it interactively you may get a surprise.
 
+Edit alternate file / Previously edited file:
+  * vim: `<c-^>` (in Normal mode)
+  * kak: `ga` (in Normal mode)
 
 ## Your <code>kakrc</code>
 
