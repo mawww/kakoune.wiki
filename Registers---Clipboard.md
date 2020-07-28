@@ -19,12 +19,22 @@ Use <kbd>\\</kbd> before the edit mode (E.g. `\i`) to prevent hooks from interfe
 
 `<a-|>` pipes each selection through the given external filter program and ignore its output.
 
-You may want to use the following hook to automate the dialog with the system clipboard, on each `y`, `d` or `c` operations:
+If your copy of Kakoune is newer than July 2020, you can use the `RegisterModified` hook to automatically update the system clipboard whenever you yank, delete, change, or otherwise update the default change register (`"`, the double-quote register):
+
+```
+hook global RegisterModified '"' %{ nop %sh{
+  printf %s "$kak_main_reg_dquote" | xsel --input --clipboard
+}}
+```
+
+If your copy of Kakoune is older, you can get nearly the same effect by hooking the `y`, `d`, and `c` keys directly:
+
 ```
 hook global NormalKey y|d|c %{ nop %sh{
   printf %s "$kak_main_reg_dquote" | xsel --input --clipboard
 }}
 ```
+
 You can replace `xsel --input --clipboard` with:
 - `wl-copy > /dev/null 2>&1 &` for Wayland's equivalent
 - `pbcopy` for macOS equivalent
@@ -32,13 +42,20 @@ You can replace `xsel --input --clipboard` with:
 
 Notice that [xclip will not work using this example](https://github.com/mawww/kakoune/issues/2325).
 
-For tmux, you can use:
+Because tmux doesn't accept buffer data on standard input, you need to replace that entire line with::
+
+```sh
+tmux set-buffer -- "$kak_main_reg_dquote"
 ```
-hook global NormalKey y|d|c %{ nop %sh{
-  if [ -n $TMUX ]; then
+
+If you use the same Kakoune configuration in different environments, you may want to intelligently decide which clipboard to try to copy to:
+
+```sh
+if [ -n "$DISPLAY" ]; then
+    printf %s "$kak_main_reg_dquote" | xsel --input --clipboard
+elif [ -n "$TMUX" ]; then
     tmux set-buffer -- "$kak_main_reg_dquote"
-  fi
-}}
+fi
 ```
 
 ### Yank using terminal escape sequences (OSC 52)
