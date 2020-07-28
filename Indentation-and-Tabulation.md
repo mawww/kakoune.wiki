@@ -1,5 +1,14 @@
 [![Tabs versus Spaces (Silicon Valley)](https://img.youtube.com/vi/V7PLxL8jIl8/0.jpg)](https://youtu.be/V7PLxL8jIl8)
 
+## Basic Settings
+
+Kakoune has two relevant settings you might want to check: `tabstop` sets the width of each tab character (inserted with the `<tab>` key), and `indentwidth` sets the number of spaces inserted or removed by the `>` and `<` commands.
+
+If you're the kind of person who hates tabs for indentation and only wants to use spaces, you'll probably want to map `<tab>` to something else, and control the amount of indenting by setting `indentwidth`.
+
+If you're the kind of person who hates spaces for indentation and only wants to use tabs, you'll probably want to set `indentwidth` to 0 (which means "indent with a tab, not spaces") and control the amount of indenting by setting `tabstop`.
+
+
 ## Paste some text from the clipboard without triggering indentation
 
 Use <kbd>\\</kbd> before entering insert mode to prevent hooks from being executed in this insert session (<kbd>\\</kbd> <kbd>i</kbd> for example, then use your terminal pasting capability like <kbd>Shift</kbd> <kbd>Insert</kbd> or mouse middle click).
