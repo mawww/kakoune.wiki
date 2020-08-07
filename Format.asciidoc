@@ -189,6 +189,12 @@ hook global BufSetOption filetype=markdown %{
 
 ## PHP
 
+```kak
+hook global BufSetOption filetype=php %{
+    set-option buffer formatcmd 'phpcbf -q --stdin-path="$kak_buffile" - || true'
+}
+```
+
 ## Python
 
 #### https://pypi.python.org/pypi/autopep8[autopep8]
@@ -200,6 +206,12 @@ hook global BufSetOption filetype=python %{
 ```
 
 #### https://github.com/ambv/black[black]
+
+```kak
+hook global BufSetOption filetype=python %{
+    set-option buffer formatcmd 'black -'
+}
+```
 
 ## Pony
 
