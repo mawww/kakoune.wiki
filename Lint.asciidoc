@@ -275,8 +275,8 @@ hook global WinSetOption filetype=asciidoc %{
 
 ```
 hook global WinSetOption filetype=php %{
-    set-option window lintcmd 'run() { cat "$1" | phpcs --standard=WordPress-Core --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
-    set-option window formatcmd 'phpcbf -q --standard=WordPress-Core --stdin-path="$kak_buffile" - || true'
+    set-option window lintcmd 'run() { cat "$1" | phpcs --report="emacs" --stdin-path="$kak_buffile" - | sed "s/ - /: /" ; } && run'
+    set-option window formatcmd 'phpcbf -q --stdin-path="$kak_buffile" - || true'
 }
 ```
 
