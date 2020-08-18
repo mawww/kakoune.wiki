@@ -45,6 +45,7 @@
 * [Fuzzy finders](Fuzzy-finder)
 * [JSON-RPC UI](JSON-RPC)
 * [bc](Bc)
+* [Qalculate!](Qalculate!)
 * [wc](Wc)
 * [Shell Scripting](Shell-scripting)
 * [[Manipulating dates with Chronic]]
