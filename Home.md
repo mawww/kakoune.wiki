@@ -44,6 +44,11 @@ If you need more help, don't hesitate to ask on:
 - [[Running commands at startup]] - How to use the `kakrc` file and `autoload` directory
 - [[Setting Plugin Options]] - Some plugins' options can't just be set directly in `kakrc`
 
+## Emulation in other Editors
+
+- Emacs - [kakoune.el](https://github.com/jmorag/kakoune.el)
+- VS Code - [Dance](https://github.com/71/dance/)
+
 ## User Interface
 
 Tips to customize the way kakoune looks in the terminal
