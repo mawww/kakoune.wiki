@@ -36,11 +36,10 @@ hook global NormalKey y|d|c %{ nop %sh{
 ```
 
 You can replace `xsel --input --clipboard` with:
+- `xclip -in -selection clipboard >&- 2>&-` if you prefer xclip
 - `wl-copy > /dev/null 2>&1 &` for Wayland's equivalent
 - `pbcopy` for macOS equivalent
 - `clip.exe` for Windows
-
-Notice that [xclip will not work using this example](https://github.com/mawww/kakoune/issues/2325).
 
 Because tmux doesn't accept buffer data on standard input, you need to replace that entire line with::
 
