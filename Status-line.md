@@ -77,16 +77,10 @@ set global modelinefmt 'U+%sh{printf "%04x" "$kak_cursor_char_value"}'
 ## How many buffers are currently open:
 
 ```
-set global modelinefmt '%sh{bs=${kak_buflist//[^:]};echo $((${#bs}+1))} buffers'
+set-option -add global modelinefmt '%sh{printf "﬘->%s"  $(printf %s\\n $kak_buflist |wc -w) }'
 ```
-Explanation:
-```
-# $kak_buflist is a string having each buffer name separated by a colon
-%sh{
-  bs=${kak_buflist//[^:]}; # erase non colon chars
-  echo $((${#bs}+1)) # count the number of colons, and add 1
-}
-```
+
+`$kak_buflist` is a string with all the buffers separated by spaces. `wc -w` will count these. Usually starts with 2, as \*debug\* buffer also listed in `$kak_buflist`.
 
 ## Cursor position as a percentage of the whole file
 
