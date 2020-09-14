@@ -1,3 +1,11 @@
+For editorconfig support, you will need to install the CLI tool.
+
+On debian/ubuntu:
+
+```
+apt install editorconfig
+``` 
+
 You can put the following line in your kakrc:
 
 ```
