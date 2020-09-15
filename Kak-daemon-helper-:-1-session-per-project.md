@@ -1,7 +1,7 @@
 As stated in the documentation one can run kakoune in daemon mode using the following command:
 
 ```sh
-kak -d -s <session-name>
+setsid kak -d -s <session-name> &
 ```
 
 in order to list all sessions:
@@ -26,7 +26,7 @@ socket_file=$(kak -l | grep $server_name)
 
 if [[ $socket_file == "" ]]; then        
     # Create new kakoune daemon for current dir
-    kak -d -s $server_name
+    setsid kak -d -s $server_name &
 fi
 
 # and run kakoune (with any arguments passed to the script)
