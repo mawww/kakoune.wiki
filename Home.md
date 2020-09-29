@@ -47,7 +47,9 @@ If you need more help, don't hesitate to ask on:
 ## Emulation in other Editors
 
 - Emacs - [kakoune.el](https://github.com/jmorag/kakoune.el)
-- VS Code - [Dance](https://github.com/71/dance/)
+- VS Code: 
+    - [Dance](https://github.com/71/dance/): Kakoune emulation in native operations
+    - [kakoune-mode](https://git.sr.ht/~reykjalin/kakoune-mode): Kakoune process used as editing driver
 
 ## User Interface
 
