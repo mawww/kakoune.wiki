@@ -79,7 +79,12 @@ Tips to customize the way kakoune looks in the terminal
 - [[Shell Scripting|Shell-scripting]]
 - [[Manipulating dates with Chronic]] — Changing time format, Incrementing / Decrementing dates
 - [[Readline]] - Making `bash` and other apps that use Readline feel more Kakoune-y
-- [[Plugin Managers]] - tools that are aimed to simplify maintenance of installed plugins.
+
+## Plugins
+
+- [[Writing Plugins]] — Tips, tricks and conventions
+- [[Documenting Plugins]] — What to write and where
+- [[Plugin Managers]] — tools that are aimed to simplify maintenance of installed plugins.
 
 ## Supported tools in `rc` dir
 
