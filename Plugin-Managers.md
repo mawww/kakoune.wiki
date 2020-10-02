@@ -1,4 +1,4 @@
-Plugin managers for Kakoune, that aimed to make it easier to manage your plugins.
+Plugin managers for Kakoune, that aimed to make it easier to manage your plugins. You don't need a manager to [[install plugins|Installing Plugins]], but it can simplify fetching dependencies and keeping them up to date.
 
 ## [plug.kak](https://github.com/andreyorst/plug.kak)  
   [vim-plug](https://github.com/junegunn/vim-plug)-like or [vundle.vim](https://github.com/VundleVim/Vundle.vim)-like plugin manager. Features:
