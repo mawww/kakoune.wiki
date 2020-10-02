@@ -84,6 +84,7 @@ Tips to customize the way kakoune looks in the terminal
 
 - [[Writing Plugins]] — Tips, tricks and conventions
 - [[Documenting Plugins]] — What to write and where
+- [[Installing Plugins]] — How to add somebody else's plugin to your configuration
 - [[Plugin Managers]] — tools that are aimed to simplify maintenance of installed plugins.
 
 ## Supported tools in `rc` dir
