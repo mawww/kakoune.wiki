@@ -28,3 +28,33 @@ At the top of `my-plugin.kak`, declare an option to store the path to the plugin
 
 Now `%opt{my_plugin_path}` contains the absolute path of the plugin directory, probably something like `/home/somebody/.config/kak/autoload/kakoune-my-plugin` (but the whole point is that it can vary). When a shell block in your plugin needs to refer to the data file, it can say `$kak_opt_my_plugin_path/data.csv`.
 
+## Create highlighters in the `shared/` namespace
+
+If your plugin adds highlighters for particular files or particular file-types, it can be slow and complicated to set them up from scratch in the `window/` namespace every time they're needed, or tear them down when the file-type changes.
+
+Instead, create your highlighters in the `shared/` namespace when your plugin is loaded. Then when your highlighters are needed in a particular window, use the `ref` highlighter to include the shared highlighters into the window scope. For example, if your plugin creates shared highlighters:
+
+    add-highlighter shared/MyPluginSharedHighlighters group
+    # ...plus a bunch of highlighters inside the group...
+
+...then you can link it into the window scope with:
+
+    add-highlighter window/MyPluginWindowHighlighters ref MyPluginSharedHighlighters
+
+Note that the last parameter is the path of the shared highlighter, without the `shared/` prefix.
+
+## Put slow dependencies in modules
+
+If your plugin needs complicated or expensive initialisation (for example, if you need to create *very* complex shared highlighters, or you want to collect all the executables on the user's `$PATH` or something), it's a good idea to put those steps into a module that can be loaded when needed, instead of running them every time Kakoune starts. It's safe to declare options or define commands outside a module (those are fast), but using commands and especially shell blocks should probably be done in a module.
+
+To create a module, use the `provide-module` command:
+
+    provide-module MyPluginSharedHighlighters %{
+        # ...regular commands in here...
+    }
+
+When you require the side-effects of the module (you want to use the shared highlighters it defines, or read the value of the option it sets, etc.) use the `require-module` command:
+
+    require-module MyPluginSharedHighlighters
+
+The first time Kakoune executes a `require-module` command, it looks up the contents of the corresponding module and executes them, then marks that module as loaded. The second and following times Kakoune executes a `require-module` command, it sees the module is already loaded, and does nothing.
