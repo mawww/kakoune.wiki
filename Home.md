@@ -14,7 +14,7 @@ If you need more help, don't hesitate to ask on:
 
 ## Onboarding
 
-- [Why Kakoune?](http://kakoune.org/why-kakoune/why-kakoune.html)
+- [Why Kakoune?](https://kakoune.org/why-kakoune/why-kakoune.html)
 - [Walkthrough / tutorial](https://github.com/mawww/kakoune/blob/master/contrib/TRAMPOLINE)
 - [[Migrating from Vim|Migrating-from-Vim]]
 - [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
@@ -81,6 +81,8 @@ Tips to customize the way kakoune looks in the terminal
 - [[Readline]] - Making `bash` and other apps that use Readline feel more Kakoune-y
 
 ## Plugins
+
+Find Plugins: https://kakoune.org/plugins.html
 
 - [[Writing Plugins]] — Tips, tricks and conventions
 - [[Documenting Plugins]] — What to write and where
