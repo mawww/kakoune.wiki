@@ -14,3 +14,36 @@ echo %sh{ echo $PPID }
 ## Why should `printf` be favored over `echo`?
 
 https://unix.stackexchange.com/questions/65803/why-is-printf-better-than-echo
+
+## Passing options and values to an expansion
+
+In kakoune's shell expansion, any `$kak_` variable will be expanded before the execution of the shell script.
+
+For example:
+```
+evaluate-commands %sh{
+    echo "echo -debug $kak_selection"
+    echo "execute-keys x"
+    echo "echo -debug $kak_selection"
+}
+```
+Will do the same as:
+```
+evaluate-commands %sh{
+    echo "echo -debug $kak_selection"
+    echo "echo -debug $kak_selection"
+}
+execute-keys x
+```
+
+To print the whole line selected by execute-keys x you must do
+```
+evaluate-commands %sh{
+    echo "echo -debug $kak_selection"
+    echo "execute-keys x"
+}
+evaluate-commands %sh{
+    echo "echo -debug $kak_selection"
+}
+```
+
