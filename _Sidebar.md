@@ -49,5 +49,11 @@
 * [wc](Wc)
 * [Shell Scripting](Shell-scripting)
 * [[Manipulating dates with Chronic]]
-* [[Plugin Managers]]
 * [[Integrating Other CLI apps]]
+
+## Plugins
+
+* [[Installing Plugins]]
+* [[Writing Plugins]]
+* [[Documenting Plugins]]
+* [[Plugin Managers]]
