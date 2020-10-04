@@ -1,4 +1,4 @@
-Since September 2020, Kakoune's `:doc` command will search for and render documentation loaded from plugins. To make it as easy as possible for your users to understand and use your plugin, it's helpful to follow these conventions for documentation.
+[Since September 2020](https://github.com/mawww/kakoune/commit/9401a9fd2514559ec486aeef778251d355a86854), Kakoune's [`:doc`](https://github.com/mawww/kakoune/blob/master/rc/tools/doc.kak) command will search for and render documentation loaded from plugins. To make it as easy as possible for your users to understand and use your plugin, it's helpful to follow these conventions for documentation.
 
 ## What documentation goes where?
 
@@ -68,7 +68,7 @@ If there's any particularly common environments or work-flows for your plugin, y
 
 For example, macOS is unusual because there's no official package repository like other Unix-based systems have, and because the GUI is not based on X11 like other Unix-based systems use. If your plugin touches either of those areas, you may wish to write a special guide to configuring and using your plugin on macOS.
 
-As another example, many people use Kakoune inside tmux, and tmux is far more flexible than other windowing systems Kakoune supports. If your plugin includes some kind of user-interface element, you may wish to write a special guide to making the best use of it inside tmux.
+As another example, many people use Kakoune inside [tmux](https://github.com/tmux/tmux), and tmux is far more flexible than other windowing systems Kakoune supports. If your plugin includes some kind of user-interface element, you may wish to write a special guide to making the best use of it inside tmux.
 
 ### Explanations
 
