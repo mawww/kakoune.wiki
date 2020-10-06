@@ -16,7 +16,7 @@ You can customize this value by setting the `grepcmd` option.
 For instance, you may want to to rely on a similar tool to do the job, such as [Ag (The Silver Searcher)](https://github.com/ggreer/the_silver_searcher), [Ack](https://beyondgrep.com/) or [ripgrep](https://github.com/BurntSushi/ripgrep): 
 
 ```
-set global grepcmd 'rg --column'
+set-option global grepcmd 'rg --column'
 ```
 
 See also https://github.com/occivink/kakoune-find
