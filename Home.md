@@ -104,7 +104,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 <tr><th colspan=6><h3>rc/detection<h3></th></tr>
 
 <tr>
-<td><a href="https://github.com/mawww/kakoune/blob/master/rc/tools/editorconfig.kak">editorconfig</a></td>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/detection/editorconfig.kak">editorconfig</a></td>
 <td>editorconfig-load</td>
 <td></td>
 <td><a href="http://editorconfig.org">http://editorconfig.org</a></td>
