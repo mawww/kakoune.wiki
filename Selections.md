@@ -136,6 +136,8 @@ $[ $((kak_main_reg_hash % 2)) -eq 0 ]<ret>
 
 Here we use a combination of the [shell test command `[`](https://en.wikipedia.org/wiki/Test_(Unix)) and the [`(())` shell arithmetic command](https://www.gnu.org/software/bash/manual/html_node/Shell-Arithmetic.html).
 
+Design more complex filters by using small wrappers in python or lua: https://discuss.kakoune.com/t/filter-your-selections-more-easily/1296
+
 ### How to select the smallest single selection containing every selection?
 
 ```
