@@ -47,3 +47,6 @@ evaluate-commands %sh{
 }
 ```
 
+## See also
+
+* https://en.wikipedia.org/wiki/Delimiter - about quoting and escape characters
