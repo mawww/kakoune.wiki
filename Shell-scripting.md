@@ -49,4 +49,5 @@ evaluate-commands %sh{
 
 ## See also
 
+* https://github.com/dylanaraps/pure-sh-bible - lots of snippets to deal with strings, lists…
 * https://en.wikipedia.org/wiki/Delimiter - about quoting and escape characters
