@@ -56,9 +56,9 @@ If -force is specified, changes will also be applied to files that do not curren
     # Save the registers c,s,i and f because they will be changed in this code
     eval -no-hooks -save-regs 'csif' %{
         # Set the values of s, i and f
-        reg s "" # keep track of the maount of changes applied
-        reg i "" # keep track of the maount of changes ignored
-        reg f "" # keep track of the maount of changes failed
+        reg s "" # keep track of the amount of changes applied
+        reg i "" # keep track of the amount of changes ignored
+        reg f "" # keep track of the amount of changes failed
         # The following block is run in a %sh{} block, so it is shell code
         reg c %sh{                              # store the implementation to execute in the register "c"
             [ "$1" = "-force" ] &&              # If the first argument of find-apply-changes is the string "-force"
