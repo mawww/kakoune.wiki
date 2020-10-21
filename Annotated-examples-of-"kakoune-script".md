@@ -128,12 +128,12 @@ If -force is specified, changes will also be applied to files that do not curren
         # print something in the prompt line while interpreting markup
         echo -markup %sh{                              # Open a shell
             printf "{Information}"                     # Apply the {Information} face, see :doc faces
-            s=${#kak_main_reg_s}                       # Set a local variable "s" to the contents of the kakoune "s" register which holds an "o" for every successful application
+            s=${#kak_main_reg_s}                       # Set a local variable "s" to the length of the kakoune "s" register which holds an "o" for every successful application
             [ $s -ne 1 ] && p=s                        # If there are 0 or more than 1 changes applied, we need to say "changes" instead of "change", so set $p to "s"
             printf "%i change%s applied" "$s" "$p"     # Print the number of changes applied
-            i=${#kak_main_reg_i}                       # Set a local variable "i" to the contents of the kakoune "i" register which holds an "o" for every successful application
+            i=${#kak_main_reg_i}                       # Set a local variable "i" to the length of the kakoune "i" register which holds an "o" for every successful application
             [ $i -gt 0 ] && printf ", %i ignored" "$i" # If there are ignored selections, print how many it were
-            f=${#kak_main_reg_f}                       # Set a local variable "f" to the contents of the kakoune "f" register which holds an "o" for every successful application
+            f=${#kak_main_reg_f}                       # Set a local variable "f" to the length of the kakoune "f" register which holds an "o" for every successful application
             [ $f -gt 0 ] && printf ", %i failed" "$f"  # If there are failed selections, print how many it were
         }
     }
