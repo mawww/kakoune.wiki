@@ -51,3 +51,8 @@ evaluate-commands %sh{
 
 * https://github.com/dylanaraps/pure-sh-bible - lots of snippets to deal with strings, lists…
 * https://en.wikipedia.org/wiki/Delimiter - about quoting and escape characters
+
+### AWK
+
+* https://www.grymoire.com/Unix/Awk.html
+* https://learnbyexample.github.io/learn_gnuawk/
