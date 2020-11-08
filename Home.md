@@ -296,5 +296,15 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 <td></td>
 </tr>
 
+<tr><th colspan=6><h3>rc/filetype<h3></th></tr>
+
+<tr>
+<td><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/rust.kak">rust</a></td>
+<td></td>
+<td></td>
+<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Rust">rust...</a></td>
+</tr>
+
 </tr>
 </tbody></table>
