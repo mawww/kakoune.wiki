@@ -2,6 +2,10 @@ Rust features indentation, inspired by other auto languages in kakoune as well a
 
 Most of the parts will auto-indent on-the-fly.
 
+# Fixes
+
+- 100 rust max width wrap and tabstop, see https://github.com/mawww/kakoune/pull/3510
+
 # Features (less known)
 
 - Continue comments
