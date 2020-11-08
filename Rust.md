@@ -6,33 +6,33 @@ Most of the parts will auto-indent on-the-fly.
 
 - Continue comments
 
-```
-/// <ret>
+```rust
+/// <ret>             // trailing whitespace will be removed when leaving insert mode
 ```
 
 - Remove comments
 
-```
+```rust
 ///<ret>
 ```
 
 - Auto indent
 
-```
+```rust
 struct Option<T>
-    where<ret>        <-- will dedent where
+    where<ret>        // <-- will dedent where
 ```
 
-```
+```rust
 struct Option<T>
 where
     T: PartialEq
-    {<ret>            <-- will dedent {
+    {<ret>            // <-- will dedent {
 ```
 
-```
+```rust
 struct Option<T> {
     Some(T),
     None,
-    }<ret>            <-- will dedent }
+    }<ret>            // <-- will dedent }
 ```
