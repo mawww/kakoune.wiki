@@ -103,6 +103,14 @@ hook global BufSetOption filetype=go %{
 
 #### https://github.com/reshape/reshape[reshape]
 
+#### https://www.html-tidy.org/[html-tidy]
+
+```kak
+hook global WinSetOption filetype=html %{
+    set-option buffer formatcmd "run(){ tidy -q --indent yes --indent-spaces %opt{tabstop}  2>/dev/null || true; } && run"
+}
+```
+
 ## Handlebars
 
 ## Haskell
