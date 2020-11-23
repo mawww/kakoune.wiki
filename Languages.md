@@ -96,7 +96,7 @@ For a list of linters and formatters that may be used alongside the support lang
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/html.kak">HTML</a></th>
             <td>×</td>
-            <td></td>
+            <td><a href="Lint#HTML">yes</a></td>
             <td><a href="Format#HTML">yes</a></td>
         </tr>
         <tr>
