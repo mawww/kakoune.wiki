@@ -160,6 +160,14 @@ hook global WinSetOption filetype=d %{
 
 ## HTML
 
+#### https://www.html-tidy.org/[html-tidy]
+
+```kak
+hook global WinSetOption filetype=html %{
+    set-option window lintcmd "tidy -e --gnu-emacs yes --quiet yes browse.tpl 2>&1"
+}
+```
+
 ## Handlebars
 
 ## Haskell
