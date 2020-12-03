@@ -38,6 +38,7 @@ If you need more help, don't hesitate to ask on:
 - [[Regex|Regex]] — expressions used in prompt, for searching, splitting, filtering…
 - [[Undo tree|Undo-tree]] — navigate through history
 - [[Increment and Decrement|Increment-and-Decrement]]
+- [[Reverse search|Reverse-search]] - `<a-/>`
 
 ## Configuring
 
