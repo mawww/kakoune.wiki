@@ -3,7 +3,7 @@ A list of key and commands for normal mode. Meant to supplement the
 
 The following keys are free for you to customize: `0`, `D`, `Y`, `'`, `#`, `^`, `-`, `=`, `+` and `<ret>`. [See suggestions](#suggestions)
 
-Beware of keys *homonyms* like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
+Beware of [[ambiguous keys]] like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
 
 For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kakoune-explain/keys.html)
 
