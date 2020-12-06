@@ -73,6 +73,12 @@ hook global BufSetOption filetype=d %{
 
 ## Elixir
 
+```kak
+hook global BufSetOption filetype=elixir %{
+    set-option buffer formatcmd 'mix format -'
+}
+```
+
 ## Elm
 
 #### https://github.com/avh4/elm-format[elm-format]
