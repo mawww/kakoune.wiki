@@ -264,7 +264,7 @@ define-command format-eslint -docstring %{
 #### http://proselint.com/[proselint]
 
 ```kak
-hook global WinSetOption filetype=asciidoc %{
+hook global WinSetOption filetype=markdown %{
     set-option window lintcmd "proselint"
 }
 ```
