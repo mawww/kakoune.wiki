@@ -344,6 +344,12 @@ hook global WinSetOption filetype=sh %{
 
 ## Swift
 
+```kak
+hook global WinSetOption filetype=swift %{
+    set-option window lintcmd "swiftlint --quiet --path"
+}
+```
+
 ## TUP
 
 ## YAML
