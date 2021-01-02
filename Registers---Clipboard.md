@@ -87,10 +87,10 @@ You can replace `xsel --output --clipboard` with:
 
 ## Paste with mouse middle click
 
-Requires Kakoune later than v2020.01.16 which is not released as of 2020-07-09, only works with master branch.
+Requires at least Kakoune v2020.08.04.
 
 ```
-hook global RawKey <mouse:press:middle:.*> exec !xclip<space>-o<ret
+hook global RawKey <mouse:press:middle:.*> %{ exec !xclip<space>-o<ret> }
 ```
 
 ## Linewise vs characterwise
