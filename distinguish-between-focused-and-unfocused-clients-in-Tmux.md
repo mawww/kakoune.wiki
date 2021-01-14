@@ -1,4 +1,4 @@
-Although [tmux](https://github.com/tmux/tmux) highlights active pane's borders and even lets to customize them via `pane-active-border-style` option, it's sometimes more desirable to instantly distinguish between focused and unfocused clients, as tiny borders not so visible. Here is a script to achieve this via toggling status line background color:
+Although [tmux](https://github.com/tmux/tmux) highlights active pane's borders and even lets to customize them via `pane-active-border-style` option, it's sometimes more desirable to instantly distinguish between focused and unfocused clients, as tiny borders are not so visible. Here is a script to achieve this via toggling status line background color:
 
 ```
 # StatusLine face toggle
