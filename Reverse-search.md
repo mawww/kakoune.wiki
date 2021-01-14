@@ -21,6 +21,6 @@ map global normal <a-/> ': search_direction up<ret>'
 map global normal / ': search_direction down<ret>'
 ```
 
-## Relevant discussions
+## Relevant discussion
 
 - https://github.com/mawww/kakoune/issues/3925
