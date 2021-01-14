@@ -61,6 +61,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[Status line|Status-Line]] — modeline
 - [[Info boxes|Info-boxes]] — interactive help
 - [Kakoune Ink](https://delapouite.github.io/kakoune-ink/) — online editor to build colorschemes
+- [[Highlight status line|distinguish-between-focused-and-unfocused-clients-in-Tmux]] - distinguish between focused and unfocused clients in tmux
 
 ## Integration with OS and other tools
 
