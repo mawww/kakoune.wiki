@@ -258,8 +258,8 @@ For a list of linters and formatters that may be used alongside the support lang
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/swift.kak">Swift</a></th>
             <td>×</td>
-            <td></td>
-            <td></td>
+            <td><a href="Lint#Swift">yes</a></td>
+            <td><a href="Format#Swift">yes</a></td>
         </tr>
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/tupfile.kak">TUP</a></th>
