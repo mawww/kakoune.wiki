@@ -353,6 +353,14 @@ hook global WinSetOption filetype=swift %{
 ## TUP
 
 ## YAML
+```kak
+# yaml linter
+# todo: in the output the notification type (error, warning) could be appended (with sed?) with a ':' 
+# in order to be better recognized by lint.kak
+hook global WinSetOption filetype=yaml %{
+      set-option window lintcmd "yamllint -f parsable"
+}
+```
 
 ## Zig
 
