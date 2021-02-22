@@ -148,6 +148,30 @@ hook global WinSetOption filetype=d %{
 
 ## Elixir
 
+#### http://credo-ci.org/[Credo]
+
+Requires `credo` to be a dependency of your mix project. E.g. like so:
+
+```elixir
+# mix.exs
+defp deps do
+  [
+    # ...
+    {:credo, "~> 1.4", only: :dev},
+    # ...
+  ]
+end
+```
+
+```kak
+hook global WinSetOption filetype=d %{
+  # NOTE: The `Elixir.CredoNaming.Check.Consistency.ModuleFilename` rule is
+  #   not supported because Kakoune moves the file to a temporary directory
+  #   before linting.
+  set-option window lintcmd "mix credo list --config-file=.credo.exs --format=flycheck --ignore-checks='Elixir.CredoNaming.Check.Consistency.ModuleFilename'"
+}
+```
+
 ## Elm
 
 ## Fish
