@@ -164,7 +164,7 @@ end
 ```
 
 ```kak
-hook global WinSetOption filetype=d %{
+hook global WinSetOption filetype=elixir %{
   # NOTE: The `Elixir.CredoNaming.Check.Consistency.ModuleFilename` rule is
   #   not supported because Kakoune moves the file to a temporary directory
   #   before linting.
