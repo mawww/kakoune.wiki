@@ -90,6 +90,18 @@ hook global WinSetOption filetype=asciidoc %{
 }
 ```
 
+## Bazel
+
+#### https://github.com/bazelbuild/buildtools/[buildifier]
+
+Note: Uses bazel_build filetype as defined in https://github.com/kakoune-editor/kakoune-extra-filetypes/blob/master/rc/bazel.kak[kakoune-extra-filetypes]
+
+```kak
+hook global WinSetOption filetype=(bazel_build) %{
+    set-option window lintcmd %{ run() { cat $1 | buildifier -mode check -lint warn -format json $kak_buffile | jq -r '.files | .[0] | .warnings | .[] | "\(.start.line):\(.start.column): warning: \(.message)"' | sed -e "s|^|$kak_buffile:|" ; } && run }
+}
+```
+
 ## C
 
 #### http://cppcheck.sourceforge.net/[cppcheck]
