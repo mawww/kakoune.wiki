@@ -261,6 +261,14 @@ hook global BufSetOption filetype=rust %{
 
 ## Shell
 
+#### https://github.com/mvdan/sh[shfmt]
+
+```kak
+hook global WinSetOption filetype=sh %{
+    set-option buffer formatcmd "shfmt"
+}
+```
+
 ## Swift
 
 Install https://github.com/apple/swift-format[swift-format] and make sure the executable is in your `$PATH`. Make sure you check out the correct branch of `swift-format` -- the main branch is synced to the main branch in swift, which is likely not what you need.
