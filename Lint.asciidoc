@@ -220,11 +220,9 @@ hook global WinSetOption filetype=html %{
 
 #### https://eslint.org/[eslint]
 
-`npm i -g eslint-formatter-kakoune`
-
 ```kak
 hook global WinSetOption filetype=javascript %{
-    set-option window lintcmd 'run() { cat "$1" | npx eslint -f ~/.npm-global/lib/node_modules/eslint-formatter-kakoune/index.js --stdin --stdin-filename "$kak_buffile";} && run '
+    set-option window lintcmd 'run() { cat "$1" | npx eslint -f unix --stdin --stdin-filename "$kak_buffile";} && run '
     # using npx to run local eslint over global
     # formatting with prettier `npm i prettier --save-dev`
     set-option window formatcmd 'npx prettier --stdin-filepath=${kak_buffile}'
