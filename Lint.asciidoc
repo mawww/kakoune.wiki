@@ -47,14 +47,13 @@ example, for JavaScript, you can append the following snippet to your
 
 ```kak
 hook global WinSetOption filetype=javascript %{
-    set-option window lintcmd 'eslint -f ~/eslint-kakoune.js'
+    set-option window lintcmd 'eslint --format unix'
 }
 ```
 
 In the above code, we set http://eslint.org/[eslint] as our
 `lintcmd` command. In order for `eslint` to output diagnostics
-that can be understood by kakoune, we wrap the utility using a
-https://github.com/Delapouite/eslint-formatter-kakoune[custom formatter].
+that can be understood by kakoune, use set the outputted format option to `unix`
 
 Make also sure that eventual formatting capabilities of the linter are disabled.
 The purpose of a linting tool within the context of the `:lint` command is to
