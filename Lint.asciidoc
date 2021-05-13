@@ -368,6 +368,14 @@ hook global WinSetOption filetype=python %{
 }
 ```
 
+#### http://mypy-lang.org/[mypy]
+
+```kak
+hook global WinSetOption filetype=python %{
+    set-option window lintcmd "mypy --show-column-numbers"
+}
+```
+
 ## Pony
 
 ## Pug
