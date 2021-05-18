@@ -91,7 +91,7 @@ hook global BufSetOption filetype=elm %{
 
 ## Fish
 
-#### https://fishshell.com/docs/current/commands.html#fish_indent[fish_indent]
+#### https://fishshell.com/docs/current/cmds/fish_indent.html[fish_indent]
 
 ## Go
 
