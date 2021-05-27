@@ -132,7 +132,7 @@ For a list of linters and formatters that may be used alongside the support lang
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/json.kak">JSON</a></th>
             <td>×</td>
-            <td></td>
+            <td><a href="Lint#JSON">yes</a></td>
             <td><a href="Format#JSON">yes</a></td>
         </tr>
         <tr>
