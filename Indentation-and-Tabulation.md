@@ -53,8 +53,8 @@ hook global InsertCompletionShow .* %{
         map window insert <tab> <c-n>
         map window insert <s-tab> <c-p>
         hook -once -always window InsertCompletionHide .* %{
-            map window insert <tab> <tab>
-            map window insert <s-tab> <s-tab>
+            unmap window insert <tab> <c-n>
+            unmap window insert <s-tab> <c-p>
         }
     }
 }
