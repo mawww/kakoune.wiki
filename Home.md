@@ -6,7 +6,7 @@ It offers extra knowledge complementing common topics covered in the [README](ht
 
 If you need more help, don't hesitate to ask on:
 
-- [freenode IRC `#kakoune`](https://webchat.freenode.net/?channels=kakoune)
+- [libera IRC `#kakoune`](https://web.libera.chat/?channels=kakoune)
 - [discuss (forum / mailing list)](https://discuss.kakoune.com/)
 - https://www.reddit.com/r/kakoune/
 
