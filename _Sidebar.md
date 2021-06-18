@@ -39,7 +39,6 @@
 * [Bar](Bar)
 * [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 * [Registers & Clipboard](Registers---Clipboard)
-* [Using kakoune as a pager](https://github.com/mawww/kakoune/wiki/Using-Kakoune-as-pager)
 * [macOS tips](macOS-tips)
 * [Windows tips](Windows-tips)
 * [Fuzzy finders](Fuzzy-finder)
