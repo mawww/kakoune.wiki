@@ -1,7 +1,7 @@
 ## TOC
 
 - [Highlighters](#highlighters)
-- [ui.kak plugin](#ui.kak-plugin)
+- [ui.kak plugin](#uikak-plugin)
 - [Search highlighting](#search-highlighting)
 - [Highlight a column](#highlight-a-column)
 - [FIXME/TODO/XXX keywords](#fixmetodoxxx-keywords)
@@ -37,7 +37,7 @@ set-option buffer foo %val{timestamp} '2:3.1,3.10|blue' # update the option to t
 
 ## ui.kak plugin
 
-The [https://github.com/kkga/ui.kak](ui.kak) plugin provides commands and a user mode to quickly toggle various highlighters and related hooks.
+The [ui.kak](https://github.com/kkga/ui.kak) plugin provides commands and a user mode to quickly toggle various highlighters and related hooks.
 
 ## Search highlighting
 
