@@ -58,7 +58,11 @@ add-highlighter global/ column '%opt{autowrap_column}' default,red
 
 ## FIXME/TODO/XXX keywords
 
-Source the following script in your `kakrc`: [comnotes.kak](https://github.com/lenormf/kakoune-extra/blob/master/comnotes.kak). It will display the word "FIXME"/"TODO"/"XXX" in bold and reversed.
+The following highlighter will display words "FIXME"/"TODO"/"XXX"/"NOTE" in bold and reversed.
+
+```kak
+add-highlighter global/ regex \b(TODO|FIXME|XXX|NOTE)\b 0:default+rb
+```
 
 ## Faces
 
