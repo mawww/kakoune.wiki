@@ -1,7 +1,6 @@
 ## TOC
 
 - [Highlighters](#highlighters)
-- [Volatile highlighting](#volatile-highlighting)
 - [Search highlighting](#search-highlighting)
 - [Highlight a column](#highlight-a-column)
 - [FIXME/TODO/XXX keywords](#fixmetodoxxx-keywords)
@@ -33,16 +32,6 @@ add-highlighter window/ ranges foo                      # use this option as the
 set-option buffer foo %val{timestamp} '2:3.1,3.10|blue' # update the option to trigger changes
 ```
 
-## Volatile highlighting
-
-### Extensions
-
-#### [volatile-highlighting](https://github.com/alexherbo2/volatile-highlighting.kak)
-
-Highlight on `yank`, `delete`, `change` and `paste` commands.
-The highlight disappears at the next command.
-The highlighting gives useful visual feedback for what your operation actually changed in the buffer.
-
 ## Search highlighting
 
 First add a `search` face. Here, it will emphasis the searched word in bold and italic without changing the foreground or background colors:
@@ -56,14 +45,6 @@ Then enable search highlighting. Dynregex is plugged on the content of the searc
 ```kak
 add-highlighter global/search dynregex '%reg{/}' 0:search
 ```
-
-## Smart search highlighting
-
-### Extensions
-
-#### [search-highlighting](https://github.com/alexherbo2/search-highlighting.kak)
-
-A smart search highlighter, enabled in context of search.
 
 ## Highlight a column
 
