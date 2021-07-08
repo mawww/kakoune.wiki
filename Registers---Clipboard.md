@@ -6,7 +6,7 @@ You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/ind
 
 On OS X, you can also use [osxsnarf](https://github.com/eraserhd/osxsnarf).  This is a bit more complicated, but has the advantage that you can forward your clipboard access to other (not necessarily OS X) machines.  In this case, the commands are `9 9p write snarf/snarf` and `9 9p read snarf/snarf`.
 
-On Windows, you can use `clip.exe` (in the path by default) to save to system clipboard, e.g. when using WSL. Unfortunately it does not provide the functionality to read from the clipboard.
+On Windows, you can use `clip.exe` (in the path by default) to save to system clipboard, e.g. when using WSL. Unfortunately it does not provide the functionality to read from the clipboard. To read from the clipboard you can invoke Get-Clipboard via Powershell. The output in this case will have Windows-style line endings which can be removed with `tr` or similar programs i.e. `powershell.exe Get-Clipboard | tr -d "\r"`.
 
 You can also sync with the paste buffer in tmux with `save-buffer` and `show-buffer` commands, as shown below.
 
@@ -78,6 +78,7 @@ You can replace `xsel --output --clipboard` with:
 - `wl-paste -n` for Wayland's equivalent
 - `pbpaste` for macOS equivalent
 - `tmux show-buffer` for tmux
+- `powershell.exe Get-Clipboard | tr -d "\r"` for Windows (WSL)
 
 ## How to use it now
 * `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
