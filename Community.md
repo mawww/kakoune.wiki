@@ -1,6 +1,6 @@
 ## Around the Internet
 
-- chat IRC: freenode #kakoune
+- chat IRC: [libera.chat #kakoune](https://web.libera.chat/?channels=kakoune)
 - reddit: https://www.reddit.com/r/kakoune/
 - stackoverflow: https://stackoverflow.com/questions/tagged/kakoune
 
