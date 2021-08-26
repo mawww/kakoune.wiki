@@ -11,6 +11,8 @@ This page lists how tasks performed by popular Vim plugins can be executed by ka
 - [NERD Commenter / vim-commentary](#nerd-commenter--vim-commentary)
 - [syntastic](#syntastic)
 - [vim-gitgutter](#vim-gitgutter)
+- [rainbow](#rainbow)
+- [vim-hexokinase](#vim-hexokinase)
 
 ## tabular
 
@@ -165,6 +167,30 @@ vim-gitgutter displays signs like `+` (green) or `-` (red) near line numbers ind
 #### kakoune usage
 
 use the [builtin git command](https://github.com/mawww/kakoune/blob/master/rc/tools/git.kak) `git show-diff`
+
+## rainbow
+
+https://github.com/luochen1990/rainbow or https://github.com/p00f/nvim-ts-rainbow
+
+#### vim usage
+
+This plugin help you read complex codes were composed of a mass of different kinds of parentheses by showing different levels of parentheses in different colors
+
+#### kakoune usage
+
+There are [Kak-rainbow](https://github.com/Bodhizafa/kak-rainbow), [Kakoune-rainbow](https://github.com/listentolist/kakoune-rainbow) or [Kak-rainbower](https://github.com/crizan/kak-rainbower) plugins.
+
+## vim-hexokinase
+
+https://github.com/RRethy/vim-hexokinase
+
+#### vim usage
+
+The plugin for asynchronously displaying the colours in the file (`#rrggbb`, `#rgb`, `rgb(a)?` functions, `hsl(a)?` functions, web colours, custom patterns).
+
+#### kakoune usage
+
+Try [Kakoune-palette](https://github.com/Delapouite/kakoune-palette) or [Colorcol](https://github.com/SolitudeSF/colorcol) plugins. If non satisfied you, check out [this discuss](https://discuss.kakoune.com/t/colorize-hexadecimal-colors/1623).
 
 ## Bonus time
 
