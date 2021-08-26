@@ -144,8 +144,10 @@ They let you register commands to be executed when certain events arise.
 To temporarily disable hooks for a given command, press `\` key in normal mode. A [no-hooks] flag will appear in the status line.
 
 ## Whichwrap
+
 Vim default [whichwrap](https://vim.fandom.com/wiki/Automatically_wrap_left_and_right) does not exist in Kakoune but is easily programmable with hooks on the move command:
-```
+
+```kak
 hook global NormalKey h %{
     try %{
         execute-keys <a-k>$<ret> l
@@ -166,6 +168,10 @@ The `z` key is used to deal with marks (it's used for folding commands in vim). 
 ## Code folding
 
 There's currently no implementation of this feature. Follow this issue to discover how it goes: https://github.com/mawww/kakoune/issues/453
+
+## Highlight current line/column
+
+Kakoune doesn't have `cursorline` or `cursorcolumn` commands but you can use [kak-crosshairs](https://github.com/insipx/kak-crosshairs) plugin.
 
 ## UI
 
