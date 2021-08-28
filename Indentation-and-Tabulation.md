@@ -17,11 +17,11 @@ Use <kbd>\\</kbd> before entering insert mode to prevent hooks from being execut
 ## Indentation and <kbd>Tab</kbd> handling — Through a mapping
 
 ``` kak
-map global insert <tab> '<a-;><gt>'
+map global insert <tab> '<a-;><a-gt>'
 ```
 
 ``` kak
-map global insert <s-tab> '<a-;><lt>'
+map global insert <s-tab> '<a-;><a-lt>'
 ```
 
 ## Indentation and <kbd>Tab</kbd> handling — Through hooks
