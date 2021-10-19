@@ -16,7 +16,7 @@ If you need more help, don't hesitate to ask on:
 
 - [Why Kakoune?](https://kakoune.org/why-kakoune/why-kakoune.html)
 - [Walkthrough / tutorial](https://github.com/mawww/kakoune/blob/master/contrib/TRAMPOLINE)
-- [vimtutor-like tutorial](https://git.sr.ht/~voroskoi/tutor.kak)
+- [Vimtutor-like tutorial](https://git.sr.ht/~voroskoi/tutor.kak)
 - [[Migrating from Vim|Migrating-from-Vim]]
 - [[Migrating from Vim popular plugins|Migrating-from-Vim-popular-plugins]]
 - [Migrating from Vis](https://github.com/martanne/vis/wiki/Differences-from-Kakoune)
