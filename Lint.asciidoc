@@ -221,6 +221,15 @@ hook global WinSetOption filetype=html %{
 
 ```kak
 hook global WinSetOption filetype=javascript %{
+  set-option buffer lintcmd 'npx eslint --format=node_modules/eslint-formatter-kakoune'
+}
+```
+
+Including this simplified configuration if you find the two below to be overly-complex... which is quite similar to the example provided at the introduction of this page. You'll need to install https://github.com/Delapouite/eslint-formatter-kakoune[eslint-formatter-kakoune]
+
+
+```kak
+hook global WinSetOption filetype=javascript %{
     set-option window lintcmd 'run() { cat "$1" | npx eslint -f unix --stdin --stdin-filename "$kak_buffile";} && run '
     # using npx to run local eslint over global
     # formatting with prettier `npm i prettier --save-dev`
