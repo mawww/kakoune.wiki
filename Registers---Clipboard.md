@@ -103,3 +103,43 @@ There's no easy way to avoid this behavior. So use the `_` trim command before y
 ## Plugins
 
 - https://github.com/lePerdu/kakboard
+
+# Sharing data across sessions without using the system clipboard
+
+The following command allows setting a given register in another Kakoune session with the contents of the current selection. It allows virtually “sending” a selection over, when copying it to the system clipboard would clump it down, or if overriding the system clipboard isn’t desirable.
+
+```kakscript
+define-command -params 2.. -docstring %{
+    send-selection-to-session-register <register> <session>: assign the current selection to the given register of the target session
+} -shell-script-candidates %{
+    case "$kak_token_to_complete" in
+        0) printf 'arobase\ncaret\ncolon\ndot\ndquote\nhash\npercent\npipe\nslash\nunderscore\n';;
+        1)
+            if [ -n "${XDG_RUNTIME_DIR}" ]; then
+                ls -1 "${XDG_RUNTIME_DIR}"/kakoune/
+            else
+                ls -1 "${TMPDIR:-/tmp}"/kakoune-"${USER}"/
+            fi
+            ;;
+    esac
+} send-selection-to-session-register %{
+    evaluate-commands -save-regs m %{
+        execute-keys \"my
+        edit -scratch
+        execute-keys \"m<a-R>
+
+        try %{
+            execute-keys -draft s "'" <ret> yP
+        }
+        execute-keys i " '" <esc> a "'" <esc> gg i "reg %arg{1} " <esc> <percent>
+        execute-keys <a-|> " kak -p %arg{2}" <ret>
+        delete-buffer
+    }
+}
+```
+
+Example usage:
+
+1. select that data to send over to another session
+2. call `:send-selection-to-session-register dquote <session>`
+3. in a client of the target session (whose name was passed to the command above), hit <kbd>a-p</kbd>
