@@ -61,6 +61,14 @@ hook global BufSetOption filetype=css %{
 }
 ```
 
+#### https://stylelint.io/[stylelint]
+
+```kak
+hook global BufSetOption filetype=css %{
+    set-option buffer formatcmd "npx stylelint --fix --stdin-filename='%val{buffile}'"
+}
+```
+
 ## D
 
 #### https://github.com/dlang-community/dfmt[dfmt]
