@@ -74,6 +74,10 @@ Therefore you can add the following mappings:
 ### Paste after
 `map global user p '<a-!>xsel --output --clipboard<ret>'`
 
+### Replace selection
+
+`map global user R '|xsel --output --clipboard<ret>'`
+
 You can replace `xsel --output --clipboard` with:
 - `wl-paste -n` for Wayland's equivalent
 - `pbpaste` for macOS equivalent
@@ -85,6 +89,7 @@ You can replace `xsel --output --clipboard` with:
 * `p`   - paste from internal clipboard
 * `,p` - paste after from system clipboard (, is default for user mode)
 * `,P` - paste before from system clipboard (, is default for user mode)
+* `,R` - replace selection from system clipboard (, is default for user mode)
 
 ## Paste with mouse middle click
 
