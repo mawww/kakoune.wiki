@@ -30,7 +30,7 @@ startkak() {
 kak -c shell "$@" || startkak "$@";
 ```
 #### WSL
-# I was unable to compile master kakoune using WSL for windows 10 due to its ancient g++, but it exists in the package repo and could probably be compiled. with some determination. Windows 11 has a newer version of g++ and it just works.
+I was unable to compile master kakoune using WSL for windows 10 due to its ancient g++, but it exists in the package repo and could probably be compiled. with some determination. Windows 11 has a newer version of g++ and it just works.
 ```sh
 #!/bin/bash
 # WSL VERSION
