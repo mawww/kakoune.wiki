@@ -76,6 +76,7 @@ Windows Registry Editor Version 5.00
 
 [HKEY_CLASSES_ROOT\*\shell\Kakoune\command]
 @="C:\\Users\\<YOURUSERNAME>\\AppData\\Local\\wsltty\\bin\\mintty.exe --WSL= --configdir=\"C:\\Users\\landon\\AppData\\Roaming\\wsltty\" -~ --exec bash -l ./kakstart \"%1\""
+```
 ## Better terminal experience
 
 kak runs in MinTTY, the default cygwin terminal emulator, but the default settings lead to limited colors and occasional mojibake.
