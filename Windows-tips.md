@@ -14,7 +14,8 @@ convert kakoune_logo_32.png /kakoune32.ico
 
 ### Shell script
 #### Cygwin
-I have cygwin installed at `C:\cygwin64`, kakoune installed by a plain `make install` within that env, and the shell script and icon at `C:\cygwin64\kaked.sh` and `C:\cygwin64\kakoune32.ico`. If your installation is different, you'll need to modify paths accordingly. The icons work the same if you're using WSL, but the terminal invocation and shell script will be t
+I have cygwin installed at `C:\cygwin64`, kakoune installed by a plain `make install` within that env, and the shell script and icon at `C:\cygwin64\kaked.sh` and `C:\cygwin64\kakoune32.ico`. If your installation is different, you'll need to modify paths accordingly.
+
 ```sh
 #!/bin/bash
 startkak() {
@@ -30,10 +31,9 @@ startkak() {
 kak -c shell "$@" || startkak "$@";
 ```
 #### WSL
-I was unable to compile master kakoune using WSL for windows 10 due to its ancient g++, but it exists in the package repo and could probably be compiled. with some determination. Windows 11 has a newer version of g++ and it just works.
+I was unable to compile master kakoune using WSL for windows 10 due to its ancient g++, but it exists in the package repo and could probably be compiled with some determination. Windows 11 has a newer version of g++ and it just works. This can be placed in `~/kaked.sh` or something similar
 ```sh
 #!/bin/bash
-# WSL VERSION
 path="$(wslpath $1)"
 startkak() {
     echo "Making new session";
@@ -75,7 +75,7 @@ Windows Registry Editor Version 5.00
 "Icon"="\"C:\\kakoune32.ico\""
 
 [HKEY_CLASSES_ROOT\*\shell\Kakoune\command]
-@="C:\\Users\\<YOURUSERNAME>\\AppData\\Local\\wsltty\\bin\\mintty.exe --WSL= --configdir=\"C:\\Users\\landon\\AppData\\Roaming\\wsltty\" -~ --exec bash -l ./kakstart \"%1\""
+@="C:\\Users\\<YOURUSERNAME>\\AppData\\Local\\wsltty\\bin\\mintty.exe --WSL= --configdir=\"C:\\Users\\YOURUSERNAME\\AppData\\Roaming\\wsltty\" -~ --exec bash -l ./kaked.sh \"%1\""
 ```
 ## Better terminal experience
 
