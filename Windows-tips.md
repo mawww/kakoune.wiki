@@ -77,6 +77,17 @@ Windows Registry Editor Version 5.00
 [HKEY_CLASSES_ROOT\*\shell\Kakoune\command]
 @="C:\\Users\\<YOURUSERNAME>\\AppData\\Local\\wsltty\\bin\\mintty.exe --WSL= --configdir=\"C:\\Users\\YOURUSERNAME\\AppData\\Roaming\\wsltty\" -~ --exec bash -l ./kaked.sh \"%1\""
 ```
+#### Windows Terminal
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\Kakoune]
+@="Open with Kakoune"
+"Icon"="\"C:\\kakoune32.ico\""
+
+[HKEY_CLASSES_ROOT\*\shell\Kakoune\command]
+@="wt wsl ~/kaked.sh '%1'"
+```
 ## Better terminal experience
 
 kak runs in MinTTY, the default cygwin terminal emulator, but the default settings lead to limited colors and occasional mojibake.
