@@ -107,6 +107,7 @@ There's no easy way to avoid this behavior. So use the `_` trim command before y
 
 ## Plugins
 
+- https://github.com/NNBnh/clipb.kak
 - https://github.com/lePerdu/kakboard
 
 # Sharing data across sessions without using the system clipboard
