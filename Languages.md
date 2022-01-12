@@ -270,7 +270,7 @@ For a list of linters and formatters that may be used alongside the support lang
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/yaml.kak">YAML</a></th>
             <td>×</td>
-            <td></td>
+            <td><a href="Lint#yaml">yes</a></td>
             <td><a href="Format#YAML">yes</a></td>
         </tr>
         <tr>
