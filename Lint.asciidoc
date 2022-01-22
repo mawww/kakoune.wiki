@@ -413,6 +413,22 @@ hook global WinSetOption filetype=ruby %{
 
 ## Rust
 
+#### https://github.com/rust-lang/cargo[cargo]
+
+```kak
+hook global WinSetOption filetype=rust %{
+  set-option window lintcmd %{ cargo check --message-format short --quiet 2>&1 < }
+}
+```
+
+#### https://github.com/rust-lang/rust-clippy[clippy]
+
+```kak
+hook global WinSetOption filetype=rust %{
+  set-option window lintcmd %{ cargo clippy --message-format short --quiet 2>&1 < }
+}
+```
+
 ## SASS & SCSS
 
 ## Scala
