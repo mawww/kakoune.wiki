@@ -70,7 +70,7 @@ You can use [smarttab.kak](https://github.com/andreyorst/smarttab.kak) plugin. I
 - `smarttab` - indent with `tab`, align with `space`.  
   <kbd>Tab</kbd> will insert `\t` character if your cursor is inside indentation area, e.g. before any non-whitespace character, and insert spaces if cursor is after any non-whitespace character. Aligning cursors with <kbd>&</kbd> uses `space`.
 
-If you are looking for a more faithful implementation of vim's `expandtab` and `softtabstop` options, try this gist: [vimtab.kak](gist.github.com/dojoteef/f1b8ce9a8b9dd0562e1c1344fc16ab63). Just copy and paste it into your `kakrc` file and set the options as you wish. It also respects the usage of `\` to disable hooks for insert mode, thus allowing you to insert a `<tab>` even when `expandtab` is enabled.
+If you are looking for a more faithful implementation of vim's `expandtab` and `softtabstop` options, try this gist: [vimtab.kak](https://gist.github.com/dojoteef/f1b8ce9a8b9dd0562e1c1344fc16ab63). Just copy and paste it into your `kakrc` file and set the options as you wish. It also respects the usage of `\` to disable hooks for insert mode, thus allowing you to insert a `<tab>` even when `expandtab` is enabled.
 
 ## See also
 
