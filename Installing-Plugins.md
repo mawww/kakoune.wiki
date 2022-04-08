@@ -4,7 +4,7 @@ When Kakoune starts up, it recursively searches the `%val{config}/autoload` dire
 
     nop %sh{
         mkdir -p "$kak_config/autoload"
-        ln -s "$kak_runtime/autoload" "$kak_config/autoload/standard-library"
+        ln -s "$kak_runtime/rc" "$kak_config/autoload/standard-library"
     }
 
 To install a plugin that comes as a single `.kak` file, just copy it into the autoload directory.
