@@ -21,7 +21,7 @@ hook global WinSetOption filetype=mail %{
 
 ## Semi-automatically breaking lines at a fixed width
 
-The `autowrap` script can be a bit quirky, so maybe you only want to rewrap paragraphs after you're finished with them, rather than while you're editing them, in the manner of Vim's <kbd>=</kbd> command. Here's a hook that will do that:
+The `autowrap` script can be a bit quirky, so maybe you only want to rewrap paragraphs after you're finished with them, rather than while you're editing them, in the manner of Vim's <kbd>=</kbd> command. Here's a mapping that will do that:
 
 ```kak
 map global normal = '|fmt -w $kak_opt_autowrap_column<ret>'
