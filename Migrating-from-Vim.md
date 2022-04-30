@@ -57,7 +57,7 @@ join line with next:
  * kak: `alt-J`
 
 delete to line end:
- * vim: `d$`
+ * vim: `D`
  * kak: `alt-ld` or `Gld`
 
 some classic vim moves are not bound to the same key, this is due to
