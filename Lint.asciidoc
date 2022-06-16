@@ -221,7 +221,7 @@ hook global WinSetOption filetype=html %{
 
 ```kak
 hook global WinSetOption filetype=javascript %{
-  set-option window lintcmd 'run() { cat "$1" |npx --no-install eslint --format=/usr/lib/node_modules/eslint-formatter-kakoune;} && run'
+  set-option window lintcmd 'run() { cat "$1" |npx eslint --format=/usr/lib/node_modules/eslint-formatter-kakoune;} && run'
 }
 ```
 
