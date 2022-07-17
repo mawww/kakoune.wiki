@@ -12,25 +12,15 @@ Another solution is to [teach the build system to output `compile_commands.json`
 
 For debugging interactive scenarios that don't have tests yet you can use`gdbserver`:
 
-	gdbserver :2345 src/kak; reset
+	gdbserver :2345 ./kak; reset
 
 (If Kakoune crashes, it might not be able to reset terminal modes. The `reset` takes care of that.)
 
 Then, connect to `gdbserver` from another terminal
 
-	gdb -ex 'target remote :2345' -ex 'source src/.gdbinit'
+	gdb -ex 'target remote :2345'.
 
-If you are in the src/ directory, then src/.gdbinit should be loaded automatically.
+Unfortunately, gdbserver will fail to pick up pretty printers (for both stdlib and Kakoune types).
+To fix this, add this to your `~/.gdbinit` (or to `src/.gdbinit`):
 
-The Kakoune binary includes GDB pretty printers which should be picked up by GDB.
-Unfortunately, gdbserver ignores them. As a workaround, you can load the pretty
-printers by adding this snippet in your gdbinit file:
-
-	python
-	sys.path.insert(0, '/path/to/kakoune/gdb/')
-	import gdb.printing
-	import kakoune
-	gdb.printing.register_pretty_printer(
-	        gdb.current_objfile(),
-	        kakoune.build_pretty_printer())
-	end
+        set sysroot
