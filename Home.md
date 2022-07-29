@@ -168,7 +168,7 @@ For the meaning the content of the _Clients_ column below, see [[use kakoune as 
 <td>git</td>
 <td>docsclient</td>
 <td><a href="https://git-scm.com">https://git-scm.com</a></td>
-<td></td>
+<td><a href="https://github.com/mawww/kakoune/wiki/Git-integration-via-Tig">Integrating Tig</a></td>
 </tr>
 
 <tr>
