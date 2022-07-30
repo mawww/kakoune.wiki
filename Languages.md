@@ -84,7 +84,7 @@ For a list of linters and formatters that may be used alongside the support lang
         <tr>
             <th><a href="https://github.com/mawww/kakoune/blob/master/rc/filetype/go.kak">Go</a></th>
             <td>×</td>
-            <td><a href="Lint#Go">yes</a></td>
+            <td><a href="Lint#go">yes</a></td>
             <td><a href="Format#Go">yes</a></td>
         </tr>
         <tr>
