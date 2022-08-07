@@ -18,9 +18,9 @@ For debugging interactive scenarios that don't have tests yet you can use`gdbser
 
 Then, connect to `gdbserver` from another terminal
 
-	gdb -ex 'target remote :2345'.
+	gdb -ex 'target remote :2345'
 
-Unfortunately, gdbserver will fail to pick up pretty printers (for both stdlib and Kakoune types).
+Since this is a remote target, gdbserver will by default fail to pick up pretty printers (for both stdlib and Kakoune types).
 To fix this, add this to your `~/.gdbinit` (or to `src/.gdbinit`):
 
         set sysroot
