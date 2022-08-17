@@ -199,3 +199,7 @@ You can of course write your own script if you need to extend the core functiona
 That's why there's no distinction between `command` and `function`. There are only commands.
 
 Check the content of the [`rc`](https://github.com/mawww/kakoune/tree/master/rc) directory or this [[community contributions page|Community]] to have a taste.
+
+## Bring your Vim colorscheme to Kakoune
+
+You can export Vim color themes for use in Kakoune using [export-colorscheme.nvim](https://github.com/jpe90/export-colorscheme.nvim).
