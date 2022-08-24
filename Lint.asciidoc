@@ -221,12 +221,11 @@ hook global WinSetOption filetype=html %{
 
 ```kak
 hook global WinSetOption filetype=javascript %{
-  set-option window lintcmd 'run() { cat "$1" |npx eslint --stdin --stdin-filename "$kak_buffile" --format=/usr/lib/node_modules/eslint-formatter-kakoune;} && run'
+  set-option window lintcmd 'run() { cat "$1" |npx eslint -f unix --stdin --stdin-filename "$kak_buffile";} && run'
 }
 ```
 
-I find the configuration above to be simpler, in case you find the two below to be overly-complex. Have been using this with .js, .vue, .svelte without issues. You'll need to install https://github.com/Delapouite/eslint-formatter-kakoune[eslint-formatter-kakoune] globally.
-
+I find the configuration above to be simpler, in case you find the two below to be overly-complex. Have been using this with .js, .vue, .svelte without issues. 
 
 ```kak
 hook global WinSetOption filetype=javascript %{
