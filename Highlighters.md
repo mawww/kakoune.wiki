@@ -73,7 +73,7 @@ add-highlighter global/ regex \b(TODO|FIXME|XXX|NOTE)\b 0:default+rb
 
 ## Faces
 
-Faces can be taken from the `colorscheme` files, which is what is usually done, or directly from the the list of [default faces](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc#L155):
+Faces can be taken from the `colorscheme` files, which is what is usually done, or directly from the the list of [default faces](https://github.com/mawww/kakoune/blob/master/src/face_registry.cc#L172):
 
 | Name               | Foreground | Background | Attribute |
 | ---                | ---        | ---        | ---       |
