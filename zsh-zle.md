@@ -1,18 +1,20 @@
 The Kakoune mode for # kak mode for [zsh](https://zsh.org) uses the visual mode of the zsh to emulate Kakoune select and edit mode.
 
 Recommendation to change the selection highlighter:
-`zle_highlight=(region:bg=BACKGROUND_COLOR,fg=COLOR)`
+````
+zle_highlight=(region:bg=BACKGROUND_COLOR,fg=COLOR)
+````
 more info in zshzle.1 man page
 
 To open the command-line directly in Kakoune for editing, it's possible to bind a key:
-`
+````
 EDITOR="kak"
 bindkey -M vicmd '^V' edit-command-line
-`
+````
 
 
 load the snippet from your ~/.zshrc
-`
+````
 # kak mode for zsh
 #
 # bindkey - visual
@@ -395,4 +397,4 @@ bindkey -M vicmd "W" kak-sel-forward-word
 bindkey -M vicmd "\ew" kak-forward-blank-word
 bindkey -M vicmd "\eW" kak-sel-forward-blank-word
 
-`
+````
