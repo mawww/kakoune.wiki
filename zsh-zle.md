@@ -6,9 +6,8 @@ zle_highlight=(region:bg=BACKGROUND_COLOR,fg=COLOR)
 ````
 more info in zshzle.1 man page
 
-To open the command-line directly in Kakoune for editing, it's possible to bind a key (use after snippet, keymap is reset):
+To open the command-line directly in Kakoune for editing, ^V is set in cmd mode (end of snippet):
 ````
-EDITOR="kak"
 bindkey -M vicmd '^V' edit-command-line
 ````
 
@@ -396,5 +395,16 @@ bindkey -M vicmd "w" kak-forward-word
 bindkey -M vicmd "W" kak-sel-forward-word
 bindkey -M vicmd "\ew" kak-forward-blank-word
 bindkey -M vicmd "\eW" kak-sel-forward-blank-word
+
+# edit-command-line
+autoload edit-command-line
+zle -N edit-command-line
+                                                                                                                                                                                                                                                         
+kak-edit-command-line() {
+  zle kak-remove-visual
+  zle edit-command-line
+}
+zle -N kak-edit-command-line
+bindkey -M vicmd '^V' kak-edit-command-line
 
 ````
