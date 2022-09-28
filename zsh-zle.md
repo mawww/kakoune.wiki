@@ -1,4 +1,4 @@
-The Kakoune mode for # kak mode for [zsh](https://zsh.org) uses the visual mode of the zsh to emulate Kakoune select and edit mode.
+The Kakoune mode for [zsh](https://zsh.org) uses the visual mode of the zsh to emulate Kakoune select and edit mode.
 
 Recommendation to change the selection highlighter:
 ````
