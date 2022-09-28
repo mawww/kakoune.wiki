@@ -399,7 +399,7 @@ bindkey -M vicmd "\eW" kak-sel-forward-blank-word
 # edit-command-line
 autoload edit-command-line
 zle -N edit-command-line
-                                                                                                                                                                                                                                                         
+
 kak-edit-command-line() {
   zle kak-remove-visual
   zle edit-command-line
