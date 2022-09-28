@@ -6,7 +6,7 @@ zle_highlight=(region:bg=BACKGROUND_COLOR,fg=COLOR)
 ````
 more info in zshzle.1 man page
 
-To open the command-line directly in Kakoune for editing, it's possible to bind a key:
+To open the command-line directly in Kakoune for editing, it's possible to bind a key (use after snippet, keymap is reset):
 ````
 EDITOR="kak"
 bindkey -M vicmd '^V' edit-command-line
