@@ -15,7 +15,8 @@ bindkey -M vicmd '^V' edit-command-line
 load the snippet from your ~/.zshrc
 ````
 # kak mode for zsh
-#
+bindkey -v
+
 # bindkey - visual
 # don't use visual keymap - only visual mode
 bindkey -N visual
