@@ -81,6 +81,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[Shell Scripting|Shell-scripting]]
 - [[Manipulating dates with Chronic]] — Changing time format, Incrementing / Decrementing dates
 - [[Readline]] - Making `bash` and other apps that use Readline feel more Kakoune-y
+- [[zsh zle|zsh-zle]] - make zsh line editor Kakoune Style (like Readline for zsh)
 
 ## Plugins
 
