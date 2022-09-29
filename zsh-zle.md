@@ -339,6 +339,7 @@ bindkey -M vicmd "^J" kak-accept-line
 
 bindkey -M vicmd "<" kak-unindent
 bindkey -M vicmd ">" kak-indent
+bindkey -M vicmd ";" kak-reset-visual
 bindkey -M vicmd "\e;" exchange-point-and-mark
 bindkey -M vicmd "\e:" kak-mark-point
 bindkey -M vicmd "." vi-repeat-change
@@ -358,7 +359,6 @@ bindkey -M vicmd "d" kak-delete
 bindkey -M vicmd "f" vi-find-next-char
 bindkey -M vicmd "\ef" vi-find-prev-char
 bindkey -M vicmd "i" kak-insert
-bindkey -M vicmd "\en" vi-rev-repeat-search
 bindkey -M vicmd "o" vi-open-line-below
 bindkey -M vicmd "p" kak-put-after
 bindkey -M vicmd "r" vi-replace-chars
@@ -373,10 +373,12 @@ bindkey -M vicmd "j" kak-down-line
 
 bindkey -M vicmd "H" vi-backward-char
 bindkey -M vicmd "h" kak-backward-char
-bindkey -M vicmd "\eh" vi-beginning-of-line
+# zsh cannot distinguish between Escape and Alt
+# other option for use add low KEYTIMEOUT
+#bindkey -M vicmd "\eh" vi-beginning-of-line
 bindkey -M vicmd "L" vi-forward-char
 bindkey -M vicmd "l" kak-forward-char
-bindkey -M vicmd "\el" vi-end-of-line
+#bindkey -M vicmd "\el" vi-end-of-line
 
 bindkey -M vicmd "Gh" vi-beginning-of-line
 bindkey -M vicmd "gh" kak-beginning-of-line
