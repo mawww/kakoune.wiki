@@ -79,13 +79,14 @@ Edit lines matching a regex:
 Explanation: to emulate `:g`, use `%` to select the whole
 buffer, `alt-s` to split the selection into lines, then `alt-k` to
 keep selections matching a regex (or `alt-K` to drop selections,
-if you're trying to emulate `:v`)
+if you're trying to emulate `:v`). The `cmd` refers to the command to
+perform, for example substitution.
 
 Repeat the last movement:
  * vim: `;`
  * kak: `<a-.>`
 
-Explanation: `<a-.>` is used to repeat the last movement. It work
+Explanation: `<a-.>` is used to repeat the last movement. It works
 with all the `f` `t` selection, but also with the `<a-i>` and `<a-a>`
 command. Type `:doc keys` in kakoune for more infos.
 
