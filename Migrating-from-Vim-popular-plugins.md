@@ -67,7 +67,8 @@ Let's say we want to exchange the words bananas and chocolate in the following s
 
 I like bananas but I prefer chocolate
 
-- select the word `bananas`
+- select the word `bananas` (without the trailing white space, for example by placing the
+cursor on the letter `b` and select until the end of the word using the `e` movement)
 - save this selection to the default mark register (^) with `Z`
 - select the word `chocolate`
 - append the previous selection from the default mark register with `<a-z> a`
