@@ -46,6 +46,7 @@ four  = 4
 
 - select all buffer `%`
 - select all `=` chars with `s=`
+- confirm selection with `<cr>`
 - use the align command `&`
 
 ## vim-exchange
