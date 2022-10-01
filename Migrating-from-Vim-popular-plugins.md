@@ -89,7 +89,7 @@ new operator are available to do the swapping `g<` and `g>`
 #### kakoune usage
 
 - select inside the parens with `<a-i>(`
-- split `,` chars with `S`
+- split selection pressing `S`, then `, ` (notice trailing white space) and confirm `<cr>`
 - rotate the selections content with `<a-)>`
 
 ## vim-highlightedyank
