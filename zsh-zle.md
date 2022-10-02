@@ -3,7 +3,7 @@ The Kakoune mode for [zsh](https://zsh.org) uses the vi (visual) mode of the zsh
 How to use:
 * put the snippet directly into .zshrc
 * source it from .zshrc (. /home/user/.zsh/kak.zsh )
-* put it in ${FPATH}/kakinit and load it in .zshrc (autoload kakinit; kakinit)
+* put it in ${FPATH}/kakinit and load it in .zshrc (autoload -U kakinit; kakinit)
 
 Recommendation to change the selection highlighter:
 ````
@@ -20,7 +20,7 @@ bindkey -M vicmd '^V' edit-command-line
 load the snippet from your ~/.zshrc
 ````
 # kak mode for zsh
-emulate -L zsh
+#emulate -L zsh
 
 # use instead of up/down-line-or-history                                                                                                                                                                                                                                         
 autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
@@ -421,7 +421,7 @@ bindkey -M vicmd "\ew" kak-forward-blank-word
 bindkey -M vicmd "\eW" kak-sel-forward-blank-word
 
 # edit-command-line
-autoload edit-command-line
+autoload -Uz edit-command-line
 zle -N edit-command-line
 
 kak-edit-command-line() {
@@ -431,5 +431,4 @@ kak-edit-command-line() {
 zle -N kak-edit-command-line
 bindkey -M vicmd '^V' kak-edit-command-line
 
-return 0
 ````
