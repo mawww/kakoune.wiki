@@ -15,6 +15,9 @@ bindkey -M vicmd '^V' edit-command-line
 load the snippet from your ~/.zshrc
 ````
 # kak mode for zsh
+emulate -L zsh
+
+# switch to vi (kak) mode
 bindkey -v
 
 # bindkey - visual
@@ -218,52 +221,61 @@ zle -N kak-forward-char
 
 # cursor word
 kak-backward-word() {
-  CS=${CURSOR}
-  zle vi-backward-word -n 1
-  zle vi-forward-word -n 1
-  test ${CS} -eq ${CURSOR} && CURSOR=$(( ${CS} - 1 )) || CURSOR=${CS}
   if test 1 -lt ${NUMERIC:-0}; then
-    zle vi-backward-word $(( ${NUMERIC} - 1 ))
-    CURSOR=$(( ${CURSOR} - 1 ))
+    zle vi-backward-word -n $(( ${NUMERIC} - 1 ))
   fi
   zle kak-reset-visual
   zle vi-backward-word -n 1
+  CS=${CURSOR}
+  MS=${MARK}
+  zle vi-forward-word -n 1
+  test ${MS} -eq ${CURSOR} && MARK=$(( ${CURSOR} - 1 )) || MARK=${MS}
+  CURSOR=${CS}
 }
 zle -N kak-backward-word
 
 kak-backward-blank-word() {
-  CS=${CURSOR}
-  zle vi-backward-blank-word -n 1
-  zle vi-forward-blank-word -n 1
-  test ${CS} -eq ${CURSOR} && CURSOR=$(( ${CS} - 1 )) || CURSOR=${CS}
   if test 1 -lt ${NUMERIC:-0}; then
-    zle vi-backward-blank-word $(( ${NUMERIC} - 1 ))
-    CURSOR=$(( ${CURSOR} - 1 ))
+    zle vi-backward-blank-word -n $(( ${NUMERIC} - 1 ))
   fi
   zle kak-reset-visual
   zle vi-backward-blank-word -n 1
+  CS=${CURSOR}
+  MS=${MARK}
+  zle vi-forward-blank-word -n 1
+  test ${MS} -eq ${CURSOR} && MARK=$(( ${CURSOR} - 1 )) || MARK=${MS}
+  CURSOR=${CS}
 }
 zle -N kak-backward-blank-word
 
 kak-forward-word-end() {
   CS=${CURSOR}
-  zle vi-forward-word -n 1
-  test $(( ${CS} + 2 )) -eq ${CURSOR} && CURSOR=$(( ${CS} + 1 )) || CURSOR=${CS}
   if test 1 -lt ${NUMERIC:-0}; then
-    zle vi-forward-word-end $(( ${NUMERIC} - 1 ))
-    CURSOR=$(( ${CURSOR} + 1 ))
+    zle select-in-word -n 1
+    if test ${CS} -eq ${CURSOR}; then
+      zle vi-forward-word-end -n $(( ${NUMERIC} - 1 ))
+    else
+      test 2 -lt ${NUMERIC} && zle vi-forward-word-end -n $(( ${NUMERIC} -2 ))
+    fi
+    CS=${CURSOR}
   fi
   zle kak-reset-visual
-  zle vi-forward-word-end -n 1
+  zle select-in-word -n 1
+  if test ${CS} -eq ${CURSOR}; then
+    zle kak-reset-visual
+    zle vi-forward-word-end -n 1
+    MARK=$(( ${CS} + 1 ))
+  else
+    MARK=${CS}
+  fi
 }
-zle -N kak-forward-word-end
 
 kak-forward-blank-word-end() {
   CS=${CURSOR}
   zle vi-forward-blank-word -n 1
   test $(( ${CS} + 2 )) -eq ${CURSOR} && CURSOR=$(( ${CS} + 1 )) || CURSOR=${CS}
   if test 1 -lt ${NUMERIC:-0}; then
-    zle vi-forward-blank-word-end $(( ${NUMERIC} - 1 ))
+    zle vi-forward-blank-word-end -n $(( ${NUMERIC} - 1 ))
     CURSOR=$(( ${CURSOR} + 1 ))
   fi
   zle kak-reset-visual
@@ -282,6 +294,17 @@ kak-sel-forward-word() {
 }
 zle -N kak-sel-forward-word
 
+kak-sel-forward-blank-word() {
+  CS=${CURSOR}
+  zle vi-forward-blank-word -n 1
+  test $(( ${CS} + 1 )) = ${CURSOR} && zle vi-forward-blank-word -n 1
+  if test 1 -lt ${NUMERIC:-0}; then
+    zle vi-forward-blank-word -n $(( ${NUMERIC} - 1 ))
+  fi
+  zle vi-backward-char -n 1
+}
+zle -N kak-sel-forward-blank-word
+
 kak-forward-word() {
   CS=${CURSOR}
   zle kak-reset-visual
@@ -299,17 +322,6 @@ kak-forward-word() {
   zle vi-backward-char -n 1
 }
 zle -N kak-forward-word
-
-kak-sel-forward-blank-word() {
-  CS=${CURSOR}
-  zle vi-forward-blank-word -n 1
-  test $(( ${CS} + 1 )) = ${CURSOR} && zle vi-forward-blank-word -n 1
-  if test 1 -lt ${NUMERIC:-0}; then
-    zle vi-forward-blank-word -n $(( ${NUMERIC} - 1 ))
-  fi
-  zle vi-backward-char -n 1
-}
-zle -N kak-sel-forward-blank-word
 
 kak-forward-blank-word() {
   CS=${CURSOR}
@@ -373,8 +385,7 @@ bindkey -M vicmd "j" kak-down-line
 
 bindkey -M vicmd "H" vi-backward-char
 bindkey -M vicmd "h" kak-backward-char
-# zsh cannot distinguish between Escape and Alt
-# other option for use add low KEYTIMEOUT
+# cannot distinguish between Alt and Escape
 #bindkey -M vicmd "\eh" vi-beginning-of-line
 bindkey -M vicmd "L" vi-forward-char
 bindkey -M vicmd "l" kak-forward-char
@@ -410,4 +421,5 @@ kak-edit-command-line() {
 zle -N kak-edit-command-line
 bindkey -M vicmd '^V' kak-edit-command-line
 
+return 0
 ````
