@@ -279,6 +279,7 @@ kak-forward-word-end() {
     MARK=${CS}
   fi
 }
+zle -N kak-forward-word-end
 
 kak-forward-blank-word-end() {
   CS=${CURSOR}
