@@ -1,5 +1,10 @@
 The Kakoune mode for [zsh](https://zsh.org) uses the vi (visual) mode of the zsh to emulate Kakoune select and edit mode.
 
+How to use:
+* put the snippet directly into .zshrc
+* source it from .zshrc (. /home/user/.zsh/kak.zsh )
+* put it in ${FPATH}/kakinit and load it in .zshrc (autoload kakinit; kakinit)
+
 Recommendation to change the selection highlighter:
 ````
 zle_highlight=(region:bg=BACKGROUND_COLOR,fg=COLOR)
@@ -16,6 +21,11 @@ load the snippet from your ~/.zshrc
 ````
 # kak mode for zsh
 emulate -L zsh
+
+# use instead of up/down-line-or-history                                                                                                                                                                                                                                         
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
 
 # switch to vi (kak) mode
 bindkey -v
