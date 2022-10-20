@@ -22,3 +22,13 @@ hook global KakBegin .* %{
 ```
 
 This is equivalent to vim's `:set tags=./tags;` option.
+
+## Key mappings
+
+This makes `C-]` look up the symbol under the cursor, similarly to vim:
+
+````
+map global normal <c-]> <a-i>w:ctags-search<ret>
+````
+
+Use `C-o` as usual to go back.
