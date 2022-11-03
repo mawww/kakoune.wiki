@@ -55,7 +55,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>V</th><td>lock view mode</td><td/><td/><td></td></tr>
 <tr><th>w</th><td>select to next word start</td><td>select to next WORD start</td><td/><td></td></tr>
 <tr><th>W</th><td>extend to next word start</td><td>extend to next WORD start</td><td/><td></td></tr>
-<tr><th>x</th><td>select line</td><td>extend selections to whole lines</td><td/><td></td></tr>
+<tr><th>x</th><td>expand selections to contain full lines (including end-of-lines)</td><td>trim selections to only contain full lines (not including last end-of-line)</td><td/><td></td></tr>
 <tr><th>y</th><td>[[yank (copy) selected text|Registers---Clipboard]]</td><td/><td/><td></td></tr>
 <tr><th>Y</th><td></td><td/><td/><td></td></tr>
 <tr><th>z</th><td>restore selections</td><td>[[combine selections from register|Selections-Combinations]]</td><td/><td></td></tr>
