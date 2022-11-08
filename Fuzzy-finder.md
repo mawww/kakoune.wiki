@@ -6,6 +6,14 @@ def find -params 1 -shell-script-candidates %{ find . -type f } %{ edit %arg{1} 
 ```
 Then `:find ` on the command line will find fuzzy matches to the first argument as you type.
 
+From Kakoune 2022.10.31, the switches for providing command completion are discouraged in favor of the `complete-command` command.
+The recommended way is now:
+
+``` kak
+define-command find -docstring "find files" -params 1 %{ edit %arg{1} }
+complete-command find shell-script-candidates %{ find . -type f }
+``` 
+
 ## Recursive file search under `%opt{path}` option
 
 This command replicates Vim behavior when [`path` option contains `**` item](http://vimdoc.sourceforge.net/htmldoc/editing.html#starstar). `find` will search for file recursively, and if several files found it will prompt you a list of files to choose. This is smart function, so it tries to find match as fast as possible before going full recursive.
@@ -69,6 +77,12 @@ map -docstring "file" global goto 'f' '<esc>: find %val{selection}<ret>'
 
 ``` kak
 def git-edit -params 1 -shell-script-candidates %{ git ls-files } %{ edit %arg{1} }
+```
+
+Again, the recommended way is now:
+``` kak
+define-command git-edit -params 1 %{ edit %arg{1} }
+complete-command git-edit shell-script-candidates %{ git ls-files }
 ```
 
 ## FZF
