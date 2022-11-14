@@ -1,7 +1,7 @@
 A list of key and commands for normal mode. Meant to supplement the
  [keymap](https://raw.githubusercontent.com/mawww/kakoune/master/doc/pages/keymap.asciidoc) and [keys doc](https://github.com/mawww/kakoune/raw/master/doc/pages/keys.asciidoc) - especially for people using alternate keyboard layouts.
 
-The following keys are free for you to customize: `0`, `D`, `Y`, `'`, `#`, `^`, `-`, `=`, and `<ret>`. [See suggestions](#suggestions)
+The following keys are free for you to customize: `0`, `D`, `X`, `Y`, `'`, `#`, `^`, `-`, `=`, and `<ret>`. [See suggestions](#suggestions)
 
 Beware of [[ambiguous keys]] like `<tab>` vs `<c-i>` and `<ret>` vs `<c-j>` and `<c-m>`.
 
