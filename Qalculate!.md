@@ -17,7 +17,7 @@ We can also define a command that will perform computations and display the resu
 define-command qalc -docstring "compute equation with Qalculate!" -params .. %{echo %sh{qalc ${@}}}
 ```
 
-Qalculate has many built-in functions and variables, we can improve the `qalc` by generating autocomplete suggestions:
+Qalculate has many built-in functions and variables, we can improve the `qalc` command by generating autocomplete suggestions:
 
 ``` kak
 complete-command qalc shell-script-candidates %{
