@@ -106,7 +106,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>^</th><td></td><td></td><td/><td></td></tr>
 <tr><th>-</th><td></td><td></td><td/><td></td></tr>
 <tr><th>=</th><td></td><td></td><td/><td></td></tr>
-<tr><th>+</th><td>duplicate each selection (generating overlapping selections)</td><td></td><td/><td></td></tr>
+<tr><th>+</th><td>duplicate each selection (generating overlapping selections)</td><td>merge overlapping selections</td><td/><td></td></tr>
 
 <tr><th colspan="5"></th></tr>
 <tr><th>Up</th><td>move up</td><td/><td/><td></td></tr>
