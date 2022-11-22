@@ -21,6 +21,6 @@ Qalculate has many built-in functions and variables, we can improve the `qalc` c
 
 ``` kak
 complete-command qalc shell-script-candidates %{
-    { echo $(qalc --list-functions | head -n -3); echo $(qalc --list-variables | head -n -3); } | tr ' ' '\n' | sort | uniq
+    { echo $(qalc +u8 --list-functions | head -n -3); echo $(qalc +u8 --list-variables | head -n -3); } | tr ' ' '\n' | sort | uniq
 }
 ```
