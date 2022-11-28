@@ -1,6 +1,6 @@
 ### How to select all occurrences of the main selection?
 
-```
+``` kak
 map global user a '*%s<ret>' -docstring 'select all'
 ```
 
@@ -16,7 +16,7 @@ map global user a '*%s<ret>' -docstring 'select all'
 
 [more here](https://github.com/mawww/kakoune/issues/1285)
 
-```
+``` kak
 def -params 1 extend-line-down %{
   exec "<a-:>%arg{1}X"
 }
@@ -38,7 +38,7 @@ Also checkout the [vertical-selection plugin](https://github.com/occivink/kakoun
 
 so when you want to select the word - you select it like a text-object, [more here](https://github.com/mawww/kakoune/issues/1285)
 
-```
+``` kak
 def -hidden select-prev-word-part %{
   exec <a-/>[A-Z][a-z]+|[A-Z]+|[a-z]+<ret>
 }
@@ -60,7 +60,7 @@ See: https://github.com/delapouite/kakoune-hump
 
 ### How to convert between common case conventions?
 
-```
+``` kak
 # foo_bar → fooBar
 # foo-bar → fooBar
 # foo bar → fooBar
@@ -140,7 +140,7 @@ Design more complex filters by using small wrappers in python or lua: https://di
 
 ### How to select the smallest single selection containing every selection?
 
-```
+``` kak
 def selection-hull %{
   eval -save-regs 'abc' %{
     exec '"aZ' '<space>"bZ' '"az<a-space>"cZ'
