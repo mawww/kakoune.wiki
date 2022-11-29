@@ -96,7 +96,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>~</th><td>convert to upper case</td><td/><td/><td></td></tr>
 
 <tr><th colspan="5"></th></tr>
-<tr><th>,</th><td>user mappings</td><td/><td/><td></td></tr>
+<tr><th>,</th><td>clear selections to only keep the main one</td><td>clear the main selection<td/><td/><td></td></tr>
 <tr><th>.</th><td>repeat last insert command</td><td>repeat last object or t/f selection command</td><td/><td>last buffer change</td></tr>
 <tr><th>\</th><td>disable hooks</td><td></td><td/><td></td></tr>
 <tr><th>:</th><td>enter command prompt</td><td>ensure cursor is after anchor</td><td/><td></td></tr>
@@ -120,7 +120,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>PageDown</th><td>scroll one page down</td><td/><td/><td></td></tr>
 <tr><th>PageUp</th><td>scroll one page up</td><td/><td/><td></td></tr>
 
-<tr><th>Space</th><td>remove all selections except main</td><td>remove main selection</td><td/><td></td></tr>
+<tr><th>Space</th><td>enter default user mode to access custom commands</td><td>remove main selection</td><td/><td></td></tr>
 <tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
 <tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
 <tr><th>Return</th><td></td><td/><td/><td></td></tr>
