@@ -29,7 +29,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 <tr><th>I</th><td>insert at line begin</td><td/><td/><td></td></tr>
 <tr><th>j</th><td>move down</td><td>join lines</td><td>([[ambiguous|Ambiguous-Keys]])</td><td>buffer bottom</td></tr>
 <tr><th>J</th><td>extend down</td><td>join lines and select spaces</td><td></td><td></td></tr>
-<tr><th>k</th><td>move up</td><td>keep selections matching given regex</td><td>redo last selection change<td/><td>buffer top</td></tr>
+<tr><th>k</th><td>move up</td><td>keep selections matching given regex</td><td>redo last selection change</td><td>buffer top</td></tr>
 <tr><th>K</th><td>extend up</td><td>keep selections not matching given regex</td><td/><td></td></tr>
 <tr><th>l</th><td>move right</td><td>select to line end</td><td>force screen redraw</td><td>line end</td></tr>
 <tr><th>L</th><td>extend right</td><td>extend to line end</td><td/><td></td></tr>
