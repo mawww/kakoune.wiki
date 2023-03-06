@@ -148,6 +148,15 @@ There's also a [fzf.kak](https://github.com/andreyorst/fzf.kak) plugin, that inc
 * Searching current buffer contents
 * Changing server's working directory
 
+## Skim
+Use `terminal`, `fd` with [skim](https://github.com/lotabout/skim) to open a interactively fuzzy file finder in a new terminal window.
+```kak
+define-command find -docstring "find files" -params .. %{
+    shell fd -tf %arg{@} | sk -m | while read f\; do echo eval -client %val{client} edit """$f""" \; done | kak -p %val{session}
+}
+complete-command find shell-script-candidates %{ fd -tf . . }
+```
+
 ## Rofi
 
 Select an open buffer using [Rofi](https://github.com/DaveDavenport/rofi/)
