@@ -410,6 +410,14 @@ hook global WinSetOption filetype=ruby %{
 }
 ```
 
+If your application uses https://bundler.io/[bundler], you can also execute rubocop with `bundle`:
+
+```kak
+hook global WinSetOption filetype=ruby %{
+    set-option window lintcmd %{ run() { cat "${1}" | bundle exec rubocop --format emacs -s "${kak_buffile}" 2>&1; } && run }
+}
+```
+
 ## Rust
 
 ## SASS & SCSS
