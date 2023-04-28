@@ -251,6 +251,15 @@ hook global BufSetOption filetype=ruby %{
 }
 ```
 
+Rubocop can also be executed with https://bundler.io/[bundler]:
+
+```kak
+hook global BufSetOption filetype=ruby %{
+    set-option buffer formatcmd "bundle exec rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+
+}
+```
+
 ## Rust
 
 #### https://github.com/rust-lang-nursery/rustfmt[rustfmt]
