@@ -151,13 +151,10 @@ There's also a [fzf.kak](https://github.com/andreyorst/fzf.kak) plugin, that inc
 ## Skim
 Use `terminal`, `fd` with [skim](https://github.com/lotabout/skim) to open a interactively fuzzy file finder in a new terminal window.
 ```kak
-define-command shell -docstring "Run commands in a ternimal shell" -params 1.. %{
-    terminal %val{client_env_SHELL} -i -c "%arg{@}"
+define-command find -docstring "Find a file to open" -params .. %{
+    terminal sk -c "fd -tf %arg{@}" --bind %exp{enter:execute(echo eval -verbatim -client %val{client} edit '"{}"' | kak -p %val{session})+abort}
 }
-define-command find -docstring "find files" -params .. %{
-    shell fd -tf %arg{@} | sk -m | while read f\; do echo eval -client %val{client} edit """$f""" \; done | kak -p %val{session}
-}
-complete-command find shell-script-candidates %{ fd -tf . . }
+
 ```
 
 ## Rofi
