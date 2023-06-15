@@ -3,7 +3,7 @@ It is simple to use but provides power and versatility normally reserved for com
 
 ## Creating a quick math prompt
 
-It can be integrated into Kakoune as a drop-in replacement of [Bc](https://github.com/mawww/kakoune/wiki/bc) for a math prompt:
+It can be integrated into Kakoune as a drop-in replacement of [bc](https://github.com/mawww/kakoune/wiki/bc) for a math prompt:
 
 ``` kak
 map global normal = ': prompt math: %{exec "a%val{text}<lt>esc>|qalc -t +u8 -f -<lt>ret>"}<ret>'
