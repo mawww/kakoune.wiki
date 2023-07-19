@@ -195,7 +195,7 @@ So with a bit of coordination, you could tell that the first terminal is your ma
 Most of Vim's power comes from its huge ecosystem of plugins. Many of them are not needed in kakoune because they are already provided as native commands.
 Check out [this guide](https://github.com/mawww/kakoune/wiki/Migrating-from-Vim-popular-plugins) to learn more about them.
 
-You can of course write your own script if you need to extend the core functionalities. Kakoune on purpose offers no built-in language, but offers a simple (but powerful) string expansion system, `%sh{}` blocks, that let you express your thoughts from simple shell one-liners to complete programs in `awk`, `python`, `ruby`, `js`…
+You can of course write your own script if you need to extend the core functionalities. Kakoune intentionally offers no built-in language, but offers a simple (but powerful) string expansion system, `%sh{}` blocks, that let you express your thoughts from simple shell one-liners to complete programs in `awk`, `python`, `ruby`, `js`…
 
 That's why there's no distinction between `command` and `function`. There are only commands.
 
