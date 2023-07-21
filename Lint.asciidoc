@@ -187,6 +187,17 @@ hook global WinSetOption filetype=elixir %{
 
 ## Fish
 
+## Glimmer .gjs/.gts
+
+#### https://github.com/eslint/eslint[eslint] + https://github.com/ember-template-lint/ember-template-lint[ember-template-lint]
+https://github.com/ember-cli/eslint-plugin-ember[eslint-plugin-ember] is required for eslint to work.
+To lint both the js code and the template code in the file:
+```kak
+hook global WinSetOption filetype=gjs %{
+    set buffer lintcmd 'run () { cat "$1" | yarn --silent eslint --stdin --stdin-filename "$kak_buffile" --config .eslintrc.js -f unix; cat "$1" | yarn --silent ember-template-lint --format kakoune --no-ignore-pattern; } && run'
+}
+```
+
 ## Go
 
 #### https://github.com/golang/lint[golint]
