@@ -39,7 +39,7 @@ If there is an existing session for the current working directory, then it will 
 
 ### MacOS specifics
 
-`setsid` is not bundled with the OS. A MacOS port is available on Github at https://github.com/tzvetkoff/setsid-macosx
+`setsid` is not bundled with the OS, but a port is available here https://github.com/tzvetkoff/setsid-macosx
 
 ## Usage example
 
