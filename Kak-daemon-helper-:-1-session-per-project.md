@@ -37,6 +37,10 @@ Once invoked it looks if there is a existing session for the current directory, 
 
 If there is an existing session for the current working directory, then it will simple connect to the existing instance.
 
+### MacOS specifics
+
+`setsid` is not bundled with the OS. A MacOS port is available on Github at https://github.com/tzvetkoff/setsid-macosx
+
 ## Usage example
 
 This bin stub can be useful when used with tmux, like in the following scenario:
