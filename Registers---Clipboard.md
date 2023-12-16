@@ -87,9 +87,9 @@ You can replace `xsel --output --clipboard` with:
 ## How to use it now
 * `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
 * `p`   - paste from internal clipboard
-* `,p` - paste after from system clipboard (, is default for user mode)
-* `,P` - paste before from system clipboard (, is default for user mode)
-* `,R` - replace selection from system clipboard (, is default for user mode)
+* `<space>p` - paste after from system clipboard (<space> is default for user mode)
+* `<space>P` - paste before from system clipboard (<space> is default for user mode)
+* `<space>R` - replace selection from system clipboard (<space> is default for user mode)
 
 ## Paste with mouse middle click
 
