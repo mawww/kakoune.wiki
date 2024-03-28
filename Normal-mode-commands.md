@@ -122,7 +122,7 @@ For a bigger table, see [Kakoune explain keys](https://delapouite.github.io/kako
 
 <tr><th>Space</th><td>enter default user mode to access custom commands</td><td></td><td/><td></td></tr>
 <tr><th>Backspace</th><td>remove count</td><td/><td/><td></td></tr>
-<tr><th>Escape</th><td>end macro recording</td><td/><td/><td></td></tr>
+<tr><th>Escape</th><td></td><td/><td/><td></td></tr>
 <tr><th>Return</th><td></td><td/><td/><td></td></tr>
 <tr><th>Tab</th><td>often interpreted as ctrl+i</td><td/><td/><td></td></tr>
 
