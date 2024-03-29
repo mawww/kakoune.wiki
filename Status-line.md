@@ -74,6 +74,20 @@ Many Unicode characters are quite similar, and it can be difficult to tell at a 
 set global modelinefmt 'U+%sh{printf "%04x" "$kak_cursor_char_value"}'
 ```
 
+An alternative available as a command could be:
+
+```kak
+# char command, like :char from helix.
+define-command char %{
+    echo %sh{
+        ch=$(printf "\\$(printf '%03o' "$kak_cursor_char_value")")
+        printf '"%s" (U+%04X) Dec %d Hex %02X\n' "$ch" "$kak_cursor_char_value" "$kak_cursor_char_value" "$kak_cursor_char_value"
+    }
+}
+```
+
+
+
 ## How many buffers are currently open:
 
 ```
