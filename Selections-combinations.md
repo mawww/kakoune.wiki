@@ -143,7 +143,7 @@ Third line with more text
 Last line
 ```
 
-Select the first 2 lines, with `xX` and then split by new lines with `<a-s>` to obtain 2 selections that you save with `Z`:
+Select the first 2 lines, with `JX` and then split by new lines with `<a-s>` to obtain 2 selections that you save with `Z`:
 ```
 [First line]
 [Second line]
