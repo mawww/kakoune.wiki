@@ -213,7 +213,7 @@ hook global BufSetOption filetype=markdown %{
 
 ```kak
 hook global BufSetOption filetype=php %{
-    set-option buffer formatcmd 'phpcbf -q --stdin-path="$kak_buffile" - || true'
+    set-option buffer formatcmd "phpcbf -q --stdin-path=%val{buffile} - || true"
 }
 ```
 
@@ -247,7 +247,7 @@ hook global BufSetOption filetype=python %{
 
 ```kak
 hook global BufSetOption filetype=ruby %{
-    set-option buffer formatcmd "rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+    set-option buffer formatcmd "rubocop -x -o /dev/null -s %val{buffile} | sed -n '2,$p'"
 }
 ```
 
@@ -255,7 +255,7 @@ Rubocop can also be executed with https://bundler.io/[bundler]:
 
 ```kak
 hook global BufSetOption filetype=ruby %{
-    set-option buffer formatcmd "bundle exec rubocop -x -o /dev/null -s '${kak_buffile}' | sed -n '2,$p'"
+    set-option buffer formatcmd "bundle exec rubocop -x -o /dev/null -s %val{buffile} | sed -n '2,$p'"
 
 }
 ```
