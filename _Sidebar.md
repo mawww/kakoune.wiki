@@ -37,6 +37,7 @@
 * [Languages](Languages)
 * [IDE](IDE)
 * [Bar](Bar)
+* [Dynamic Window Title](https://github.com/mawww/kakoune/wiki/Dynamic-Window-Title)
 * [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 * [Registers & Clipboard](Registers---Clipboard)
 * [macOS tips](macOS-tips)
