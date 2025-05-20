@@ -68,6 +68,7 @@ Tips to customize the way kakoune looks in the terminal
 - [[Languages|Languages]] — support for `C`, `C++`, `Java`, `Python`…
 - [[IDE|IDE]] — organize multiple windows
 - [[Bar|Bar]] – use lemonbar / polybar to display extra info like the buffer list
+- [[Dynamic Window Title]] - use the terminal title to display a buffer list
 - [Kak daemon helper : 1 session per project](https://github.com/mawww/kakoune/wiki/Kak-daemon-helper-:-1-session-per-project)
 - [[Registers & Clipboard|Registers---Clipboard]] — cut, copy, paste with system
 - [[macOS tips|macOS-tips]] — specific to the Apple OS
