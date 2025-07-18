@@ -15,6 +15,8 @@ hook global KakBegin .* %{
             else
                 cd ..
                 path="$PWD"
+                # Replace any instances of repeated '/' with a single '/'
+                path=`echo "$path" | tr -s /`                                   
             fi
         done
     }
