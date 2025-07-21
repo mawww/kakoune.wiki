@@ -24,17 +24,21 @@ Then it's up to [tmux](https://github.com/mawww/config/blob/bd58ee3f0314be856184
 
 ## Read local kakrc file
 
-It can at times be useful to override / extend your configuration based on the local directory, this can be done easily by just adding the following to your kakrc file
+At times, it can be useful to override/extend your configuration based on the local directory. For example, you may want to set options only for certain projects, etc. For this, you can implement a simple `.kakrc` file to be run automatically when you open Kakoune inside that project.
+
+> [!WARNING]
+> Automatically running commands from a project can be a [security risk](https://github.com/helix-editor/helix/issues/2697). Please consider manually running `source .kakrc` instead. For an implementation that only loads `.kakrc` files in trusted directories, see the [secure-local-kakrc plugin](https://codeberg.org/ficd/secure-local-kakrc).
+
+To implement naive autoloading, you may add the following snippet to your `kakrc`:
 
 ``` kak
 # Source a local project kak config if it exists
 # Make sure it is set as a kak filetype
-hook global BufCreate (.*/)?(\.kakrc\.local) %{
+hook global BufCreate (.*/)?(\.kakrc) %{
     set-option buffer filetype kak
 }
-try %{ source .kakrc.local }
+try %{ source .kakrc }
 ```
-and then adding a .kakrc.local file to the place you launch kakoune from for a given project.
 
 ## Buffer list
 
