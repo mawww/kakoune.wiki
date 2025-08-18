@@ -25,7 +25,7 @@ hook global InsertChar k %{ try %{
 ,. to escape (dvorak)
 ------------
 
-```
+```kak
 hook global InsertChar \. %{ try %{
     exec -draft hH <a-k>,\.<ret> d
     exec -with-hooks <esc>
