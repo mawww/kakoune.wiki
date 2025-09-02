@@ -27,8 +27,8 @@ You can also sync with the paste buffer in tmux with `save-buffer` and `show-buf
 Now you can:
 
 * `y`/`p`    - paste from internal clipboard
-* `<space>y` - yank from system clipboard (<space> is default for user mode)
-* `<space>p` - paste after from system clipboard (<space> is default for user mode)
+* `<space>y` - yank from system clipboard (`<space>` is default for user mode)
+* `<space>p` - paste after from system clipboard
 * `<space>P` - paste before from system clipboard
 * `<space>R` - replace selection from system clipboard
 
