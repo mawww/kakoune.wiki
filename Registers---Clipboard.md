@@ -1,7 +1,14 @@
 # Sharing clipboards between kakoune clients (e.g. tmux panes)
 If your kak clients are connected to the same session (either created through `:new` inside supported [windowing managers](https://github.com/mawww/kakoune/wiki#rcwindowing) or explicitly by running in client mode `kak -c <session>`), registers are shared, so copy paste should work directly, without needing to use the system clipboard.
 
-# Using the System Clipboard
+# Using the system clipboard
+
+## Pasting directly to the terminal
+
+If you are pasting directly into the terminal, you can use <kbd>\\</kbd> before the edit mode (e.g. `\i`) to prevent hooks from interfering with indentation.
+
+## Using a clipboard tool
+
 You can use kakoune with [system clipboard tools](https://wiki.archlinux.org/index.php/Clipboard) like `xsel`, `xclip` or `pbcopy`/`pbpaste` ([macOS](https://developer.apple.com/legacy/library/documentation/Darwin/Reference/ManPages/man1/pbcopy.1.html)). See [xsel vs xclip](https://askubuntu.com/questions/705620/xclip-vs-xsel#705658).
 
 On OS X, you can also use [osxsnarf](https://github.com/eraserhd/osxsnarf).  This is a bit more complicated, but has the advantage that you can forward your clipboard access to other (not necessarily OS X) machines.  In this case, the commands are `9 9p write snarf/snarf` and `9 9p read snarf/snarf`.
@@ -10,14 +17,38 @@ On Windows, you can use `clip.exe` (in the path by default) to save to system cl
 
 You can also sync with the paste buffer in tmux with `save-buffer` and `show-buffer` commands, as shown below.
 
-## Paste raw text without indentation
+### Yanking and pasting with user mode binds
 
-Use <kbd>\\</kbd> before the edit mode (E.g. `\i`) to prevent hooks from interfering with indentation while pasting.
+    map global user y '<a-|>xsel --input --clipboard<ret>'
+    map global user P '!xsel --output --clipboard<ret>'
+    map global user p '<a-!>xsel --output --clipboard<ret>'
+    map global user R '|xsel --output --clipboard<ret>'
 
-## To yank (copy)
-`<a-|> xsel --input --clipboard <ret>`
+Now you can:
+
+* `y`/`p`    - paste from internal clipboard
+* `<space>y` - yank from system clipboard (<space> is default for user mode)
+* `<space>p` - paste after from system clipboard (<space> is default for user mode)
+* `<space>P` - paste before from system clipboard
+* `<space>R` - replace selection from system clipboard
 
 `<a-|>` pipes each selection through the given external filter program and ignore its output.
+
+You can replace `xsel --input --clipboard` with:
+- `xclip -in -selection clipboard >&- 2>&-` if you prefer xclip
+- `wl-copy > /dev/null 2>&1 &` for Wayland's equivalent
+- `pbcopy` for macOS equivalent
+- `clip.exe` for Windows
+
+`!` inserts program output before selection while `<a-!>` inserts program output after selection.
+
+You can replace `xsel --output --clipboard` with:
+- `wl-paste -n` for Wayland's equivalent
+- `pbpaste` for macOS equivalent
+- `tmux show-buffer` for tmux
+- `powershell.exe Get-Clipboard | tr -d "\r"` for Windows (WSL)
+
+### Yanking to system clipboard automatically
 
 If your copy of Kakoune is newer than July 2020, you can use the `RegisterModified` hook to automatically update the system clipboard whenever you yank, delete, change, or otherwise update the default change register (`"`, the double-quote register):
 
@@ -35,12 +66,6 @@ hook global NormalKey y|d|c %{ nop %sh{
 }}
 ```
 
-You can replace `xsel --input --clipboard` with:
-- `xclip -in -selection clipboard >&- 2>&-` if you prefer xclip
-- `wl-copy > /dev/null 2>&1 &` for Wayland's equivalent
-- `pbcopy` for macOS equivalent
-- `clip.exe` for Windows
-
 Because tmux doesn't accept buffer data on standard input, you need to replace that entire line with::
 
 ```sh
@@ -57,47 +82,17 @@ elif [ -n "$TMUX" ]; then
 fi
 ```
 
-### Yank using terminal escape sequences (OSC 52)
-
-Some terminals and tmux also allow setting the system clipboard (or tmux buffer) by sending a special escape sequence to the terminal. This also allows forwarding through SSH sessions if you are running kakoune on a remote server. See [this post](https://discuss.kakoune.com/t/clipboard-integration-using-osc-52) for setup instructions.
-
-## To paste
-`! xsel --output --clipboard <ret>`
-
-`!` inserts program output before selection while `<a-!>` inserts program output after selection.
-
-Therefore you can add the following mappings:
-
-### Paste before
-`map global user P '!xsel --output --clipboard<ret>'`
-
-### Paste after
-`map global user p '<a-!>xsel --output --clipboard<ret>'`
-
-### Replace selection
-
-`map global user R '|xsel --output --clipboard<ret>'`
-
-You can replace `xsel --output --clipboard` with:
-- `wl-paste -n` for Wayland's equivalent
-- `pbpaste` for macOS equivalent
-- `tmux show-buffer` for tmux
-- `powershell.exe Get-Clipboard | tr -d "\r"` for Windows (WSL)
-
-## How to use it now
-* `y`/`d` - yank/delete using internal clipboard AND system clipboard at once
-* `p`   - paste from internal clipboard
-* `<space>p` - paste after from system clipboard (<space> is default for user mode)
-* `<space>P` - paste before from system clipboard (<space> is default for user mode)
-* `<space>R` - replace selection from system clipboard (<space> is default for user mode)
-
-## Paste with mouse middle click
+### Paste with mouse middle click
 
 Requires at least Kakoune v2020.08.04.
 
 ```
 hook global RawKey <mouse:press:middle:.*> %{ exec !xclip<space>-o<ret> }
 ```
+
+## Yank using terminal escape sequences (OSC 52)
+
+Some terminals and tmux also allow setting the system clipboard (or tmux buffer) by sending a special escape sequence to the terminal. This also allows forwarding through SSH sessions if you are running kakoune on a remote server. See [this post](https://discuss.kakoune.com/t/clipboard-integration-using-osc-52) for setup instructions.
 
 ## Linewise vs characterwise
 
