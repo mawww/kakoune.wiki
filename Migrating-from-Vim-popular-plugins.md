@@ -180,7 +180,7 @@ This plugin help you read complex codes were composed of a mass of different kin
 
 #### kakoune usage
 
-There are [Kak-rainbow](https://github.com/Bodhizafa/kak-rainbow), [Kakoune-rainbow](https://github.com/listentolist/kakoune-rainbow) or [Kak-rainbower](https://github.com/crizan/kak-rainbower) plugins.
+There are [Kak-rainbow](https://github.com/Bodhizafa/kak-rainbow), [Kakoune-rainbow](https://github.com/listentolist/kakoune-rainbow), [Kak-rainbower](https://github.com/crizan/kak-rainbower), or [Kakeidoscope](https://git.sr.ht/~orchid/kakeidoscope) plugins.
 
 ## vim-hexokinase
 
