@@ -13,6 +13,7 @@ This page lists how tasks performed by popular Vim plugins can be executed by ka
 - [vim-gitgutter](#vim-gitgutter)
 - [rainbow](#rainbow)
 - [vim-hexokinase](#vim-hexokinase)
+- [latex-unicoder.vim](#latex-unicodervim)
 
 ## tabular
 
@@ -193,6 +194,18 @@ The plugin for asynchronously displaying the colours in the file (`#rrggbb`, `#r
 #### kakoune usage
 
 Try [Kakoune-palette](https://github.com/Delapouite/kakoune-palette) or [Colorcol](https://github.com/SolitudeSF/colorcol) plugins. If non satisfied you, check out [this discuss](https://discuss.kakoune.com/t/colorize-hexadecimal-colors/1623).
+
+## latex-unicoder.vim
+
+https://github.com/joom/latex-unicoder.vim
+
+#### vim usage
+
+`latex-unicoder` installs a command, which, given highlighted LaTeX, converts the selection to Unicode.
+
+#### kakoune usage
+
+The [texpand](https://github.com/thoughtpatterns/texpand) utility gives a complementary Kakoune snippet to convert lone LaTeX macros to Unicode. With the split command (e.g., `S <ret>`), the provided command could be used to convert sequences of macros.
 
 ## Bonus time
 
