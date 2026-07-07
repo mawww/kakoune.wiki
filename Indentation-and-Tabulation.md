@@ -19,8 +19,8 @@ Use <kbd>\\</kbd> before entering insert mode to prevent hooks from being execut
 ``` kak
 # except for Makefile
 hook global WinSetOption filetype=(?!makefile).* %{
-  map global insert <tab> '<a-;><a-gt>'
-  map global insert <s-tab> '<a-;><a-lt>'
+  map buffer insert <tab> '<a-;><a-gt>'
+  map buffer insert <s-tab> '<a-;><a-lt>'
 }
 ```
 
