@@ -122,7 +122,7 @@ define-command -docstring 'Invoke fzf to select a buffer' fzf-buffer %{
             ) |
             fzf-tmux -d 15 --read0
         )
-        BUFFER=${BUFFER/\'/\'\'}
+        BUFFER=$(printf '%s' "$BUFFER" | sed "s/'/''/g")
         if [ -n "$BUFFER" ]; then
             printf "buffer '%s'" "${BUFFER}"
         fi
